@@ -74,7 +74,9 @@ yt-dlp --skip-download --write-auto-subs --sub-langs tr --sub-format srt -o "wor
 
 ```
 edit/
-  app.py                 FastAPI: library, search, compose API
+  app.py                 FastAPI: library, search, compose API (yerel)
+  core.py                veri, arama ve lean katmani
+  api/index.py           Vercel serverless API (api/*)
   search.py              BM25 + Türkçe normalize + fuzzy arama
   data/library.json      canlı arşiv (26 kesit, 6 kaynak, 156 soru)
   clips/                 kaynaklı kesitler (1280x720 mp4)
@@ -84,6 +86,8 @@ edit/
     styles.css
     app.js
     favicon.svg
+  build.sh               Vercel build: static/ + clips/ + thumbs/ -> public/
+  vercel.json            Vercel build/output/api ayarlari
   tools/
     build_source.py      kesit kesme + kare + library üretimi
   work/
@@ -109,7 +113,26 @@ edit/
 - `POST /api/compose` — `{"ids": ["yy00-01","np6-02"], "transition": "cut" | "fade"}`
   - En fazla 12 kesit ve 10 dakika.
   - Çıktı: `/output/kesit-<uuid>.mp4`
+  - Yerel `app.py` çalışırken kullanılabilir. Vercel'de `/api/compose` 501 döner (ffmpeg/sürekli depolama yok); Kurgu Salonu yerelde `run.bat` ile çalıştırılır.
 - `GET /api/library` üzerindeki her kesitin `source` alanında video ID, başlık, kanal, URL ve yükleme tarihi bulunur.
+
+## Vercel'de yayına alma
+
+`vercel.json` kurulumu hazır:
+
+- Build: `bash build.sh`
+- Output: `public`
+- API fonksiyonu: `api/index.py` (FastAPI, `/api/*`)
+- `build.sh` `static/`, `clips/`, `thumbs/` klasörlerini `public/`'e kopyalar; Vercel bunları CDN'den servis eder.
+- `api/index.py` yalnızca `health`, `library`, `search` ve `clips` yollarını servis eder. `data/library.json` fonksiyon paketinde `includeFiles` ile girer.
+
+CLI ile:
+
+```bash
+npx vercel --prod
+```
+
+Ya da Vercel dashboard'dan GitHub repo'sunu import edin; build/output ayarları `vercel.json` içinde. `public/` ve `.vercel/` git'e eklenmez.
 
 ## Teknik notlar
 

@@ -6,6 +6,8 @@ venv/
 .env
 
 # Build / geçici dosyalar
+public/
+.vercel/
 output/
 backup/
 work/src/

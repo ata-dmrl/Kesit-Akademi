@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import json
 import os
 import shutil
 import subprocess
@@ -14,19 +13,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from search import SearchIndex
+from core import CLIPS, DATA, INDEX, lean
 
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "data" / "library.json"
 OUTPUT_DIR = ROOT / "output"
 OUTPUT_DIR.mkdir(exist_ok=True, parents=True)
 
-if not DATA_PATH.exists():
-    raise RuntimeError("data/library.json bulunamadı. Önce tools/build.py çalıştırın.")
-
-DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-CLIPS = {c["id"]: c for c in DATA["clips"]}
-INDEX = SearchIndex(DATA["clips"])
 FADE = 0.5
 MAX_CLIPS = 12
 MAX_SECONDS = 600
@@ -36,10 +28,6 @@ app.mount("/static", StaticFiles(directory=ROOT / "static"), name="static")
 app.mount("/clips", StaticFiles(directory=ROOT / "clips"), name="clips")
 app.mount("/thumbs", StaticFiles(directory=ROOT / "thumbs"), name="thumbs")
 app.mount("/output", StaticFiles(directory=OUTPUT_DIR), name="output")
-
-
-def lean(clip: dict[str, Any]) -> dict[str, Any]:
-    return {k: v for k, v in clip.items() if k != "script"}
 
 
 @app.get("/")
