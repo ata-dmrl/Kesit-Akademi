@@ -124,7 +124,7 @@ edit/
 - Output: `public`
 - API fonksiyonu: `api/index.py` (FastAPI, `/api/*`)
 - `build.sh` `static/`, `clips/`, `thumbs/` klasörlerini `public/`'e kopyalar; Vercel bunları CDN'den servis eder.
-- `api/index.py` yalnızca `health`, `library`, `search` ve `clips` yollarını servis eder. `data/library.json` fonksiyon paketinde `includeFiles` ile girer.
+- `api/index.py` yalnızca `health`, `library`, `search` ve `clips` yollarını servis eder. `build.sh` ayrıca `core.py`, `search.py` ve `data/library.json` dosyalarını `api/_runtime/`'a kopyalar; `api/index.py` bu self-contained paketi kullanır, `vercel.json` `includeFiles: api/**` ile fonksiyona dahil eder. Böylece modül/veri eksikliğinden kaynaklanan 500'ler önlenir.
 
 CLI ile:
 

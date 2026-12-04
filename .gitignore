@@ -8,6 +8,7 @@ venv/
 # Build / geçici dosyalar
 public/
 .vercel/
+api/_runtime/
 output/
 backup/
 work/src/

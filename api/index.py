@@ -13,7 +13,10 @@ from typing import Any
 from fastapi import FastAPI, HTTPException
 
 ROOT = Path(__file__).resolve().parent.parent
-if str(ROOT) not in sys.path:
+RUNTIME = Path(__file__).resolve().parent / "_runtime"
+if (RUNTIME / "core.py").exists():
+    sys.path.insert(0, str(RUNTIME))
+elif str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from core import CLIPS, DATA, INDEX, lean  # noqa: E402
