@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kesit Akademi — Premiere Pro sorularına video kesitlerle cevap</title>
+  <meta name="description" content="Premiere Pro sorularına YouTube eğitim videolarından kesitlerle cevap: arayüz, kesme, ses, renk, geçiş ve ihraç. Kaynak videolar bağlantılıdır; kesitleri birleştirebilirsin.">
+  <meta name="theme-color" content="#080b10">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css?v=11">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Kesit Akademi ana sayfa">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M5 27L27 5M27 27L5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="8" cy="8" r="3.2" fill="currentColor"/>
+          <circle cx="24" cy="24" r="3.2" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Kesit Akademi</strong>
+        <small>Video Editörlüğü</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Ana menü">
+      <a href="#kesitler">Kesitler</a>
+      <a href="#yol">Kaynak Videolar</a>
+      <a href="#kurgu">Kurgu Salonu</a>
+    </nav>
+    <button class="nav-search" id="navSearch" type="button">
+      <span>⌕</span> Soruyu ara
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow" id="heroEyebrow"><span class="pulse"></span> 26 kesit · 6 kaynak video · 156 soru · saniyeler içinde cevap</div>
+        <h1>Premiere Pro sorularına <span class="highlight">video kesitleriyle</span> cevap.</h1>
+        <p class="hero-lede">Bir soru yaz. Site YouTube'daki Premiere Pro eğitim videolarından ilgili kesiti gösterir; alıntıyı, kaynağı ve zaman koduyla birlikte sunar. İstediğin kesitleri birleştirip editleyebilirsin.</p>
+
+        <form class="searchbar" id="heroSearch" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="heroInput" type="search" placeholder="Örn: C tuşu ne yapıyor?" autocomplete="off" aria-label="Soru sor">
+          <button type="submit">Soru sor</button>
+        </form>
+
+        <div class="chips" id="suggestedChips" aria-label="Önerilen sorular"></div>
+
+        <div class="hero-stats">
+          <div><strong>26</strong><span>kesit</span></div>
+          <div><strong>6</strong><span>kaynak video</span></div>
+          <div><strong>3</strong><span>adımda cevap</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mock-player">
+          <div class="mock-top">
+            <span>KESİT AKADEMİ</span>
+            <span class="live"><i></i> KESİT</span>
+          </div>
+          <div class="mock-screen">
+            <div class="mock-play">▶</div>
+            <div class="mock-screen-copy">
+              <span class="mock-kicker" id="mockKicker">KAYNAK VİDEO · 01/26</span>
+              <strong id="mockTitle">Yeni proje oluşturma</strong>
+              <small id="mockMeta">Onur Naci Ozturkler · 00:40</small>
+            </div>
+          </div>
+          <div class="mock-timeline">
+            <div class="mock-ruler"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mock-track"><div class="mock-clip"></div></div>
+            <div class="mock-playhead"></div>
+          </div>
+          <div class="mock-controls">
+            <span>◀◀</span><span>▶</span><span>◀◀</span>
+            <span class="mock-time" id="mockTime">00:00 / 00:40</span>
+            <span class="mock-volume">◖</span>
+          </div>
+        </div>
+        <div class="float-card float-a"><strong>01/26</strong><span>ilk kesit</span></div>
+        <div class="float-card float-b">“Kaynak linkli kesitler.”</div>
+      </div>
+    </section>
+
+    <section class="answer" id="answer">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">CEVAP KARTI</div>
+          <h2>Sorunun kesidi</h2>
+        </div>
+        <div class="answer-status" id="answerStatus"><span class="dot"></span> Hazır</div>
+      </div>
+      <div id="answerBody"></div>
+    </section>
+
+    <section class="clips" id="kesitler">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">ARSİV</div>
+          <h2>Tüm kesitler</h2>
+        </div>
+        <div class="filters" id="filters" aria-label="Kategori filtresi"></div>
+      </div>
+      <div class="clip-grid" id="clipGrid"></div>
+    </section>
+
+    <section class="path" id="yol">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">KAYNAK VİDEOLAR</div>
+          <h2>Altı kaynak, 26 kesit</h2>
+        </div>
+        <div class="section-aside">Her kaynağın altından kesitler seçildi; kaynak linki kanalın kendi videosunda.</div>
+      </div>
+      <div class="lesson-grid" id="sourceGrid"></div>
+    </section>
+
+    <section class="studio" id="kurgu">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">KURGU SALONU</div>
+          <h2>Kesitlerini birleştir</h2>
+        </div>
+        <div class="studio-actions">
+          <button class="ghost" id="clearTimeline" type="button">Temizle</button>
+        </div>
+      </div>
+
+      <div class="studio-grid">
+        <div class="shelf">
+          <div class="shelf-head">
+            <h3>Klip raftı</h3>
+            <input id="shelfSearch" type="search" placeholder="Raftan ara..." aria-label="Klip raftını ara">
+          </div>
+          <div class="shelf-list" id="shelfList"></div>
+        </div>
+
+        <div class="timeline-panel">
+          <div class="timeline-head">
+            <h3>Zaman çizgin</h3>
+            <span id="timelineTotal" class="mono">0:00</span>
+          </div>
+          <div class="timeline-list" id="timelineList"></div>
+          <div class="timeline-empty" id="timelineEmpty">
+            <strong>Henüz klip eklemedin.</strong>
+            <span>Raftan bir kesit ekle; sonra sırayı oynat ya da birleştir.</span>
+          </div>
+
+          <div class="transition-row">
+            <label for="transitionSelect">Geçiş</label>
+            <select id="transitionSelect">
+              <option value="cut">Kesik geçiş</option>
+              <option value="fade">Çapraz geçiş</option>
+            </select>
+          </div>
+
+          <div class="timeline-actions">
+            <button class="primary" id="playSequence" type="button">Sırayı oynat</button>
+            <button class="accent" id="compose" type="button">Birleştir ve indir</button>
+          </div>
+          <div class="compose-status" id="composeStatus" role="status"></div>
+          <div class="compose-result" id="composeResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">NASIL ÇALIŞIR</div>
+          <h2>Üç adımda kurgu</h2>
+        </div>
+      </div>
+      <div class="how-grid">
+        <div class="how-card">
+          <span class="how-no">01</span>
+          <h3>Sor</h3>
+          <p>Bir kavram yaz: kesme, geçiş, ses, renk, dikey video...</p>
+        </div>
+        <div class="how-card">
+          <span class="how-no">02</span>
+          <h3>İzle</h3>
+          <p>Sana cevap olarak kaynak videonun ilgili kısa kesiti açılır; alıntı, not, kaynak ve zaman kodu görünür.</p>
+        </div>
+        <div class="how-card">
+          <span class="how-no">03</span>
+          <h3>Birleştir</h3>
+          <p>İstediğini zaman çizgisine ekle, sırayı oynat veya tek dosyaya birleştir, indir.</p>
+        </div>
+      </div>
+
+      <div class="content-note">
+        <div>
+          <span class="note-badge">İçerik notu</span>
+          <p>Kesitler YouTube'daki Premiere Pro eğitim videolarından kısa alıntılardır (26 kesit / 6 kaynak video). Kaynak videolar ve kanallar cevap kartında bağlantılıdır. Bu site bir demo/fan çalışmasıdır; telif hakları sahiplerindedir. Kesitleri ticari olarak yeniden yayınlamayın.</p>
+        </div>
+        <button class="ghost small" id="scrollStudio" type="button">Kurgu salonuna geç</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M5 27L27 5M27 27L5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="8" cy="8" r="3.2" fill="currentColor"/>
+          <circle cx="24" cy="24" r="3.2" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text"><strong>Kesit Akademi</strong><small>Premiere Pro · Kaynaklı kesitler</small></span>
+    </div>
+    <div class="footer-meta">
+      <span id="footerStats">26 kesit · 6 kaynak video</span>
+      <span>Kesitler: YouTube eğitim videolarından alıntı</span>
+      <a href="#top">Yukarı dön ↑</a>
+    </div>
+  </footer>
+
+  <div class="player-modal" id="playerModal" hidden>
+    <div class="player-modal-box" role="dialog" aria-modal="true" aria-labelledby="playerTitle">
+      <div class="player-modal-head">
+        <span id="playerTitle">Sırayı oynat</span>
+        <button id="closePlayer" type="button" aria-label="Kapat">×</button>
+      </div>
+      <video id="sequenceVideo" controls playsinline></video>
+      <div class="player-modal-info" id="sequenceInfo"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><div class="noscript">Bu site için JavaScript gerekli.</div></noscript>
+  <script src="/static/app.js?v=11"></script>
+</body>
+</html>

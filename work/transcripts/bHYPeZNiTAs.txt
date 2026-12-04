@@ -1,0 +1,1385 @@
+00:00  Hoş geldin ben Mehmet Üzüm bugün
+00:02  sıfırdan başlayarak Adobe Premier pro'yu
+00:04  öğreneceğiz montaj nasıl yapılır kurgu
+00:07  nasıl yapılır Premier pro'da yapmanız
+00:09  gereken ayarlamalar nedir çeşitli
+00:11  ipuçları ile beraber özellikle yeni
+00:13  başlayan ve orta seviyede bilenlerin
+00:15  işine yarayacak ve faydalı olacak bir
+00:17  videoyla beraberiz ve hemen başlangıçta
+00:19  şunu da söylemek istiyorum Bu video
+00:22  epidemik sant sponsorluğunda
+00:23  hazırlanmıştır
+00:24  epidemik sanattan da bahsedeceğim Ama
+00:26  ileri sarmayın Çünkü aslında sizi çok
+00:28  yakından ilgilendiren bir marka ve aynı
+00:30  zamanda güzel bir haberim var evde
+00:32  misafir bir müzik Platformu ve
+00:34  içerisinde binlerce farklı kaliteli
+00:36  müzik ve ses efektleri bulabiliyorsunuz
+00:37  Böylece videolarınıza doğru ses
+00:40  efektlerini doğru müzikleri kullanarak
+00:41  videolarınızın kalitesini çok daha iyi
+00:44  hale getirebilirsiniz hem de en önemlisi
+00:46  Bence telif problemiyle karşılaşmadan
+00:48  videolarınızı ve kanalınızı koruma
+00:51  altına da almış olacaksınız sevdiğim
+00:53  şöyle bir güzel bir özellik de var
+00:54  bundan da bahsetmek istiyorum Demek ki
+00:56  zaten bir müziğimi mesela kullandınız o
+00:58  müziği çok sevdiniz
+02:00  açıklamaya bakabilirsiniz hem de Mehmet
+02:02  uzun.com'a bakabilirsiniz bu eğitimin de
+02:05  şöyle Bir artısı var ondan bahsedeyim
+02:06  bir kere böyle bir kere de çıkarılmış
+02:09  amatör bir eğitim bir profesyonel bir
+02:10  eğitim bizim yıllardır Üzerinde
+02:12  çalıştığımız bir eğitim burada
+02:13  bahsedemeyeceğim kadar orada 20 saatlik
+02:15  bir eğitimden bahsediyorum sorularınıza
+02:18  24 saat içerisinde cevap
+02:19  bulabiliyorsunuz bana doğrudan mesaj
+02:21  atabilirsiniz Buna ek olarak ise
+02:23  eğitimin içerisinde özel ücretsiz geçiş
+02:25  efektleri çeşitli şablonlar ses
+02:28  efektleri fazla dosya mevcut bütün
+02:30  bunlara da eğitimle beraber ulaşmış
+02:32  oluyorsunuz ekstra bir ödeme yapmanıza
+02:34  gerek kalmadan bu tarz eğitimlerden
+02:36  yararlanın eğitimin içeriği hakkında
+02:38  bilgi almak isterseniz de linke
+02:39  tıklayarak orada tanıtım videosu var
+02:41  girip izleyebilirsiniz
+02:43  ne kadar çok öğrencilerin memnun
+02:46  kaldığını göreceksiniz orada olayın
+02:48  özetinde bu iş profesyonel bir şekilde
+02:50  yapacaksan bütün araçları öğrenmek
+02:51  istiyorsan ve Ömür Boyu erişebileceğim
+02:53  bana da soru sorabileceğim bir eğitim
+02:55  arıyorsan bakmanı tavsiye ederim
+02:57  açıklamada linkleri göreceksin öyleyse
+02:59  geçiş yapalım 2023 versiyonunu
+03:02  kullanacağız şu an en güncel versiyon
+03:04  premier'de Aslında temelde 3 farklı şey
+03:07  yapıyoruz import ediyoruz videolarımızı
+03:09  içeri aktarıyoruz edit diyoruz ve export
+03:12  ediyoruz bu 3 aşamayı da detaylı bir
+03:14  şekilde göstereceğim ve daha da aslında
+03:15  detaylı bir şekilde farklı konularda
+03:17  değineceğiz Öyleyse Hemen başlayalım
+03:19  Premier pro'yu açtığınız zaman karşınıza
+03:22  şöyle bir arayüz gelecek bu bölümde
+03:23  Biraz hızlı geçeceğim Ama bilmeniz
+03:25  gereken noktalarda değineceğim Burada
+03:27  hemen alt tarafta daha önceden açmış
+03:29  olduğunuz projeleri göreceksiniz Mesela
+03:31  ben reals üzerine bir proje
+03:33  hazırlamıştım onu iki saat önce üzerine
+03:35  çalışmışım onu burada görüyoruz Buna ek
+03:38  olarak ise mesela hard diskinizde bir
+03:40  proje var sol tarafta Open Project
+03:41  diyerek buradan o farklı projelerinizi
+03:44  de açabilirsiniz ama biz sıfırdan
+03:45  başlayacağız burada New project'e
+03:48  tıkladığımız zaman görmüş olduğunuz gibi
+03:50  bir arayüz karşımıza çıkacak burada ilk
+03:53  olarak bizim projemize bir isim vermemiz
+03:55  gerekiyor Mesela ben bu videoya şöyle
+03:57  yapalım 0'dan
+03:59  Premier Pro diye yazdım ardından biz bu
+04:03  projeyi Premier Projesi nereye
+04:05  kaydedeceğiz burada lokasyonu seçmemiz
+04:07  gerekiyor Burada şunu da Asiye derim
+04:09  lokasyonun mutlaka
+04:11  değiştirmeyeceğiniz ve kolay
+04:13  erişebileceğiniz bir yerde kullanın
+04:14  mesela D boşsa orada bir Premier
+04:17  projeleri diye klasör açın oraya tutun
+04:19  Belki de masaüstünde C'de boş yer vardır
+04:21  Orayı da kullanabilirsiniz Ben örnek
+04:23  olması için burada masaüstünü seçeceğim
+04:26  Hatta şöyle masaüstüne yeni bir klasör
+04:29  oluşturalım
+04:30  0'dan Premier diye yazdık onaylayalım
+04:34  klasörü seç diyelim ve böylece artık bu
+04:36  klasörümüzün içerisine Premier dosyası
+04:39  kaydı olacak Bu ilk aşama diğer aşama
+04:42  ise bizim videolarımızın projenin
+04:44  içerisinde aktarmamız lazım
+04:45  montajlayacağımız videoları isterseniz
+04:47  henüz başlangıçta da aktarabilirsiniz
+04:50  daha sonradan da aktarabilirsiniz
+04:51  ikisinden de bahsedeyim ilki Henüz daha
+04:54  import arayüzündeyken burada sol tarafta
+04:57  lokal ya da device olarak gözüküyor
+04:59  Örneğin bilgisayarınızda masaüstüne
+05:01  gelip hemen mesela burada Premier Pro
+05:04  olarak yazıyor bu klasörü seçersem bu
+05:06  klasörün içerisindeki Hatta tıklayarak
+05:08  gidebiliriz her şeyi seçmiş olacağım ve
+05:11  sağ taraftan create dersem de projemizi
+05:14  oluşturmuş olacağız bir taşla iki kuş
+05:16  vurduk hem projeyi oluşturduk hem de
+05:17  içeriye aktarılacak videoları buradan
+05:19  seçmiş olduk dediğim gibi ama bunu şu an
+05:22  değil daha sonra da yapabilirsiniz Ben
+05:24  şimdilik bu şekilde uygulayacağım
+05:25  Elbette premier'in detayına girdiğimiz
+05:28  zaman bir sürü araçlar var seçenekler
+05:30  var ama bunları da girersek hani 40 saat
+05:32  boyunca burada konuşmamız lazım doğal
+05:34  olarak Ben burada en pratik ve en sık
+05:36  kullanacağınız araçlara değinmeye
+05:38  çalışacağım burada sağ tarafta import
+05:41  settings var Eğer bir yerden
+05:43  kopyalayacaksınız mesela hard diskte ya
+05:45  da SD kartta ise burada kopyalama
+05:47  seçebilirsiniz ama Bu bölümü çok
+05:49  aktifleştirmenizi tavsiye etmem Çünkü en
+05:51  klasik bir yöntem zaten dosyalarınızın
+05:53  yerini oynamamak sabit tutmak olacaktır
+05:55  Ve ben buradan create seçiyorum ve
+05:58  ardından
+05:59  bilgisayarınızın gücüne göre değişebilir
+06:01  ve premier'in arayüzüne geçiş yapmış
+06:04  oldum Şu anda biz projeyi oluşturduk ama
+06:06  projemize bir sekans oluşturmadık
+06:09  sekansta şu; bizim videomuzun
+06:12  çözünürlüğü nedir kare hızı nedir bütün
+06:15  bunları belirleyeceğimiz ve onun
+06:17  üzerinde çalışacağımız bir sayfa olarak
+06:20  düşünebiliriz bunu Ve tabii ki bunu
+06:22  oluşturmamız gerekiyor Bunun için ise
+06:24  fayda gelip hemen sağ tarafta sekansı
+06:28  görüyorsunuz kısayolda kontrol nedir ve
+06:31  bastığımız zaman görmüş olduğunuz gibi
+06:33  şu anda şöyle bir sayfa çıktı peki bu
+06:36  sayfa nedir bu sayfa Hemen şurada
+06:38  kullanılabilir Press olarak yazıyor
+06:40  Bizim farklı cihazlara uygun olacak
+06:44  şekilde Premier bize çeşitli hazır
+06:46  ayarlar sunuyor Mesela ben buradan
+06:48  tıklayayım bir tanesine burada 1080p ya
+06:52  da 720p'yi görüyoruz bunları Zaten
+06:54  YouTube izleyenler konuya hakim
+06:56  olacaktır Örneğin 1080p1 video
+06:58  seçeceksek bunlardan birini seçebiliriz
+07:00  Fakat burada dikkat etmemiz gereken 1080
+07:03  yılında 25 30 50 gibi çeşitli sayılar
+07:07  var peki Bunlar nedir bunlar da kare
+07:10  hızı İngilizce'ye çevirecek olursak da
+07:12  frame second yani saniye başına
+07:15  gösterilen kare sayısı zaten Yine oyun
+07:18  oynayanlarda bunu bilecektir ki
+07:19  monitörlerin yenileme Hızı da eşdeğer
+07:22  bir şey bu farklı olsa da teknolojik
+07:24  olarak olayın özetinde saniyede kaç kare
+07:27  gözükeceğiz Eğer ki atmış olursa daha
+07:29  akıcı olur Bunu artısı olduğu gibi
+07:31  eksisi de olur eksisini Daha fazla dosya
+07:33  boyutu iki katını artacaktır 30'a göre
+07:35  bunu ek olarak bilgisayara binen yük
+07:38  artacaktır burada tercihinizi kendinize
+07:41  göre yapabilirsiniz YouTube için genelde
+07:42  30 25 aksiyon oyunu mesela 60 fps
+07:47  olabilir sinemada da 24 FPS kullanılır
+07:49  buradan bu hazır ayarları seçebilirsiniz
+07:52  ama
+07:53  illa bu hazır ayarları kullanmak zorunda
+07:55  değilsiniz bu arada Şurada da farklı
+07:57  Mesela seçenekleri görüyoruz görmüş
+08:00  olduğunuz gibi şimdi bu ikisi
+08:03  birbirlerinden farklı neden diyecek
+08:04  olursanız Her ikisi de 1080 yazıyor ama
+08:06  detaya girdiğimiz zaman burada detayları
+08:08  okuyabiliyoruz mesela Burası bakın
+08:12  1440'a 1080 iken şimdi şuraya geçiyorum
+09:17  görmek zorunda değilsiniz küçük olduğu
+09:19  için ekran Hani daha az Bilgisayarınızı
+09:22  güç harcayacaktır doğal olarak da
+09:23  bunları kısabilirsiniz Ama her şeyi çok
+09:25  iyi göreyim derseniz burada maksimum
+09:28  bitti aynı zamanda maksimum render
+09:30  kalitesini falan arttırabilirsiniz ama
+09:33  yine de bunları tavsiye etmem ben de
+09:34  kullanmıyorum Çünkü gereksiz yük
+09:37  bindiriyor bir de şundan bahsetmek
+09:39  istiyorum sekansı oluştururken Elbette
+09:41  ki YouTube'da işte Farklı çözünürlükler
+09:44  var kullanabileceğiniz çözünürlükleri şu
+09:47  anda ekrana koyuyorum bu çözünürlükleri
+09:49  buradan kastıma girip kendiniz
+09:51  girebilirsiniz Eğer ki 4K istiyorsanız o
+09:54  değerlere girin 2K ise o değerleri girin
+09:57  doğal olarak bu da aklınızda bulunsun ve
+10:00  ardından küçük bir ipucu daha verip de
+10:03  bir sonraki aşamaya geçeceğim Örneğin
+10:05  bütün bu ayarları her proje
+10:07  oluşturduğunuzda tek tek girmeniz mi
+10:09  gerekiyor Hayır bu ayarları
+10:11  kaydedebilirsiniz mesela sol alt tarafta
+10:13  Save Press var buna basarsanız bu ayarı
+10:16  mesela YouTube 1080 30 FPS yazdık
+10:21  aşağıya detaylı açıklamalarınızı
+10:23  yazabilirsiniz Okey dediniz beklemeniz
+10:26  gerekiyor Burada birazcık şimdi bu
+10:28  ayarımız dikkat edin bizim kastım
+10:31  yazıyor en aşağıda kayda oldu Böylece
+10:34  ben bunu Okey dersem sekansımı açmış
+10:36  olurum Böylece pratik bir şekilde
+10:38  kastımı kullanmanızı tavsiye ediyorum
+10:40  yapmamız gereken şeyleri yaptık Fakat
+10:43  aslında birkaç önemli ayar var bu
+10:46  ayarları da yapalım şimdi videomu hemen
+10:48  alt tarafında YouTube'da oynatma
+10:49  listesini göreceksiniz bu ayarları
+10:51  isterseniz atlayabilirsiniz ama
+10:53  atlamanızı tavsiye etmem Çünkü işinize
+10:55  yarayacak bazı noktalara değineceğim ilk
+10:58  olarak henüz daha montaja geçmeden
+10:59  ayarlamaları yapmalıyız bunun için
+11:01  dikkat edin Burada edite geliyorum ve
+11:04  hemen en alt tarafta ayarlamalarımız var
+11:07  buna tıklayalım Şimdi burada ilk olarak
+11:10  ses donanımına geliyoruz Eğer ki
+11:13  mikrofon hoparlörlerinizden ses
+11:15  gelmiyorsa bir seslendirme yapacaksanız
+11:17  nasıl yapacağınızdan bahsedeceğim burada
+11:19  input ve output giriş ve çıkışın
+11:22  ayarlamanız lazım sizin hangi Örneğin
+11:24  burada hoparlör olabilirsiniz kartı
+11:26  olabilir hangi cihazınız bağlıysa onu
+11:28  seçmeniz gerekiyor Bu birincisi ikincisi
+11:31  oto SV gelerek herhangi bir elektrik
+11:33  gitmesi ani kapanmalar durumunda
+11:36  çalıştığınız projenin otomatik bir
+11:38  şekilde her 5 dakikada bir her 3
+11:40  dakikada bir bunu siz seçebilirsiniz
+11:42  kaydolmasını sağlayabilirsiniz Burada
+11:44  mesela bunu 5 olarak yazıyorum her 5
+11:47  dakikada bir Premier otomatik olarak
+11:49  kaydedecektir ve çok fazla Mesela bir
+11:52  saat çalıştınız Hani yüzlerce sevd
+11:54  dosyası da olmasın istiyorsanız burada
+11:56  bir limit koyabilirsiniz Böylece her 20
+11:59  seviyede arkadakini silecektir Bu da
+12:01  bilgisayarınızda gereksiz yük oluşumunu
+12:03  engelleyecektir bir sonraki ise Burada
+12:06  dikkat edin şöyle bir şey var default
+12:09  Media scalling mesela 4K sekans
+12:11  oluşturdunuz Bazısını 1080p video
+12:14  aktardınız bu durumda ortada küçük
+12:16  kalacaktır otomatik bir şekilde tam hale
+12:18  getirmek için burada dikkat edin settu
+12:21  frame size ya da Skate frame Sizin
+12:24  burada Sky to frame demeniz otomatik bir
+12:27  şekilde bunu engelleyecektir bu da
+12:29  aklınızda bulunsun Ama ben bunu
+12:30  kullanmıyorum Çünkü bazen 4K
+12:32  kullanıyorum Bazen 1080 buna hani kendi
+12:35  karar vermek istiyorum ama bu pratikliği
+12:38  de kullanmak isteyenler olabilir bir
+12:39  diğeri de özellikle güçsüz ve depolama
+12:41  alanı az bilgisayarlar için burada
+12:43  çerezleri gelip şu anda bende Tuna ait
+12:47  aktif yani silmek aktif burada
+12:49  isterseniz otomatik olarak
+12:51  çerezlerin her 90 günde bir ya da her 15
+12:54  günde bir serimini ya da belli bir
+12:56  boyuta geldikten sonra silinmesini
+12:58  engelleyebilirsiniz Çünkü siz montaj
+13:00  yaptıkça Bunlar çeşitli dosyalar
+13:02  renderlar Bunlar kaydoluyor bu veriler
+13:04  Bu da bilgisayarı biraz şişiriyor işte
+13:06  bunu şişmesini buradan
+13:08  engelleyebilirsiniz
+13:09  Bunlar basit noktalar ama işinize
+13:11  yarayacak son bir şeyden bahsedip
+13:13  Premiere geçeceğim Memoli kısmı da diğer
+13:16  bilgisayarın RAM'i aynı değil bazısı 32
+13:18  bazı 64 bazı 16 bazı 8 bu durumda diğer
+13:22  programlara ayrılar RAM'i azaltmanız
+13:25  premierinizi daha stabil çalıştıracaktır
+13:27  doğal olarak burada özellikle 16 ve
+13:30  6'ysa diğer programlara ayrılan remi
+13:34  sola doğru sürükleyerek en düşük hale
+13:36  getirmenizi tavsiye ederim Sanırım
+13:37  minimumda bir buçuk gibi bir şey
+13:39  oluyordu diye hatırlıyorum Tabii
+13:40  değişiklik gösterebilir Ama bu da
+13:42  aklınızda bulunsun ve bu ayarlamaları
+13:44  yaptıktan sonra Tamam o bastığınız zaman
+13:47  artık Her şeyiniz hazır ve montaj
+13:50  aşamasına geçiş yapabiliriz ilk olarak
+13:52  arayüzle beraber başlayalım ve adım adım
+13:55  ilerleyelim hiç Endişelenmeyin Çünkü
+13:56  içeceğiniz de hazırlayın böyle muhabbete
+13:59  de Premier pro'da gerçekten çok şey
+14:02  öğreneceksiniz Şöyle ki bizim sol
+14:04  tarafta
+14:05  videolarımızın önizlemesi var
+14:07  bu videolarımızı bu bölümümüz bizim Time
+14:10  aynımız Time linerımızı aktararak
+14:12  düzenleyeceğiz fakat
+14:14  Elbette daha yazı eklemek görüntü
+14:17  eklemek gibi yapabileceğimiz bir sürü
+14:19  şey var Premier de bize Şu esnekliği
+14:21  sağlıyor Bazen monitörümüz küçük
+14:23  olabilir Bazen büyük olabilir bu arayüzü
+14:26  kendi kullanım alışkanlıklarımıza göre
+14:27  kişiselleştirebiliriz ve premierde bazı
+14:30  arayüzleri bize özel Aslında
+14:32  kişiselleştirmiş bunu da window'a gelip
+14:35  work space'te dikkat edin Burada farklı
+14:38  seçenekler var Örneğin efekt üzerine
+14:40  çalışacaksak efekti seçebiliriz kalır
+14:43  üzerinde çalışacaksak kalır ses işte
+14:45  caption ve grafik yazılar ve şablonlar
+14:48  gibi mesela diyelim ki ben renk üzerine
+14:51  çalışacağım buna basarsam dikkat edin
+14:53  arayüzüm değişti şurada lumetresi kopsun
+14:56  geldi burada kalır geldi bunlar renk
+14:59  düzenleme araçları gördüğünüz gibi
+15:01  değişti ya da diyelim ki ben buradan
+15:03  captions
+15:05  yapacak olursam bu ver hemen şu sağ
+15:09  tarafta basılı tutarak büyüklüğünü
+15:12  ayarlayabilirsiniz bu sefer burada belli
+15:14  başlı gördüğünüz gibi hazır
+15:16  ayarlamalarımız geldi Bunların hepsi
+15:18  şablon olayınız hepsine bilmemiz gereken
+15:20  şey Biz burada
+15:23  başlangıçta
+15:24  edisong üzerinden çalışacağız çünkü şu
+15:27  an düzenlemeyi öğreniyoruz doğal olarak
+15:28  bunu aktifleştirin yeterli olacaktır
+15:31  şimdi Öyleyse gelin
+15:33  importo öğrenelim ve ardından işlemimize
+15:36  devam edelim projenin başında ne
+15:38  yapmıştık burada videolarımızı projenin
+15:40  içerisine aktarmıştık ama Time aynamız
+15:42  bomboş Burası bizim bu projeleri
+15:44  timanına aktarmamız lazım Bu da oldukça
+15:46  kolay üzerine basılı tutuyoruz Mouse Ve
+15:49  basıyorum ve bırakmıyorum sağa doğru
+15:52  sürüklüyorum ve bıraktığım zaman şöyle
+15:54  bu uyarı verdi bu da nedir diye soracak
+15:56  olursanız Mesela bizim bir videomuz
+15:58  1080p 25 FPS ama sekansımız 1080p 30 FPS
+16:03  farklılık var arada bu farklılık
+16:06  çözünürlükte olabilir olabilir Ve böyle
+16:10  durumda Bize şu hatayı veriyor eşleşme
+16:13  hatası veriyor yani senin sekansında
+16:16  aktardığın video aynı değil Ben ne
+16:18  yapayım burada sekansını ayarlarını
+16:20  videoma göre mi değiştireyim yoksa
+16:22  olduğu gibi tutayım mı burada yapmamız
+16:24  gereken şey ayarı olduğu gibi tut demek
+16:27  doğal olarak da şöyle aktardığımız zaman
+16:29  bir kere bu hatayı verecektir güzel bunu
+16:31  öğrendik sonraki adıma geçelim bir
+16:34  sonraki adımda videomuzu Basılı tutup
+16:36  aktarıyoruz demiştik onaylayalım
+16:39  çok küçük kaldı gördüğünüz gibi ortada
+16:41  Çünkü bizim Time aynımız şu an basılı
+16:44  tutuyorum gördüğünüz gibi hangi süreye
+16:47  burada basarsam o saniyeye Burada da
+16:51  zaten görüyorsunuz ilerleyecektir ama
+16:53  ben aktardığım video 10 saniyelik bir
+16:56  video O zaman biraz Zoom yapmam lazım
+16:58  bunu yapmanın birden fazla yöntemi var
+17:00  Hemen alt taraftaki su kurulu sola doğru
+17:03  çekerseniz gördüğünüz gibi büyüdü
+17:06  Buradan da konumu şu şekilde
+17:07  ayarlayabilirsiniz Belki biraz daha
+17:09  büyütebiliriz
+17:11  gördüğünüz gibi Bu ilk yöntem ama bunun
+17:13  tavsiye etmem Diğeri ise eğer ki
+17:15  masumunuza sukrunuz yoksa diye bunu
+17:17  gösterdi mouse'unuz varsa bu durumda alt
+17:21  tuşuna basıyorum ve dikkat edin nasıl
+17:23  kurulu Burada üzerinde olmalı şöyle
+17:27  hareket ettiriyorum ve bu şekilde de
+17:29  zoint yapabilirim bu da hassas işlemler
+17:33  yaparken bana bir pratiklik
+17:35  kazandıracaktır Buna ek olarak ise bu
+17:37  hareketler üzerine konuşalım mesela ben
+17:39  zoom yaptım şimdi sağ kaymak istiyorum
+17:42  İlla Buradan böyle basıp sağa doğru
+17:44  kaymama gerek yok Bunlar zaman
+17:46  kaybettirecek şey Eğer su kurulum varsa
+17:48  bu sefer çifte basıyorum dikkat edin
+17:51  şifre bastıktan sonra bu şekilde
+17:55  sağa sola hareket edebiliyorum işte
+17:58  Mesela Elimizin Klavyeyi nasıl
+18:00  kullandığınız değişir Ben genelde baş
+18:02  parmağımı altta Serçe parmağımı da
+18:05  shifte tutuyorum ve böylece mesela
+18:08  alttan Zoom yapıyorum shiften sağa sola
+18:11  hareket ettiriyorum ve kendimi buna
+18:13  alıştırıyorum Siz de kendinize bu
+18:15  kontrolleri hızlıca yapmaya alıştırın
+18:18  başta biraz zor gelebilir ama zamanla
+18:20  edit yaptıkça bunu alışacaksınız
+18:22  gördüğünüz gibi Böylece hızlı bir
+18:24  şekilde konumlara
+18:25  sağa sola hareketi yapabiliyorsunuz
+18:28  Tabii daha yapılabilecek şeyler var ama
+18:29  adım adım ilerleyelim şimdi import
+18:32  aşamasında Yani bizim projemize
+18:34  aktaracağımız videomuzda dikkat edin
+18:38  silme işlemini yapıyoruz silme işleminde
+18:41  Back Space tuşundan yapıyoruz
+18:43  klavyemizde ve bastığımız zaman bu
+18:45  şekilde istenmeyen dosyaları silebilirim
+18:47  geri getirmek içinse yaptığımız işlemi
+18:50  geri almak için kontrol Z'ye basıyorum
+18:52  Mesela ben iki tane videomu içeriye
+18:54  aktaracağım birden fazla videomu bu
+18:57  durumda yan yana ise shifte basarak
+18:58  ikisini seçerek şöyle aktarabilirim ya
+19:01  da
+19:02  spesifik bir video mesela Hem şu Hem
+19:04  şunu aktaracağım Bu durumda kontrole
+19:06  basarak Tıpkı bilgisayarda bir klasörde
+19:08  seçim yaptığımız gibi
+19:10  aktarabilirim şu bölümleri istediğiniz
+19:12  gibi Bu arada büyütebilirsiniz bu da
+19:14  aklınızda bulunsun baya bir şey öğrendik
+19:17  güzel ilerliyoruz şimdi İsterseniz gelin
+19:18  biraz hızlandıralım işlemleri burada bir
+19:22  video içeri aktarırken bilmemiz gereken
+19:24  bazı şeyler var bu da nedir şimdi ilk
+19:27  olarak bu videomun ben içeriye
+19:29  aktaracağım tamamını mı içeri
+19:31  aktaracağım Time basılı tutuyorum sağa
+19:35  doğru sürüklüyorum bırakıyorum
+19:37  Onaylıyorum ve artık aktardık şimdi
+19:39  burada dikkat edin videomun hem
+19:44  videosu var hem de oynatayım
+19:48  eski introm
+19:50  ses var ama bir videoda hem ses hem
+19:54  video olmayabilir sadece ses dosyası
+19:56  müzik aktarıyor olabiliriz ya da bir
+19:58  videonun hem sesi hem de videosu
+20:00  olabilir ama sadece görüntüyü aktarmak
+20:02  istiyor olabiliriz peki burada ne
+20:04  yapacağız şimdi burada dikkat edin bizim
+20:06  Time lineımızda şunu şöyle büyüteyim
+20:08  Hatta şunu şöyle biraz yapalım Burada
+20:11  Time
+20:14  kanallarımız var dikkat edin V1 V2 V3 a1
+20:18  a2 A3 A4 diye gidiyor bunlar kanallar bu
+20:22  kanallar
+20:23  Biz istediğimiz kadar arttırabiliriz
+20:26  mesela bunu alayım ikiye koyayım sonra
+20:28  bir daha Örneğin Aynısını alayım üçe
+20:31  koyayım iki tanesini seçtik mesela Bakın
+20:33  Şu an 4'e koyuyorum hop 4 kanala
+20:36  oluşturdu hop beşinci kanala oluşturdu
+20:38  bu şekilde Yeni kanalları
+20:40  ekleyebilirsiniz ya otomatik bir şekilde
+20:42  Premier kanal sayısını arttıracaktır bir
+20:45  diğeri Mesela ben burada
+20:48  şimdi eğer ki bu dosyayı aktarırsam en
+20:51  başta bunların yanında V1 ve A1 yazıyor
+20:55  Örneğin sadece sesi aktarmak istiyorsam
+20:58  buradan v1'i kapatırım Şimdi bunu
+21:00  siliyorum dikkat edin gördüğünüz gibi
+21:03  dosyanın Sadece sesini aktarıyor video
+21:05  gelmiyor Eğer ki ben sadece videoyu
+21:07  aktifleştirirsem bu sefer sadece video
+21:10  aktifleştirecektir şimdi bu da aklınızda
+21:12  bulunsun işinize yarayabilir Çünkü bazen
+21:14  şöyle problem olabiliyor ya videomda ses
+21:16  var Ses gelmiyor işte bunun nedeni
+21:18  buradaki a1'in kapalı olması hatta son
+21:23  ipucu daha vereyim Mesela ben bu videoyu
+21:25  içeriye aktardım onayladım Bu arada bunu
+21:28  ben sürekli Onaylıyorum Ama zaten bir
+21:30  videoya bu tarz projeleri bir kere
+21:32  aktardığınız zaman daha sonra tekrar bu
+21:35  onayı istemeyecektir Ben
+21:37  gösterdiğim için veriyorum Bu yüzden
+21:39  şimdi burada dikkat edin
+21:42  sesimizi ya da videomuzu basılı tutarak
+21:44  farklı kanallara alabiliyoruz Bu
+21:46  kanalları da şuradan istediğimiz gibi
+21:49  büyütebiliriz özellikle sesi daha büyük
+21:51  görmek istiyorsak buradan büyütebiliriz
+21:52  ve bu şekilde aşağı yukarı doğru
+21:56  istediğim şekilde alıyorum bu birinci
+21:58  yöntem Şimdi burada sağa sola hareket
+22:01  ettirmek için videoyu sağa sürüklüyorum
+22:03  sağ sürüklüyorum yukarı sürüklüyorum
+22:05  oldukça basit Fakat burada bizim farklı
+22:08  araçlarımız var Özellikle işte Tracks
+22:11  Select
+22:12  ripple olsun ya da burada razer tool
+22:15  olsun bunların her birini Elbette farklı
+22:18  işlevi var temelde bilmemiz gereken
+22:20  Bence 3 tane araç var birincisi
+22:26  kısayolu v'dir seçim işlemine yarar
+22:28  Mesela ben bu videomu seçeceğim
+22:31  time'da v'yi seçip beğen tuşuna basmam
+22:34  lazım diyelim ki Şimdi bir tane daha
+22:36  videoyu alayım şuraya sürükleyeyim bu
+22:38  sefer ne oldu
+22:41  mesela burada bu sahne girsin
+22:45  gördüğünüz gibi sahne değişti ben burada
+22:48  bu videoyu sağ almak istiyorum ama her
+22:51  ikisini de sağa doğru sürüklemek
+22:52  istiyorum diyelim ki Basılı tutup şöyle
+22:56  sürükleyerek ikisini seçip hareket
+22:58  ettirebilirim ya da en pratik A'ya
+23:01  bastığımız zaman dikkat edin bakın
+23:03  araçlar arasında tıklamasam bile geçiş
+23:05  yapabiliyorum bir A'ya basıyorum bir V
+23:07  ye basıyorum ve selection tool a görmüş
+23:10  olduğunuz gibi
+23:12  ne işe yarıyor şimdi dikkat edin
+23:16  toplu bir şekilde seçim yapmış olduğunuz
+23:19  yerden itibaren toplu bir şekilde
+23:22  hareket ettirme imkanı sağlıyor Bunlar
+23:24  ciddi zaman kazandıran özellikler ya da
+23:28  basılı tuttuğumuz zaman burada dikkat
+23:30  edin çift A'ya basarsak da bu sefer
+23:33  bakın Ford değil ve kurt var yani geriye
+23:36  doğru hareket ettirme şimdi A'ya
+23:39  basıyorum şöyle hareket ettirdim bir
+23:41  çifte basıyorum ve A'ya basıyorum
+23:42  gördüğünüz gibi bu sefer
+23:45  diğer tarafa doğru hareket ettirebilirim
+23:47  Yani bunun yönünü bu şekilde
+23:49  ayarlayabilirsiniz a ve shift zaten
+23:51  bakın okların değiştiğini görebilirsiniz
+23:54  bu ikisinin farkında çok basit bir
+23:56  şekilde göstereyim mesela A'ya bastım
+23:58  ben burayı seçersem bütün hepsini
+24:01  götürür Ama sadece Şurayı seçersem zaten
+24:03  bakın üzerine tıkladığınızda seçim
+24:05  yaptığınız alanı gösteriyor Bu şekilde
+24:07  ileri geri alabilirim Ama mesela bu
+24:09  sabit kalsın sadece şunu sola sürüklemek
+24:12  istiyorum işte bunu standart ileri
+24:15  aracıyla yapamazsınız çünkü hepsi
+24:17  hareket eder ama burada shift'e basarak
+24:19  yaparsanız Sadece bu videoyu sağdakini
+24:23  oynamadan hareket ettirebilirsiniz bu da
+24:25  aklınızda bulunsun başlangıçta biraz
+24:27  karışık gelebilir ama bu En azından a
+24:30  tuşunu bilmenizde fayda var bir diğeri
+24:32  ise
+24:34  C'ye bastığınız zaman bir videoyu kırpma
+24:37  işlemine yarıyor bakın istediğim kadar
+24:39  kırpıyorum
+24:41  sonra üzerine seçip backspace'e basıp
+24:43  gördüğünüz gibi istediğimiz sahneleri şu
+24:46  an bakın sildim
+24:49  çok basit Ama oldukça etkili Peki bunu
+24:52  nerede kullanacağız Mesela ben bunları
+24:54  siliyorum şimdi şu videoyu içeriye
+24:57  aktaralım Şimdi şöyle bir YouTube
+24:58  videosu var gördüğünüz gibi başlangıçta
+25:01  hata var Mesela ben bu hatayı silmem
+25:04  lazım bunu yapmanın
+25:06  yöntemin razer tool'a gelip şu
+25:08  baştangıcı siliyorum
+25:10  Daha doğrusu razer ayırıyorum siliyorum
+25:13  ve şu boşluğa tıklayıp Express
+25:16  yaptığımda artık videomu başlangıcı
+25:18  gördüğünüz gibi burası oldu buradan
+25:20  başlıyor Bu birinci yöntem şimdi bir
+25:24  diğer yöntem ise bunu buraya alalım
+25:26  şimdi dikkat edin ben burada ripple
+25:29  geldiğim zaman şuradan şöyle sola doğru
+25:31  sürüklersem de bu işlemi yapacaktır
+25:34  gördüğünüz gibi
+25:35  Bu da özellikle kırpılacak alanı yapıp
+25:39  seçip oraya yapıştırma işleminde işimize
+25:42  yarıyor bakın dikkat edin tekrar
+25:43  alıyorum ve bırakıyorum işte bu şekilde
+25:47  kırpma işlemini yapabiliriz Hatta Burada
+25:49  dikkat edin bitişine geliyorum Şurayı
+25:52  kırpacağım Örneğin kırpıyorum
+25:55  böyle Böylece kırpabilirim Tabii bunu bu
+25:58  şekilde yapmanıza gerek yok direkt
+25:59  sürükleyerek de bitişi alabilirsiniz
+26:01  Böylece videomun doğru aralığını seçmiş
+26:04  oldum diyelim ki Arada hata var C'ye
+26:07  basıyorum bu aradaki hatayı siliyorum
+26:09  boşluk kalmaması için Back space'e
+26:11  basıyorum ya da buradan sürüklüyorum ve
+26:14  tabi Burada V tuşuna da basıyorum dikkat
+26:16  edin mesela C'ye basılı kalırsa razer to
+26:20  kalır kontrol Z ile yaptığım işlemi geri
+26:23  alıyorum şu an ama ben burada A'ya
+26:25  basarsam da şu şekilde hareket
+26:28  ettirebilirim Burada şimdi işinize
+26:30  yarayacak ve önemli bir noktaya değinmek
+26:32  istiyorum baya önemli dikkat edin hemen
+26:35  burada bizim 3 tane farklı aracımız var
+26:38  burada bilmeniz gereken şu; snapchat'in
+26:41  var şimdi şurada bir Magnet işareti
+26:43  olduğunda görüyorsunuz Bu Bende her
+26:45  zaman aktiftir Peki bu nedir
+26:47  Şöyle ki Zoom yapayım iyice daha rahat
+26:49  göstereyim
+26:51  Bir videoyu Hatta şöyle buraya da bir
+26:54  video ekleyelim örnek olması için şimdi
+26:57  dikkat edin kırparken
+27:01  şöyle kırptım
+27:03  rastgele bir şekilde kırpıyorum ben bu
+27:05  videomu şuraya alacağım diyelim bakın
+27:07  üzerine geliyor kayıyor burada işte
+27:10  snape burada otomatik bir şekilde bakın
+27:14  oraya oturuyor Kendisi Yani daha pratik
+27:17  bir şekilde bakın yaklaştırdığınız an
+27:20  hop yapışıyor oraya
+27:23  fark etmişsinizdir Ama mesela kapalıyken
+27:27  deneyelim bakın gördüğünüz gibi
+27:29  yapışmıyor bu da yanlışlıkla videonun
+27:31  istemeden şöyle üzerine koyabilirsiniz
+27:35  bakın şöyle üzerini kapatabilirsiniz
+27:37  yukarı kaydırdınız bakın yanlışlıkla
+27:39  üzerine gelebilir şuralarda Hani bunlar
+27:41  hassas şeyler ama bunu
+27:43  aktifleştirirseniz bakın hop yapışıyor
+27:46  hop buraya bırak biraz daha Yaklaştır
+27:48  bitti işte bu hatayı engelliyor doğal
+27:51  olarak bunu mutlaka aktifleştirin bu da
+27:53  aklınızda bulunsun şimdi o zaman artık
+27:54  gerçek hayat örneklerine geçelim ve bu
+27:57  videomuzu beraber düzenleyelim en güzel
+27:59  yöntem artık uygulayarak öğrenmek
+28:01  yaşanılan problemleri uygulayarak çözmek
+28:03  olacaktır burada ben bu şöyle bir videom
+28:06  var Bu videomun sesten başlayalım ses
+28:09  seviyesine bakıyorum Çünkü sese göre
+28:10  video düzenleyeceğim
+28:12  ses seviyesi çok düşük Çünkü bunu
+28:15  nereden görüyorum hemen sağ tarafta
+28:17  dikkat edin ses seviyesini maksimum
+28:19  yerde
+28:21  24-20 civarına ulaşıyor Oysa bizim
+28:24  şurada 6'lara çıkmamız lazım şimdi
+28:27  Premier Mükemmel bir program Çünkü bu
+28:30  ses seviyesinin idealini bize gösteriyor
+28:32  Şöyle ki ikisini de seçiyorum sağa
+28:34  tıklıyorum audio Game var burada
+28:36  tıklıyorum ve burada dikkat edin pik
+28:39  kısmında eksi
+28:42  17,8 yazıyor yani benim bu ses dosyamın
+28:46  içerisindeki en yüksek ses seviyesi bire
+28:50  17.8 düşük O zaman bizim ortalama Ben
+28:53  bunun bir tık üstüne referans alacağım
+28:55  18 yaparak ses seviyemizi yükseltmeliyiz
+28:58  şimdi bakalım
+29:00  Neyse Burada olduğumuz için teşekkür
+29:02  ederim daha fazla ipucu gördüğünüz gibi
+29:04  çok daha iyi oldu belli noktalarda hala
+29:07  düşük bunu arttırabiliriz tekrar şu
+29:09  özellikle şu bölümü şöyle seçip 2 tane
+29:12  de arttırıyorum güzel şimdi şöyle
+29:15  bakalım
+29:18  ideal seviyeye getirdik güzel bir
+29:21  sonraki adım ise Mesela ben bu videomu
+29:23  düzenleyeceğim bir düzenleyeyim bakalım
+29:28  onun başlangıcında şurada gereksiz bir
+29:31  boş alan var yani 2000 misal diye ama
+29:35  sahneye ama bunu yok edebilirim Şimdi
+29:38  burada C'ye basarak da bunu silebilirim
+29:40  ama daha pratiğinden bahsedeyim size hiç
+29:43  burada Aslında ripple de şöyle
+29:46  uğraşmanıza gerek yok daha kolayından
+29:48  bahsedeceğim
+29:50  q ve w
+29:51  q'ya basarsam otomatik bir şekilde o
+29:54  sahnemi kırıp sola atar bakın nereye
+29:57  kırpmak istiyorsan basıyorum pat gitti
+30:01  q'ya bastım mesela şurası
+30:05  bakalım başka bir yerine dediğim
+30:08  burada bir hata var
+30:11  bunu sağa doğru alalım
+30:17  biraz da bakın sesteki hatadan
+30:21  Mesela bu sefer sağ tarafını silmek
+30:23  istiyorum
+30:25  q'ya basarsam öncesi gider
+30:29  hop buna basıyorum sonrası gitti işte bu
+30:32  araçları kullanmaya kendinizi alıştırın
+30:34  Bunu farklı bir videoda da
+30:35  örneklendirelim mesela ben bu videomu
+30:37  şöyle Hatta ne yapalım
+30:40  Mesela şöyle bir sahne var bunu içeriye
+30:43  aktarayım
+30:44  burada içeriye aktardığım zaman
+30:49  mesela şu bölümü sileceğim şimdi burada
+30:52  q'ya basarsam bütün kanalları silecektir
+30:54  dikkat edin doğal olarak böyle
+30:57  senaryolarda q'yu kullanamadık tek kanal
+30:59  çalışıyorsak
+31:01  q ve w'yu kullanabiliriz aklınızda
+31:03  bulunsun Buna ek olarak ise ben
+31:05  başlangıcına bakayım mesela şuradan
+31:07  başlasın şöyle sola alalım fakat
+31:10  Teşekkür ederim daha fazla Şimdi şöyle
+31:13  bir problem oldu benim bu videom 4K ama
+31:17  sekansım 1080 O zaman bu sahnem zoomlu
+31:20  gözüküyor yani yaklaşmış bunu düzeltmek
+31:23  için şöyle bir yöntem var İki yöntemden
+31:25  bahsedeceğim biri pratik yöntem biri
+31:27  doğru yöntem sağ tıklayıp Burada dikkat
+31:30  edin hemen alt tarafta Skate frame
+31:33  dersem
+31:35  sahnemi otomatik olarak bakın zoomdan
+31:37  çıktı Normalde şöyle gözüküyordu buradan
+31:41  görmüş olduğunuz gibi uzaklaşmış olduk
+31:44  mükemmel
+31:47  bir diğer yöntem şimdi bunu da şöyle
+31:49  silelim hemen sol üst tarafta dikkat
+31:52  edin Burada bizim efekt kontrol
+31:54  panelimiz var bu panelimize geçiş
+31:56  yaptığımız zaman burada ana başlıkları
+31:59  ele alalım video kategorisi içerisinde
+32:02  motion ve opacity'i görüyoruz motion'a
+32:06  geçiş Yapacak olursak bizim zaten bakın
+32:08  üzerine tıkladığım zaman çevresinin
+32:10  Şöyle mavi olduğunu görebilirsiniz Bu da
+32:13  şu buradan videomuzun konumunu sağ ve
+32:17  sola olacak şekilde daha doğrusu yukarı
+32:19  olacak şekilde arttırabiliriz sol taraf
+32:21  dikkat edin sağ sol konumunu ayarlamadır
+32:24  buradan sayısal bir değer de girebiliriz
+32:26  piksel karşılığıdır bu ya da buradan
+32:29  mesela geri alalım
+32:31  üzerine basılı tutup şöyle sağa doğru
+32:34  mouseumuz sürükleyerek de konumunu
+32:37  ayarlayabiliriz Mesela bir görsel
+32:38  ekleyeceğimiz zaman bir logo
+32:40  ekleyeceğimiz zaman Hatta şöyle bir
+32:42  örnek vereyim mesela görmüş olduğunuz
+32:44  gibi bir ona işareti ekledik bunun
+32:46  konumunu değiştireceğiz Üzerine
+32:47  tıklıyorum burada efekt kontrol paneli
+32:50  içerisinde motion'da pozisyonu bakın
+32:53  İstediğim yere videonun alabilirim
+32:54  küçültmek için şuradan
+32:58  yaklaştırıp büyütebiliyorum mesela 50
+33:01  verirsem küçülür 150 verirsem büyük olur
+33:03  Ben burada bunu Mesela şöyle yapıp
+33:07  Hatta istersem şöyle sağa doğru ve aşağı
+33:10  doğru alabilirim ya da daha pratik
+33:12  üzerine tıklayın sürükle bırak
+33:14  mantığıyla İstediğiniz yere
+33:16  alabilirsiniz sonra şuraya alalım
+33:18  bakalım çok ama
+33:22  gördüğünüz gibi bu şekilde
+33:24  ekleyebilirsiniz yani olayın özetinde
+33:27  burada konumunuza ayarlıyoruz burada
+33:29  scale boyutunu ayarlıyoruz Tabii Sadece
+33:32  bunlar değil istersek Buradan
+33:35  rotasyonunu da hani burada Hatta rahat
+33:38  görmeniz için şöyle büyüteyim
+33:40  rotasyonda eğik hale getirebiliriz ters
+33:43  çevirebiliriz Bu tamamen bize kalmış
+33:45  burada rotasyonu değiştiriyoruz şimdi şu
+33:48  bölüm önemli ama başlangıçta çok önemli
+33:52  bir şey değil Çünkü bu bizim Merkez
+33:54  noktamızı değiştiriyor doğal olarak Bu
+33:57  biraz farklı ve teknik bir konu şu
+33:59  bölümü kullanmanıza gerek yok Bunu
+34:01  rahatlıkla Söyleyebilirim ama şunu
+34:03  bilmekte fayda var Uniform scale
+34:05  dediğimiz şey çerçeve boyutu Daha
+34:08  doğrusu çerçeve oranıdır bunu
+34:11  sabitlemedir mesela ben bunu kapatırsam
+34:14  dikkat edin şimdi bakın burada bu
+34:16  bölümlerin zaten isimleri de değişti
+34:18  bakın skill sabitken
+34:20  şimdi dikkat edin artık şu bölüm
+34:23  deaktifken aktif hale geldi ve buradan
+34:25  yatay ve dikey eksenlerde
+34:29  büküp değişiklik yapabilirim bu burada
+34:32  çok önemli değil ama mesela hani şöyle
+34:35  bir sahne var Ben bu sahneyi hemen örnek
+34:38  veriyorum Hani yatay hale getireceğim
+34:40  şöyle abartacağım bir şeyi bunu
+34:42  yapabilirim sadece komik olması için bir
+34:45  portreye hani şöyle abartı bilirsiniz
+34:49  güzel mi değil ama komik mi komik yani
+34:53  duruma göre kullanılabilir Onu söylemeye
+34:55  çalışıyorum güzel şimdi Buna ek olarak
+34:58  ise hemen burada efekt kontrolde opasite
+35:02  var opacity girmek lazım o da opaklık
+35:06  mesela ben bu videom oynuyorken
+35:09  arka planda da
+35:12  şöyle bir şey olsun istiyorum diyelim ki
+35:14  şu videomu içeriye aktarayım
+35:17  yavaş şöyle bakın iki video iç içe
+35:21  şeffaf hale getirdim
+35:23  başladı yeri aynı yapalım
+35:26  gördüğünüz gibi Bu arada güzel oldu
+35:30  Bir de videonuzun opaklığını
+35:32  değiştirebilirsiniz hemen şuradan hani
+35:35  az olur çok olur bu videoya göre değişir
+35:37  ama temel olarak bunu bilmekte fayda var
+35:40  şimdi o zaman bir sonraki adıma geçelim
+35:42  bizim burada work space'lerimiz var
+35:45  demiştik caption'ın grafikse geçiş
+35:47  Yapacak olursak dikkat edin
+35:49  artık videomuzda alakalı çeşitli
+35:52  işlemler yapabileceğimiz bir bölüme de
+35:54  geçiş yapmış olduk bu da nedir bizim
+35:56  burada farklı belli başlı şablonlarımız
+35:59  var aşağı doğru ineyim Mesela diyelim ki
+36:03  klasik bir title basılı tutup şöyle
+36:06  sürüklüyorum videoya bırakıyorum
+36:08  oynatıyorum
+36:11  gördüğünüz gibi şöyle bir hatta daha
+36:14  rahat görmeniz için büyüteyim şöyle bir
+36:16  video oldu Daha doğrusu yazı ekledik Ama
+36:19  bu yazıyı değiştirmek istiyoruz Üzerine
+36:21  tıklayalım diyelim ki
+36:24  şöyle silelim yeni video olarak yazdık
+36:28  Burada da bölüm 1
+36:31  Hatta şunu silelim şöyle yazalım
+36:33  gördüğünüz gibi yazımızı değiştirdik Bir
+36:36  de ben burada yazımın üzerine tıklarsam
+36:39  bakın burada yazılı olan bütün her şeyi
+36:40  görebiliriz yeni videoya Geldim aşağı
+36:43  doğru iniyorum text kısmından fontumu
+36:47  değiştirebilirim mesela bunu örnek
+36:49  olması için şöyle bir şey yaptık farklı
+36:51  bir şey yapalım Mesela ben buradan
+36:55  rastgele bir tane seçeyim şöyle şov kart
+36:58  Gotik diyor
+36:59  güzel Hani örnek yeni bölümü de ben
+37:03  uyumlu olması için benzer bir şey
+37:05  yapalım
+37:07  Bu sefer daha Yalın bir yazı olsun ve
+37:11  mesela okunaklı olması için de fontumu
+37:13  ben burada biraz daha büyütmek istiyorum
+37:15  şöyle
+37:17  Hatta pardon
+37:20  güzel Bu arada bu font da fena değil
+37:23  Şöyle kalsın Tabii ki burada fontumuzu
+37:26  Mesela Hevi hale getirebiliriz işte
+37:28  italik yapabiliriz burada farklı ayarlar
+37:30  var Her fontta bunlar aynı değildir
+37:33  fonton değişiklik gösterebilir fonta
+37:36  göre bakarsınız ve alt tarafta da
+37:39  aslında farklı ayarlamalarımız var
+37:40  mesela yazımızın rengini buradan
+37:43  değiştirebiliriz
+37:45  ya da yazımız beyaz kalsın Şimdi ben
+37:48  bunu Bold yapayım ve biraz küçülteyim
+37:51  çok büyük oldu şöyle konumunda aşağı
+37:53  aldım tam ortada olsun güzel ve aynı
+37:57  zamanda strok var stroke çerçeve
+37:59  çerçevesini mesela bunun pek çok
+38:02  youtuber çok sık kullanır Mesela şöyle
+38:04  bir çerçeve ekleyebilirsiniz
+38:06  diyelim ki şöyle siyah Hani örnek
+38:09  okunabilmesi için genelde amatör
+38:11  gözüküyor bazı fontlarda güzel ama benim
+38:13  çok Tercih ettiğim bir şey değil daha
+38:15  çocuksuz şeylerde genelde yakışıyor ya
+38:17  da duruma göre diyeyim bu şekilde filde
+38:20  dolgu içirirsini tamamen seçiyorsunuz
+38:23  ana renginiz stroke
+38:26  gördüğünüz gibi tabi buradan
+38:28  kapatarsanız kapatacaktır şimdi burada
+38:30  background var bir arka plan rengi de
+38:33  ekleyebilirsiniz şu şekilde bu arka
+38:36  planı ne kadar şeffaf olacağı ne kadar
+38:39  büyüklükte ya da ne kadar açılı geleceği
+38:41  gibi ayarlamaları şuradan yapabilirsiniz
+38:43  aklınızda bulunsun Mesela şöyle tamamen
+38:46  de olabilir işte küçültüsünüz
+38:50  köşeleri yumuşatırsınız her şeyi
+38:53  yapabiliyorsunuz bir alt tarafta ise
+38:55  kapattım ben şimdilik Shadow Shadow da
+38:58  gölge şu anda hafif bir gölge var ama
+39:01  çok hafif mesela bakın şöyle büyütürsem
+39:04  Buradan da bu arada Zoom yapıyoruz daha
+39:06  rahat görmeniz için biraz Zoom yapayım
+39:08  bakın görmüş olduğunuz gibi
+39:13  Buradan da bir gölge ekleyebilirim
+39:15  burada gölgenin konumu mesela tepede mi
+39:18  sağda mı bunu ayarlıyoruz
+39:20  ve burada da ne kadar uzaklıkta olacağım
+39:23  Mesela ben genelde şöyle kullanırım
+39:25  biraz daha aşağı doğru ve
+39:28  tavsiyem de şu bunu böyle tamamen
+39:30  açmayın şöyle hafif yapın 45 gibi
+39:33  değerlerde daha şık gözükecektir bence
+39:36  tabii ki siyah değil isterseniz farklı
+39:38  renklerde gölgelerde ekleyebilirsiniz bu
+39:41  size kalmış Buradan da rengi seçiyoruz
+39:43  ve olayın temel mantığı da bu yazımızın
+39:47  fontu boyutu işte türü aynı zamanda
+39:51  şuradan konumu
+39:54  yükseklik ayarı Tabii iki tane paragraf
+39:57  arası yükseklik bu ya da yatay yönde mi
+40:00  dikey yöntemi Mesela şöyle sıkıştıra
+40:03  gibi bütün kişiselleştirmeleri Buradan
+40:06  yapıyorum O zaman şöyle yapalım şimdi
+40:08  ben burada A'ya basıyorum bütün videomu
+40:10  sağa doğru alıyorum bu yeni video
+40:12  yazısını başı oluyorum ve bunun arka
+40:14  planına şöyle bir
+40:16  bunu değil Mesela şunu ekleyelim Ama
+40:18  burada da yazı okunaklı olması için
+40:20  efekt kontrole gelip opaklığını biraz
+40:23  düşürüyorum Mesela şimdi bakalım
+40:27  hop yeni video diye geldi mükemmel bir
+40:31  sonraki adım adım videomuza Bir de müzik
+40:33  eklememiz lazım
+40:35  sonra mesela burada geliyor
+40:38  şurada bunu bitirelim ve konuşma girsin
+40:41  Öyleyse
+40:43  gördüğünüz gibi normal video geldi
+40:45  renklendirmeye daha sonra deneyeceğiz
+40:47  şimdi bir müzik ekleyelim Ben burada
+40:49  müzik içinde
+40:50  epidemik sanatı tercih edeceğim şimdi
+40:52  epidemik Santa girdiğimiz zaman ilk
+40:53  olarak bizi bu sayfada kanalımızda uygun
+40:56  olan müzikleri öneriyor alt tarafta da
+40:58  yine sevebileceğimiz farklı müzikler var
+41:01  tabi farklı temaları da burada görüyoruz
+41:03  mesela Benim müziğim Ne hakkında Ben
+41:05  vlog hakkında Mesela bir video çekiyorum
+41:07  burada vlogu seçelim otomatik listeler
+41:10  de var içerisinde Böylece pratik bir
+41:12  şekilde bulabiliyorsunuz Mesela diyelim
+41:13  ki Challenge
+41:21  güzel eğlenceli müzik
+41:25  burada müziklerin hızı süresi türü her
+41:29  şeyi görebiliyorsunuz mesela vokal var
+41:30  mı yok mu gibi
+41:36  bu güzel daha dinlemeden videoya uygun
+41:40  olacağını şey yaptım
+41:41  epidemiksan dediğim gibi baya detaylı
+41:43  program sizi girip kendiniz
+41:45  kurcalayabilirsiniz şimdi indirdiğim
+41:47  müziği basılı tutarak alt Tap ile
+41:50  Premiere geçtim ve projemin içerisinde
+41:52  şöyle aktarıyorum burada istersek basılı
+41:55  tutup Time Linea da aktarabilirim şu
+41:58  şekilde ama bunu yapmanızı tavsiye etmem
+42:00  Çünkü bazen bu kanalda farklı ses
+42:03  efektleri olabiliyor onun üzerine
+42:04  ekliyorsunuz yanlışlıkla O yüzden
+42:05  alışkanlığınız şu olsun sıfırdan yapayım
+42:08  buradan alın burayı seçin ya da mesela
+42:11  buraya aktarmak istiyorsunuz
+42:12  indirilenlerde indirilenlerden buraya
+42:14  aktarın şimdi müziğimizi Aksa artık
+42:17  bakalım
+42:19  burada üzerine tıklayarak sol tarafta
+42:21  önizlemesini görüyorum
+42:25  güzel
+42:28  geriye aktarmak istiyorum şimdi basılı
+42:30  tutarak edin gereksiz yere videomu
+42:32  uzatıp ya da burayı kırpıp o şekilde
+42:35  yapmam lazım yine daha pratiğinden
+42:37  bahsedeyim müziğimin hangi aralığını
+42:41  almak istiyorsam buradan iyi ve o'yu
+42:43  kullanabilirim bakalım
+42:46  mesela şu baştaki
+42:49  bir saniyeye gerek yok şimdi Birinci
+42:51  saniyeden başlasın ıyiye bastım bakın
+42:53  dikkat edin seçim bölümü geldi ve
+42:57  şuraya kadar olsun o'ya basıyorum bakın
+42:59  aralığı seçtik görmüş olduğunuz gibi Ben
+43:02  basılı tutup şimdi Time Halime
+43:04  sürüklersem artık sadece
+43:06  seçim yaptığım alanı içeri aktarım
+43:08  Mesela daha uzun istiyorum Buraya o'ya
+43:10  bastım hop Bu bölüme aktardım ya da
+43:12  diyelim ki ben müziğin şu Durağan
+43:14  bölümünü almak istiyorum ses
+43:15  seviyesinden bunu tahmin ediyorum hop
+43:18  sadece o bölümün içeriye aktardım İşte
+43:20  bu şekilde
+43:22  işlem yapabilirsiniz Hatta bunu videoda
+43:24  da mesela bu video Bakalım burada
+43:27  başlıyor mesela sadece şuradan başlasın
+43:28  istiyorsunuz ı ve o'ya basın aktarın
+43:31  çözüm yapayım bakın sadece o aralığı
+43:34  içeriye aktardık İşte bu şekilde işlem
+43:37  yapabilirsiniz Bu da aklınızda bulunsun
+43:39  bunları alışkanlık haline getirmekte
+43:40  fayda var Ben de videomun şöyle seçtim
+43:44  güzel aktaralım Şöyle bakacak olursak
+43:47  ses efekti ekledik belli başlı daha
+43:51  sonra müzik ekledik ve aynı zamanda yazı
+43:53  ekleyerek Hallettik bakalım
+44:01  bir şey oldu ses seviyesi çok yüksek
+44:03  geliyor
+44:05  yüksek kalıyor bunu düşürmemiz lazım
+44:06  Burada iş birazcık zorlaşıyor ama bunu
+44:09  yapabileceğinizi düşünüyorum keyframe
+44:11  Demek Şimdi frame ekleyerek Hemen şurada
+44:14  bir çizgi görüyorsunuz
+44:15  bu çizgiyi düşürerek Teşekkür ederim ses
+44:19  seviyesini düşürebilirsiniz
+44:20  arttırabilirsiniz ama başlangıçta ses
+44:23  seviyesi yüksek olsun sonra düşsün
+44:24  İstiyorsanız burada
+44:27  Şuraya bir Keyif veren eklemeniz lazım
+44:28  Bakın Şu an ekledim eklemek için de
+44:30  kontrol tuşuna basıyorum ve şu bölümden
+44:34  itibaren alçı alsın istiyorum Bir tane
+44:36  de buraya ekledim ve ikinciyi aşağı
+44:38  doğru çekiyorum Böylece ses seviyem
+44:41  düşük ve artıyor ya da tam tersi ses
+44:44  seviyen videonun başlangıcında yüksek
+44:45  sonra benim konuşmam girince burada
+44:48  konuşmam olduğunu görüyorum düşüyor
+44:50  şimdi bakalım
+44:53  Öyleyse Burada olduğumuz için Çok ani
+44:56  bir düşüş oldu o yüzden şöyle yumuşak
+44:58  bir düşüş olsun
+45:04  çok daha temiz bir geçiş elde etmiş
+45:06  olduk bu şekilde ilerliyor işler
+45:11  buraya bir rol girdi Sonra bunun üzerine
+45:14  ben bu videomun örnek olması için şu
+45:17  aralığını istiyorum ve koyuyorum ve hop
+45:19  bu oldu Dikkat edin
+45:22  sesin üzerine yanlışlıkla müziğin
+45:24  üzerine eklemiş oldum işte bunu yapmamak
+45:26  gerekiyor o zaman burada ne yapacağız
+45:27  hemen öğrendiklerimizi hatırlayalım ses
+45:30  kanalını burada kapatıyorum sadece bunu
+45:32  aktarıyorum
+45:34  İşte bunlar küçük ama işinize yarayacak
+45:36  ipuçları bir diğeri ise şimdi Şundan da
+45:39  bahsetmek istiyorum bizim burada farklı
+45:40  Time Line'a değinmediğimiz şeyler de var
+45:43  hemen burada kilitleri görüyoruz Bu
+45:45  kilitler
+45:47  kitlersek bu kanalımızı kitleriz artık
+45:49  burada hiçbir işlem dikkatini yapamayız
+45:51  özellikle bir kanalda işlem yaptınız
+45:54  artık orada işlem yapmak istemiyorsunuz
+45:55  yanlışlıkla da o zaman burada
+45:57  kitleyebilirsiniz ya da diyelim ki ben
+46:00  sadece videomdaki müziği duymak
+46:02  istiyorum o zaman şurada solo'yu
+46:04  seçersem
+46:09  diğer kanallardaki sesler
+46:10  duyulmayacaktır ya da bunun müota
+46:12  alırsam Sadece bu kanalı sessize alırım
+46:16  ya da diyelim ki sadece konuşmayı
+46:19  sessize aldım şu anda iki tane ses
+46:21  olduğu için hani birbiriyle oluyor örnek
+46:23  ama çok fazla kanal olsa da bir sürü
+46:26  müzik olsa ses efekti olsa bile yine
+46:28  buradan ya Sadece bu kanalı duyayım ya
+46:31  da bu kanalı sessize alayım buradan
+46:32  aktifleştire bilirsiniz hatırlayacak
+46:35  olursanız videonun başlangıcına ne
+46:37  demiştim imput ve outputtan bahsetmiştim
+46:39  burada edite geldiğimiz zaman
+46:41  ayarlamalarımızda a diyor hardw şimdi
+46:44  açılacak burada input var Bu da mikrofon
+46:47  biz aynı zamanda istersek mikrofon kaydı
+46:50  alabiliriz bunu yapmakta çok kolay hemen
+46:53  burada doğru mikrofonu seçmeniz lazım
+46:55  orada inputu mesela nereden başlayarak
+46:58  kayıt almak istiyorsunuz burada gelip
+47:00  öle basıyorsunuz Ben videomun
+47:02  başlangıcından itibaren kayıt almak
+47:04  istiyorum ıyya
+47:06  başlangıç aklınızda bulunsun şurada bir
+47:08  mikrofon görüyorsunuz burada Voice Over
+47:10  Record yazıyor buna bastığınız zaman
+47:12  geri sayacaktır ve artık gördüğünüz gibi
+47:16  tabi ben şu anda sesler de açık olduğu
+47:18  için karışıyor Ama olayın özetini
+47:20  buradan kayıt alabilirsiniz Ben de şu
+47:22  anda bilerek aktifleştirmedim Çünkü arka
+47:25  planda ses kaydı aldığımdan dolayı siz
+47:27  burada dediğim seçimi yaparak bu şekilde
+47:29  seslendirme de yapabilirsiniz aklınızda
+47:31  bulunsun gelelim bir sonraki aşamaya
+47:34  burada bizim
+48:36  dahili olan ücretsiz bir şekilde gelen
+48:39  Mesela bu Hatta şöyle örnek olarak
+48:41  ekleyelim bunları yukarı alayım bunu
+48:43  şuraya alayım
+48:45  Bakın şimdi
+48:48  hemen şuraya mesela yazalım
+48:52  sosyal medya atıyorum
+48:54  ben buraya diyelim ki met
+48:58  Loss yazdım
+49:01  Instagram'dan takip etmeyi unutmayın
+49:04  diye yazdık örnek olması için ya da
+49:06  sadece Instagram yazabilirsiniz bu Tabii
+49:08  ki size kalmış şuradan şöyle çok
+49:11  okumaksız oldu şöyle büyütelim biraz
+49:14  güzel mesela bunun şöyle konumunu da
+49:17  sola alalım
+49:19  bakalım şimdi
+49:22  bu şekilde Tabii ben şu anda konumunu
+49:25  vesaireyi bunların oynamadım şunu şöyle
+49:28  sabitleyelim bunu buraya Hatta şöyle
+49:30  toplu bir şekilde efekt kontrolden
+49:33  aşağıya alabiliriz hatta bunun üzerine
+49:36  tıklayıp arka planı Ben mavi istemiyorum
+49:38  şöyle kırmızı istiyorum bitiş noktası da
+49:41  örneğin ne olsun sarıya doğru olsun Hani
+49:44  instagramı çağrıştırsın gibi şey de
+49:48  yapabilirsiniz tabi Burada font dediğim
+49:50  gibi hem font çok yanlış oldu yani baya
+49:52  çirkin bir fond Mesela ben burada örnek
+49:56  olması için şöyle bir şey yapalım mesela
+49:59  şuraya et metal yazalım
+50:03  alt tarafta da sadece Instagram yazalım
+50:09  bunu da şuraya alırsak
+50:19  Hani bu şekilde ekleme yapabilirsiniz
+50:22  olayını özetinde kişiselleştirerek Hani
+50:25  aklınızda bulunsun diye söylüyorum şimdi
+50:27  Buna ek olarak sesi öğrendik müziği
+50:29  öğrendik son bir aşama kaldı renk
+50:31  aşaması şimdi renk aşaması için de
+50:33  yapmamız gereken buradan videomuzun
+50:36  üzerine değil birden fazla videomuz
+50:37  olduğu için
+50:39  değeri oluşturuyorum tamam diyorum bunu
+50:41  alıp hemen şuraya sürüklüyorum ardından
+50:45  workspace'ten gelip colora geçiş
+50:48  yapıyorum alt shift 5 Şimdi burada renk
+50:51  işlemini yaparken ecmain yeri seçmemiz
+50:53  gerekiyor ve hemen burada dikkat edin
+50:55  Basic correction var lumetri Scope
+50:57  detaylı Ben sadece renk düzenlemesi
+50:59  üzerine ayrı bir eğitim seti
+51:01  hazırlamıştım güdemi de ona Ayrıca
+51:03  bakabilirsiniz açıklamaya bırakıyor
+51:04  olacağım çünkü çok detaylı bir konu
+51:07  burada işte pozlamadır parlaklık
+51:10  kontrast mesela burada kontrast
+51:12  vermeliyiz işte highlight Tabii bunları
+51:14  kafamıza göre değil Burada ben Scope her
+51:18  referans alarak yapıyorum ardından
+51:20  gölgeleri biraz düşürmem lazım Beyazlar
+51:23  şöyle hafif artmalı
+51:26  siyahlar düşmeli
+51:29  sonrasında tekrardan şu bölümü
+51:31  düzeltebiliriz Ve tabii ki
+51:33  saturation biraz gelmeli renk olarak
+51:39  güzel Şimdi benim kendi videolarımda da
+51:42  Kullanmış olduğum burada bir loot var
+51:43  metrouse diye geçiyor ben bunu
+51:46  arttırıyorum gördüğünüz gibi videom
+51:48  normalde şu şekilde iken asıl daha iyi
+51:52  hale geldi tabi Burada şunun birazcık
+51:54  düşürmekte fayda var Bu arada benim
+51:56  hazırlamış olduğum bu look'ları almak
+51:59  isterseniz de Mehmet uzun.com'a
+52:01  girerseniz orada mevcut yine like room
+52:04  içinde mevcut en üst taraftan da buradan
+52:06  beyaz ayarını ayarlıyoruz zaten bunları
+52:10  biraz kurcalarsanız kafanızda
+52:11  canlanacaktır hani pozlama kontrast en
+52:13  parlak alanları gölgeli alanlar Beyazlar
+52:16  siyahlar Creative geçersek burada Ferit
+52:19  film dersek en siyahı biraz şurada
+52:21  arttıracaktır ama bunu çok yapmak
+52:24  sağlıklı değil Atıyorum ki keskinlik
+52:27  eklemek bakın nasıl Keskin hale geldi
+52:30  ama bunu çok eklersek de yapay olur
+52:32  vibrans ayrı bir konu şöyle hafif biraz
+52:36  da arttırmak gerekiyor Burada vibras'ta
+52:38  mesela
+52:39  PlayStation doygunluğu arttırırsak bütün
+52:41  tonlar artar vibransta düşük tonlar
+52:44  sadece artar aklınızda bulunsun burada
+52:46  renk dengesi Belki küçük çaplı şöyle
+52:49  kırmızıya doğru ekleyip bunu da biraz
+52:51  Şato
+52:53  soğuk hale getirerek bir kontrast
+52:55  ekleyebiliriz Bu arada fena olmadı biraz
+52:58  fazla oldu Şu ve şu hafif düşürebiliriz
+53:02  buradan bir dengesini ayarlayalım Evet
+53:05  şu anda bir tık daha iyi hale geldi çok
+53:08  iyi değil eksikleri var Ama olayın
+53:10  özetinde hani şu halden Şu hale getirmiş
+53:13  olduk şimdi videomuza bakalım
+53:20  Teşekkür ederim daha fazla ipucu ve
+53:22  taktik için Örneğin burada bir roller
+53:23  giriyor
+53:27  Şundan da bahsedeyim efektlere
+53:29  girdiğiniz zaman burada
+53:31  farklı seçenekler var mesela buradan
+53:34  video geçişlerine girerseniz videomuzun
+53:37  başlangıcı mesela beyazla başlasın
+53:39  diyoruz istiyorsunuz buraya
+53:40  tıkladığınızda Şimdi dikkat edin en başa
+53:43  aktardım
+53:49  gördüğünüz gibi
+53:52  Mesela bu videonun bitişi şöyle
+53:55  yapabiliriz hani şunu aşağı alıp buradan
+53:58  film düz ol dersek iç içe geçmiş şekilde
+54:01  olacak şimdi dikkat edin
+54:05  Hatta burada bitişine de yine aynısını
+54:08  ekleyelim
+54:11  hani
+54:12  düm ciğerine
+54:15  farklı geçişleri
+54:16  ekleyebilirsiniz Hatta Belki şu baştaki
+54:20  yazıyı da şu şekilde yapabiliriz Böylece
+54:23  silinerek daha şık olacak bu geçişlerin
+54:28  boyutunu da şöyle Zoom yaparak Buradan
+54:30  Bakın sürükle bırakla
+54:34  ayarlayabilirsiniz
+54:36  aklınızda bulunsun Böylece bayağı bir
+54:38  şey öğrendiğimizi düşünüyorum ama tabii
+54:40  ki öğrenilebilecek daha çok şey var son
+54:42  olarak export kısmını Yani dışarı
+54:43  aktarmaktan bahsedeceğim bir de şundan
+54:46  da bahsedeyim işte gürültü engellemedir
+54:49  noise engellemedir bunlar üzerine ayrı
+54:51  eğitim videoları gelecek bunlar gelsin
+54:53  istiyorsanız videoyu beğenmeyi unutmayın
+54:54  Dediğim gibi Sadece eğitim zaten çok
+54:56  uzundu son olarak export aşamasına geçiş
+54:59  yapalım videomuzun başlangıcını ve
+55:02  sonunu seçerek dışarıya aktaracağımız
+55:04  bölüm bunu seçmek için Mesela ben bu
+55:07  videomu böyle tamamladım Tamam şimdi
+55:09  hile aralığı o ile bittiği noktayı
+55:13  seçiyoruz ben tamamen şu an örnek bir
+55:15  sahne seçtim ardından bunun kısa yolu
+55:17  kontrol m'dir
+55:19  bastığımız zaman açılacak dikkat edin
+55:22  import edit editi yaptık export'a geçtik
+55:25  istersek burada sol üst taraftan
+55:27  tıklayarak da editte isek şu an mesela
+55:30  bunu kapattım buradan export'a basarak
+55:33  da da geçebilirsiniz aklınızda bulunsun
+55:36  ve açtığımız zaman burada dışarıya
+55:39  aktaracağımız proje bir isim vermemiz
+55:40  lazım buraya örnek proje diyorum
+55:44  konumunu seçmeliyiz masaüstü şu anda
+55:46  Tabii ki Tabii siz farklı bir yere de
+55:48  kaydetmek isteyebilirsiniz Burada da
+55:50  şimdi hazır be trade ayarlarımız var
+55:52  mesela kaliteli 1080p için bunu
+55:55  seçebilirsiniz işte atıyorum ki 4K için
+55:58  şunu seçebilirsin Bunlar hazır ayarlar
+56:01  tavsiyem şu zaten sekansınızı doğru bir
+56:05  şekilde açtıysanız Sadece yüksek bir
+56:07  trade ya da orta ya da düşük bir trade
+56:10  seçmeniz lazım Bu da o kadar çok veri
+56:12  demek şimdi bunun artı ve eksi olarak
+56:14  değerlendirmek lazım Mesela dijital
+56:16  medya için YouTube için vesaire çok da
+56:19  yüksek Android'e gerek yok Çünkü zaten
+56:20  videoyu sıkıştırıyor doğal olarak burada
+56:23  ben idealinden biraz sonra bahsedeceğim
+56:25  Bir de zaten bu değişkenlik gösteriyor
+56:27  mesela 4K 30 FPS videonun bir trade
+56:30  farklı 4K Atıyorum ki 60 fps farklı
+56:34  bütün bu değerleri YouTube'un kendi
+56:36  sitesine girerseniz kendisi gösteriyor
+56:37  şu anda Sayfada da görüyorsunuz linkini
+56:39  de bırakıyor olacağım orada kendi
+56:41  videonuzda eşleşen bir trade
+56:43  bakabilirsiniz aklınızda bulunsun ama
+56:45  tavsiyem burada hay Ya da medium olarak
+56:47  seçmeniz olacaktır detaylı işleme
+56:50  geçecek olursak Şimdi burada format var
+56:52  format çok değişiklik gösteriyor ama
+56:55  şöyle dijital Medya içime en yaygın
+56:59  olarak kullanılan şurada h264'ü
+57:02  görüyoruz Eğer ki 265'e girersek bu 10
+57:05  bit değerinde Olur YouTube bunu
+57:07  desteklemiyor zaten Yani anlamsız
+57:08  olacaktır diğeri de Blue bizim burada
+57:11  şunu seçmemiz yeterli ve alt tarafta
+57:14  videoya girdiğimiz zaman bu bölüm önemli
+57:17  şurada mor derseniz
+57:20  Şimdi burada
+57:22  rendred maksimum dip 100 maksimum render
+57:25  seçmemiz gerekiyor ve alt tarafta
+57:28  inersek Şimdi burada bunu iki kere
+57:31  seçerseniz 2 kere renderlar Hani daha da
+57:34  iyi işler
+57:35  tavsiyem Eğer ki Bilgisayarınızı
+57:38  güçlüyse vaktiniz varsa 2 yoksa biri
+57:40  seçmeniz olacaktır Burada da bir trade
+57:43  duruma göre dediğim gibi durum değişiyor
+57:47  stabil bir şey yok bunun yani videomuzun
+57:49  Biraz önce söylediğim gibi çözünürlüğüne
+57:51  FPS değerine göre değişir ona girip
+57:52  kendiniz bakarsınız bu değeri buradan
+57:54  girmeniz gerekiyor Bu da aklınızda
+57:56  bulunsun genelde 4K 30 FPS için 45
+58:00  civarı
+58:02  çözünürlük ve aynı zamanda
+58:04  kare hızı düştükçe bu değer geriye doğru
+58:07  gider aklınızda bulunsun Şimdi bunu
+58:09  yaptık güzel ardından sağ alt taraftan
+58:13  export Dediğiniz zaman videonuzu render
+58:16  almaya başlayacaktır ve dışarıya
+58:18  aktaracaktır Aslında yapmanız gereken
+58:20  tek şey bu
+58:22  ama bir ipucundan da bahsedeceğim size
+58:25  ve hata olmaması için özellikle render
+58:27  aşamasında gördüğünüz gibi şu anda
+58:28  render aldı ve masaüstünde benim örnek
+58:30  videomu şu anda görüyoruz şimdi ipucum
+58:33  şu kontrol m'ye basın ve bastığınız
+58:35  zaman dikkat edin Burada autu
+58:37  görüyorsunuz alt butta bütün
+58:40  ayarlamalarınızı görüyorsunuz mesela
+58:42  burada codyniniz nedir çözünürlüğünüz Ne
+58:46  kare hızınız ne işte render şekliniz
+58:49  progresif bunu görüyorsunuz işte renk
+58:52  uzayı işte
+58:54  render'ı nereden alıyor Harbiden mi Evet
+58:57  nvia Codec şu anda bunlar Tabii ki
+59:00  mesela nvideo Codec Mesela sizin ekran
+59:02  kartınıza göre burada küçük
+59:03  değişiklikler olabilir ama çoğunluk
+59:05  böyle ve ayarlarınız doğruysa videonuzun
+59:08  girişi ve çıkışını zaten seçtiniz bakın
+59:10  burada Range
+59:12  sears in out olarak seçili olması lazım
+59:15  entere Source derseniz tüm kaynağı yani
+59:18  Time Line'da ne varsa hepsini alacaktır
+59:24  bunları yapmayın bunları tavsiye etmem
+59:26  tavsiyem daha sonradan işlem
+59:29  yapacaksınız bakın burada görüyorsunuz
+59:30  Buradan da o olarak seçebilirsiniz şöyle
+59:33  Ama bu hatalı olabilir o yüzden diyorum
+59:37  zaten export aşaması yerine edite geri
+59:40  gelin ve buradan render almak
+59:42  istediğiniz noktayı doğru noktayı o ye
+59:45  basarak seçin ı ve o bütün sırrı bu bunu
+59:48  öğrendikten sonra exporta geçip kontrol
+59:51  m ile beraber
+59:52  kaynaklarınıza bakın ve export alın bu
+59:56  kadar başka yapmanız gereken şeylere
+59:58  değindim burada VR açık olmasın hatalı
+1:00:01  bir şekilde İsterseniz tabii ki
+1:00:02  YouTube'a doğrudan yükleyebilirsiniz bir
+1:00:04  mayo yükleyebilirsiniz burada
+1:00:05  tıkladığınız zaman hesaplarınızı
+1:00:07  bağlamanız gerekiyor Hani ben de bunlar
+1:00:09  seçili değil Ben genelde Bilgisayarımı
+1:00:10  tutmayı seviyorum ve bu şekilde
+1:00:12  yaptıktan sonra da
+1:00:15  export dediğinizde işleminiz Tamam
+1:00:16  Böylece uzun bir video oldu ama umarım
+1:00:18  ki yararlı video olmuştur desteklerinizi
+1:00:20  bekliyorum sorularınız varsa
+1:00:21  cevaplamaktan mutlu olurum kendinizi
+1:00:24  geliştirmek için mutlaka Premier
+1:00:25  eğitimine bakmanızı tavsiye ediyorum ve
+1:00:27  tekrardan Kendinize çok iyi bakın
+1:00:29  görüşürüz

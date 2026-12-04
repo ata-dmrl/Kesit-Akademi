@@ -1,0 +1,2064 @@
+00:00  Selamlar biraderlerim, propalarım. Bugün
+00:02  yine kanalın en sevdiğim video serisi
+00:04  olan sıfırdan program öğretme ile geldim
+00:06  sizlere. Bugün Premier Pro 2026'yı hiç
+00:09  bilmiyorsanız bak daha önce bu programa
+00:11  böyle logosuna hiç tıklamadıysan,
+00:13  açmadıysan belki şu an bilgisayarında
+00:15  bile yüklü değilse korkmadan
+00:16  öğrenebileceğin şekilde öğreteceğim
+00:18  kardeşim. Şimdi Capcut kullanıyor
+00:20  olabilirsiniz. Sadece işte telefonda
+00:21  edit yapıyor olabilirsiniz ve bilgisayar
+00:23  aldınız. Şimdi bu Premier Pro denen
+00:25  program profesyonel işlerinizde
+00:26  kullanabileceğiniz işte ünlü YouTuberlar
+00:28  var ya hani YouTuberların editlerini
+00:30  yapanlar işte veya sallıyorum Enes
+00:32  Batur. Enes Batur kendi editini yapıyor
+00:33  ya o da Premier Proile yapıyor. Yani
+00:35  genel olarak YouTuberların editlerini
+00:37  yaptığı işte büyük programların, talk
+00:39  show'ların aklınıza gelebilecek video
+00:41  ile alakalı çoğu şeyin yapıldığı program
+00:43  kardeşim. Şimdi bunun rakipleri var ama
+00:45  ben neden Premier Pro üretiyorum?
+00:47  Diğerleri Premiere Pro kadar bizim tarz
+00:49  işlere hızlı sonuç vermiyor. Atıyorum
+00:51  Daving Resolve müthiş bir program.
+00:53  Filmlerde falan çok daha fazla görürsün
+00:55  Premier'den ama o o sektör içindir. Yani
+00:57  bizim sektör için en mantıklı şey
+00:59  Premiere Pro'dur. Bu yüzden bizim
+01:01  herhangi bir stüdyoya gittiğinde, ajansa
+01:03  gittiğinde, bir YouTuber'la tanıştığında
+01:04  sana bir edit işi geldiğinde öğreneceğin
+01:06  program, öğrenmen gereken program
+01:08  Premier Pro'dur. Ve bunun 2026'sı çıktı.
+01:10  Daha önce zaten kanalımda çok kez
+01:12  öğretmiştim. Yeni öğreteceğim. Şimdi
+01:13  eğer ki Premier Pro ile Dikey
+01:15  videolarını kurgulamak istiyorsan işte
+01:17  edit öğrenmek istiyorsan, temel olarak
+01:19  başlamak istiyorsan bu videoyla yatay
+01:21  YouTube videoları, talk show'lar
+01:22  editlemek istiyorsan, oyun videoları
+01:24  çekip montajlamak istiyorsan bu videoda
+01:26  artık temelimizi atıyoruz, öğreniyoruz.
+01:28  Hatta Premiere Pro ile alakalı daha da
+01:30  uzmanlaşmak, her ıncığına cincığını
+01:32  öğrenmek istiyorsan zamanında yaptığım
+01:34  10 saatlik Premiere Pro eğitimindeki her
+01:36  şey aynıdır kardeşim. Çünkü Premiere
+01:38  Pro'nun arayüzü hiç değişmedi.
+01:40  Değişmeyecek. Ufak tefek şeyler
+01:42  ekleniyor ama aşağı yukarı aynı program.
+01:44  Yani sen o 10 saatlik şeyde aa bu var
+01:47  bunu ben burada nasıl bulayım diye
+01:48  hiçbir şeye düşmeyeceksin. O yüzden bu
+01:49  videoyu bitir. Daha da uzmanlaşmak
+01:51  istersen artık buna vakit ayıracağım
+01:53  dersen sana mücevher gibi bu 10 saatlik
+01:55  eğitimi öneriyorum. Çünkü içerisinde bu
+01:58  programa dair her şeyi göreceksin böyle
+02:00  ufak tefek ayarlara kadar. Şimdi
+02:01  bilgisayarımıza geçelim. Direkt
+02:02  başlayalım. Bu programı öğrenelim.
+02:04  Uzatmayalım. Biraderlerim, dropalarım.
+02:06  Şimdi benden şey istemeyin ya. Nereden
+02:08  indireceğiz? Bize link ver diye bir şey
+02:09  yok. Çünkü sizin linkten kastınız korsan
+02:12  kullanımı oluyor ve korsan kullanımı
+02:14  önermek bir YouTube kanalı için
+02:15  tehlikelidir, suçtur kardeşim. Ha
+02:17  kimsenin ne kullandığına karışmam tabii
+02:19  ki ama benim size yasal olarak
+02:21  önereceğim şey Creative Cloud'dur. Çünkü
+02:22  Creative Cloud Adobe'nin bütün
+02:24  uygulamalarını indirtip kullandırdığı
+02:27  yerin adı, programın adı. Bunu nereden
+02:29  buluyoruz? Adobe Creative Cloud
+02:30  yazıyorsun, giriyorsun. Maalesef ki para
+02:32  veriyorsun. Sonra da geliyorsun Creative
+02:34  Cloud uygulamalarını indir diyorsun.
+02:36  İndirince aha da bu program açılıyor
+02:39  kardeşim. Bu program açıldıktan sonra da
+02:41  uygulamalara geliyorsun. İstediğin Adobe
+02:43  programını yüklüyorsun. Bunun bu arada
+02:45  sadece bilgisayar değil telefon için
+02:47  olan işte mobil, masaüstü falan filan
+02:49  uygulamaları da var da bizim şu an
+02:51  ihtiyaç duyduğumuz şey Premier. Aa ben
+02:53  saatten beri Premier Pro diyorum da
+02:54  2026'da bu Premier oldu. Neyse beta
+02:57  bölümü var. Beta bölümünde de Premier
+02:58  var. Bu nedir? Yeni özellikler
+03:00  deneniyorsa bu beta bölümünde deneniyor.
+03:02  Sen de işte indirip betadaki özellikleri
+03:05  kullanıp test edip Adobe'ye geri
+03:06  bildirim verebilirsin. Ama genelde
+03:08  betada kullanmayı çok önermem. Çünkü bu
+03:11  stabil olan versiyondur her zaman. Ya
+03:12  sen yeni özellik çıkmış, ilk ben
+03:14  deneyeyim falan dersen betayı da
+03:16  indirebilirsin ama buradaki
+03:17  premier'imizi tıklıyoruz. Buradan da
+03:19  normal indirebilirsin. Diğer sürümlere
+03:21  bakabilirsin. Şu an güncelde 26.0.2 var
+03:24  ama sen bunların arkaya git. 25, 24, 23
+03:27  ne varsa hepsi aynı program. Bunu
+03:29  unutmuyorsun. Şimdi açıyoruz
+03:31  programımızı. Programımızı açınca böyle
+03:32  karman çorman bir yer geliyor. Böyle
+03:34  kafanı karıştıracak olabilir ama aslında
+03:36  çok basit. Diyor ki işte bizim şu an bu
+03:39  programla alakalı işte ne bileyim bir
+03:41  şeyler izleyebilirsin, eğitim videoları
+03:43  izleyebilirsin. Biz sana hazırladık. Ne
+03:45  diyor mesela? Perfect your audio mix.
+03:47  Bunu izlemek istersen tıkla 3 dakika biz
+03:49  sana İngilizce videosunu yaptık. gidip
+03:51  izleyebilirsin diyor veya işte buradan
+03:53  all in App Tutorials diyor. Burada
+03:54  programın içerisindeki eğitim videolar
+03:56  ama bunlar İngilizce kardeşim. Keşke
+03:58  İngilizce bilseniz hepiniz ve bunları
+04:00  hepsiniz izlese ama İngilizce
+04:02  bilmiyorsanız Onur Naciye mahkumsuz
+04:04  diyebilirim ama zaten ben bunların
+04:05  hepsini anlatıyorum. Bunlar basit
+04:06  şeyler. Oğlum biz çok ağır şeyler
+04:08  işledik bu programda. Bunlar hiçbir şey
+04:10  de şimdi maksat muhabbet. Biz burada ne
+04:12  yapacağız kardeşim? Şimdi burada çok
+04:14  basit bir tuş var. New project open
+04:16  project. Yani aslında çok basit
+04:18  çalışıyor. Yani İngilizce bilmene gerek
+04:19  yok bu program için. Özellikle amcalar,
+04:22  teyzeler, halalar, ablalar diyor ki ya
+04:24  bu programda İngilizce ben Capcut
+04:26  kullanayım. Benim İngilizcem yok diyor
+04:28  ya. İngilizce olmasına gerek yok. Çok
+04:30  basit. New project, open project. Yani
+04:32  new'ile open'ı bilecek kadar İngilizcen
+04:35  varsa bu programda geri kalan bir şey
+04:36  ya. Mesela bir tane tuş var. Consolidate
+04:39  double kids. Biz bu tuşu sürekli
+04:41  kullanıyoruz programda. Sor bir. Yani
+04:43  konsolate dup kitsin türkçesini bildiğin
+04:46  için mi kullanıyorsun? Hayır. O tuş bir
+04:48  işe yarıyor ve ben sana diyorum ki kol
+04:50  edit doublit şu işe yarar. Sen sonra onu
+04:53  öğrenmiyorsun. O kelimenin ne olduğunu
+04:54  bilmene de gerek yok. Gidiyorsun
+04:56  kullanıyorsun. Korkmasın gözünüz. Rahat
+04:58  ol kanki. Şimdi geliyorsun burada new
+05:00  project diyorsun. Şimdi diyor ki bir
+05:02  tane proje oluştur. Proje dediğimiz
+05:04  nedir kardeşim? Normal bir tane proje
+05:06  oluşturuyorsun. Onun içerisinde filmler
+05:09  üretebilirsin, videolar yapabilirsin.
+05:10  Mesela bir proje. Ne olsun? İşte
+05:13  Ahmet'le Ayşe'nin gelin damat projesi.
+05:16  Buraya yazıyorsun ki Ahmet Ayşe. Peki
+05:18  Ahmet Ayşe'ye biz gittik gelin damat
+05:20  videosu çektik. Bir tane mi video
+05:22  çıkarıyoruz? Hayır. Yatay videosunu
+05:24  çekiyoruz. Ahmetlişi'nin dikey videosunu
+05:27  çekiyoruz Ahmet Lşe'nin. İşte ne bileyim
+05:29  çok basit kare bir video çekebiliyoruz.
+05:31  Storyerini oluşturabiliyoruz. Peki biz
+05:33  buraya niye Ahmet Ayşe story yazmadık?
+05:35  Çünkü proje dediğin şey altında video
+05:38  projeleri oluşturabileceğimiz bir şey.
+05:40  Yani bu proje genel Ahmet'le Ayşe. Bunun
+05:43  içinde storyler düzenleyeceğiz.
+05:45  Reals'lar yapacağız. Her şeyi yapacağız.
+05:46  Farklı farklı videolar yapacağız. Bir
+05:48  tane video projesi değil bu. Bir sürü
+05:50  video projesi. Ama bu bizim
+05:52  çalışacağımız klasörün ismi gibi düşün.
+05:54  Ahmetle Ayşe yazabilirsin. Veya Premiere
+05:57  Pro TC de kalmadı gerçi. Pro da kalmadı.
+06:00  Ulan her şey gitti. Premier 2026 yazdık
+06:02  mesela. location diyor. Location diyor.
+06:05  Sen bu projenin dosyalarını nerede
+06:08  tutmak istiyorsun? Bak düzenli olun
+06:10  kardeşim. Düzen her şeyi en kötü gidin
+06:12  masaüstünüzde Premier 2026 diye bir
+06:14  klasör açın. O klasörün içine her şeyi
+06:16  böyle ayırın ama yapın. Yani bir tertip,
+06:19  düzen bu video edit işlerinde aşırı
+06:21  önemlidir. Sen geleceksin buraya mesela
+06:24  proje yazacaksın diyelim. Proje. Bunu
+06:26  şeyden de oluşturabilirsin. Premier'in
+06:28  içerisine proje. Bu projenin içerisine
+06:30  kaydedersen şöyle olur. Dersin ki
+06:32  lokasyon. Lokasyon nere? Masaüstünde
+06:35  Premier 2026 diye bir klasörüm var. İşte
+06:37  Ahmet'le Ayşe'nin klasörü gibi. Geldin
+06:39  buradan projeyi seçtin. Kaydet dedin.
+06:42  Artık diyor ki bu Premier'in bir dosyası
+06:45  olacak. PR Pro hani şey gibi Excel
+06:47  dosyası Excel XS mi ne oluyor ya veya
+06:50  işte e Microsoft Word çalışıyorsun.
+06:53  Dodge X diye bir dosya çıkarıyor. Metin
+06:55  belgesi dosyası gibi yani. Neyse işte
+06:57  orada da PR proj proje dosyası. Bu proje
+07:00  dosyasını işte ne bileyim autosave'leri,
+07:02  otomatik kayıt dosyalarını, işte ses
+07:04  dosyalarıyla alakalı çıkardığı dataları,
+07:06  verileri, her şeyi bu klasörün içinde
+07:09  toplayacak. Sen yarın bunları topladın,
+07:11  bir tane hard diski hedeim diye. Yarın
+07:14  işte 2 sene sonra bu projeye girmek
+07:16  istediğinde her şey derli toplu duracak.
+07:18  Vay efendim şu video neredeydi? Vay
+07:20  efendim bunun proje dosyası neredeydi?
+07:22  Uğraşmayacaksın. Bu yüzden tertip
+07:24  düzenim bu işler için öğreneceğimiz ilk
+07:26  şey. Klasörledik. Proje dosyası diye bir
+07:28  şey var burada. İşte Arol görüntülerimiz
+07:30  var. Arol dediğimiz ana görüntüler. İşte
+07:33  Brolde yardımcı görüntüler. Yani ana
+07:34  görüntü nedir? Kamera karşıda şu an
+07:36  konuşuyorum. Bu ana görüntü ekrana bir
+07:38  şeyler geldiğinde mesela şu anki kasa
+07:40  videolarını ekrana koyduğumda burada B
+07:42  roller dönmüş oluyor. B yani A B bu
+07:45  kadar. Logolar ve animasyonlar üzerine
+07:47  de müzik ve ses. Bunları toparlamışım.
+07:49  Bunları kullanacağım. Sonra geliyor
+07:51  template diyor. Template dediği şablon.
+07:53  Biz bunları genelde kullanmıyoruz ama
+07:55  aslında faydalı. Mesela sosyal medya
+07:57  template'i oluşturuyorsun. Sana böyle
+07:59  dikey yatay bir şeyler çıkarıyor. Ama
+08:00  bizim burada niye seçmiyoruz? Çünkü
+08:03  elimiz alışsın. Dikey video nedir? Yatay
+08:05  video nedir? Kendimiz öğrenelim. Kendi
+08:08  projemizi kendimiz açalım. Şimdi burada
+08:09  bir tane tuş var. Skip import mod.
+08:12  Import mod dediği şu. Eee videoları içe
+08:14  aktarma ekranı. Diyor ki sen burada
+08:16  videoların var ya bunu bir tane içe
+08:18  aktarma ekranım var. onu açayım mı? Ya
+08:20  biz diyoruz ki kardeşim bunu geç. Ben
+08:22  zaten sonradan içeri aktarırım bunu.
+08:24  Yani ben bir profesyonelim dediniz. Siz
+08:25  de bunu kullanmayın. Ayriiyeten burada
+08:28  ayarlar var. Bu ayarları falan hepsini
+08:30  projeyi açtıktan sonra
+08:31  düzenleyebiliyoruz. O yüzden sadece
+08:34  ismini yazıp lokasyonunu vermeniz
+08:35  yeterli. Başka hiçbir şey yapmanıza
+08:37  gerek yok. Ve create dedik. Artık bir
+08:39  tane projemiz açıldı. Şimdi bir tane
+08:41  ekran açıldı. Karman çorban, gıp gri bir
+08:43  şey. Gözün korktu. Korkmasın. Bunu zaten
+08:45  anladığında gözünün korkmayacağı bir şey
+08:47  olduğunu göreceksin. Şimdi diyoruz ki
+08:49  burada editing diye bir bölüm var. Bak
+08:51  bu ne biliyor musun? Workspace dediği,
+08:53  çalışma alanları. Bunların hepsi aslında
+08:55  temelde sana böyle bir şablon. Hepsi
+08:58  şablon. Diyor ki, "Dikey video mu
+09:00  yapacaksın?" Ya bu çalışma stili senin
+09:02  için daha uygun diyor. Sağda mesela
+09:04  video oynayacak diyor veya diyor ki ya
+09:06  sen starter yani başlangıç bir şey daha
+09:08  yeni mi program açıyorsun? Sen işte bu
+09:11  starter'ı seçersen ben sana tutorial
+09:12  falan göstereceğim de çok kötüdür. Bunu
+09:14  seçmeyin yani. Veya işte sadece renk mi
+09:17  yapacaksın videoda? Ya ben sana bir tane
+09:19  dizayn yaptım. Aha burada videon olsun.
+09:21  Burada lumetric color olsun. Letric
+09:23  colorı öğreneceksin. Renk yaptığımız
+09:25  efekt. Burada lumetric color olsun.
+09:26  Burada dosyaların olsun. Letry scopes'un
+09:29  olsun. işte renkleri kontrol edebilir.
+09:31  Yani aslında bu panellerin hepsi temelde
+09:33  programı değiştirmiyor. Sadece bir başka
+09:36  panelleri başka yerlere çekiyor. Sen bu
+09:38  panelleri aslında bu bunu buraya
+09:41  çekebilirsin. Şunu şuraya alabilirsin.
+09:43  Bunları değiştirebilirsin ama diyor ki
+09:45  ben sana hazır template vereyim. Color
+09:47  için kullan kardeşim diyor. Sonra sen
+09:49  gelip bunu reset to save it layout
+09:51  dediğinde color orijinal haline geri
+09:53  dönüyor. Yani buradan çalışma stilini
+09:56  seçebilirsin. Ben kendi çalışma stilimi
+09:57  oluşturmuşum. Mesela dikey proje diye.
+09:59  Mesela orada dikey projede çalışıyorum.
+10:01  Niye? Gittim işte eklentimi, meklentime
+10:03  bir şeyler koydum. Burada mesela kendi
+10:05  eklentim falan var. Ben bunu düzenledim,
+10:07  koydum. Bunu da gittim dikec proje diye
+10:09  kaydettim. Kendi stilime özel bir şey.
+10:11  Sen de yapabilirsin. Bütün her yerin her
+10:13  şeyin yerini değiştir. Az önceki gibi
+10:15  lumetry'yi sola sağ al. Sonra de ki save
+10:17  as new workspace. Yani bunu yeni bir
+10:19  çalışma alanı olarak kaydet diye
+10:21  diyebilirsin. Ve buraya kendi e panelini
+10:24  de koyabilirsin. Çok basit. Çünkü bazı
+10:25  programlar buna imkan vermiyor. Mesela
+10:27  Davinci'de panellerin yerini falan
+10:28  değiştiremiyorsun. Burada böyle bir
+10:30  imkanım var. Kullan yani hani kendine
+10:31  özel bir çalışma alanı yarat. Biz
+10:33  buradan editing'e gelelim. Editing'i de
+10:35  gelelim. Reset the saved layout yapalım.
+10:38  Neden yaptık bunu biliyor musun? Çünkü
+10:40  editing'e geldiğimizde sen programını
+10:43  açtın. Editing'e tıkladın. Aha da böyle
+10:45  bir ekran göreceksin. Sen yabancılık
+10:47  çekme diye. Ben de şu an senin gördüğün
+10:49  ekranı ayarladım kendimi. Şimdi burada
+10:52  neler var? Geliyoruz bak. İlk önce sol
+10:54  altta project var. Bak project az önce
+10:56  söylediğim şey klasörleme gibi düşün.
+10:58  Bunun içerisine bir sürü video
+10:59  aktaracağız. Bir sürü proje yapacağız.
+11:01  Dikey, yatay her şeyimizi biz burada
+11:03  yapacağız. Çok güzel. Şimdi gelelim biz
+11:06  buradaki dosyalarımız var ya projeyi
+11:07  almayalım. Bu dosyalarımızı çekip buraya
+11:10  aktardık. Aha bak A rol, B rol, logolar,
+11:13  müzik. Burada nasıl görünüyorsa
+11:15  Windows'ta burada da artık böyle
+11:16  görünüyor. A role'e girdin. Bak
+11:18  videolarım var burada. Gördün mü? Dikey
+11:20  videom var, yatay videom var. Sen de bu
+11:22  şekilde Ali Ayşe'ye çektiğim videolar
+11:24  görünecek. Bunu ister böyle
+11:26  görebilirsin. Böyle klasör şeklinde
+11:28  görebilirsin. İsterse böyle görürsün.
+11:31  Girersin içine böyle her şey büyük büyük
+11:33  ikonunu görebilirsin. Sol tarafımızda
+11:35  birazdan öğreneceğin kaynak efektlerin
+11:37  ayarlarını yaptığımız yer. Ses ayarını
+11:40  yaptığımız yer. Metadata. Bu senin bir
+11:42  işine yaramaz. Bunu close panel de
+11:44  diyebilirsin. Çok çok ileride
+11:45  öğreneceğin çok profesyonel detayları şu
+11:47  an öğretip de böyle gözünü korkutmak
+11:49  istemiyorum. Program bölümü var. Burada
+11:51  videomuzu izliyoruz. Yani yaptığımız
+11:52  editin sonucunu burada izliyoruz. İzleme
+11:55  paneli yani hani ekran sağ tarafta
+11:57  properties var. Bu da aslında efect
+11:59  controls gibi çalışan bir şeylerin
+12:00  ayarını yaptığımız yer. Farkını
+12:02  göreceksin. Frame io bu güzel bir
+12:05  eklenti ama şu an senlik bir şey değil.
+12:06  Bunu da kapattık. Project zaten az önce
+12:08  söylediğim gibi her şeyimizin derli
+12:10  toplu olduğu yeni bir klasör açtık, yeni
+12:13  bir video açtık. Her şeyi dosyalarımızın
+12:15  topladığımız yer. Media browser. Bunu da
+12:17  kapatıyoruz. Graphic templates. Bak
+12:19  bunları kapatıyoruz ama diyelim library
+12:21  kapattık, info kapattık, efektlerimiz
+12:24  dursun, markerları kapattık, history'yi
+12:25  kapattık. Mesela burada iki tanesi
+12:27  kaldı. E peki ben onlar gitti. Ben
+12:30  bunları bir daha getirmek için buradan
+12:31  resetme yapacağım. Gerek yok. Windows'da
+12:34  açıp kapatabileceğin her şey var. Az
+12:36  önce mesela frame io'yu kapattık. Frame
+12:38  io'yu buradan açabilirim tekrar veya
+12:40  işte media browserı kapattım. Tekrar
+12:41  açabilirim. Ama şu anlık bu alan benim
+12:44  için yeterli. Hatta ve hatta gerekirse
+12:46  sesi de kapatırım. Eğer ki
+12:48  profesyonelsen ben mesela bunu
+12:49  kullanmıyorum artık. Çünkü aşağı yukarı
+12:51  ses ayarı yaptığım yerde bunu görüyorum.
+12:53  Anlık ses yüksekliğini gösteriyor. Ama
+12:55  sende dursun. Belki ses patlıyordur.
+12:57  Sorunun ne olduğunu çözemezsin falan.
+12:59  Gözünün önünde ses dursun. Hatta en
+13:02  küçük haliyle dursun. Burada da
+13:03  araçlarımız var. Araçların da ne
+13:04  olduğunu öğreneceğiz. Programın
+13:06  ayarlarını sonradan değiştirmek için
+13:08  Edit'e geliyorsun. Preferences'a
+13:09  geliyorsun. Burada bütün program
+13:11  ayarları var. Herhangi birine
+13:12  tıkladığında sana bir panel açıyor. Bu
+13:14  panelin içerisinde bütün ayarları
+13:16  yapabiliyorsun. Az önce mesela sekme
+13:18  sekme gördüğün şeyler var ya mesela
+13:19  burada general autosave falan. Aave'e
+13:22  tıkladın. Bunun içinden de yine
+13:23  General'a gidebilirsin. Burada yapacağın
+13:25  en önemli ayarlardan biri autosave.
+13:27  Autoave'i açtın diyor ki dosyalarımı
+13:30  yani bir proje üzerinde çalışıyorum.
+13:31  Mesela birden elektrik gider ya elektrik
+13:34  gidince proje mahvolur. Hani buna çözüm
+13:36  olarak şöyle bir şey diyorlar.
+13:37  Dosyalarımı otomatik kaydet diyor. Kaç
+13:39  dakikadan bir kaydetmek istiyorsun? Ben
+13:41  diyorum ki 3 dakikadan bir dosyalarımı
+13:43  kaydet. Maksimum kaç tane versiyon olsun
+13:46  diyor. Ben de diyorum ki maksimum 25
+13:48  tane versiyon olsun. Bu ne demek? 3
+13:50  dakikadan bir şuradaki proje bölümü var
+13:53  ya bak audio previews diyor. Birazdan
+13:54  buraya bir tane klasör açacak. 3
+13:56  dakikadan bir projemizi yeni bir proje
+13:58  dosyası olarak kaydedecek. Bunu 25 defa
+14:02  yaptığında 26cıyı kaydederken en
+14:05  eskisini silecek. Yani aslında 45
+14:08  dakikalık 45 dakikalık bir çalışma anımı
+14:10  parça parça kaydetmiş oluyorum. Müthiş
+14:12  bir sistem. Yani şu an kafa karıştırıcı
+14:14  anlatmamışımdır herhalde. 3 dakikadan
+14:16  bir kaydetsin. Maksimum 25 versiyon
+14:18  olsun. Şimdi diyeceksiniz ki, "E madem 3
+14:20  dakikadan bir kaydediyor, 200 tane
+14:22  versiyon olsun. Abi çok megab oluyor
+14:24  yani. 25 yeter yani 45 dakika öncesine
+14:26  dönmem gereken bir şey olmayacaktır.
+14:28  Herhalde bir hatam varsa onu 45
+14:30  dakikalık çalışma alanımda görürüm. Yani
+14:32  hani bir hata var geri dönmek
+14:34  istediğimde elbet 25 dosyanın biri benim
+14:36  işime yarar. O yüzden 325 320 bu alanlar
+14:39  bana yeterli. Bunu kesin yapın ama yani
+14:41  automatically save projects kesin açık
+14:43  olsun. Importu zaten gördük. Buraya iki
+14:45  kere tıkladığınızda burada mesela bir
+14:47  import ekranı açılıyor veya bir tane
+14:49  böyle video var mesela. Bunu çekip
+14:51  buraya bırakabilirsin. Bu da programı
+14:53  atmak için bir yoldur. Buraya iki kere
+14:54  tıklayabilirsin. En kötü ihtimalle sağ
+14:57  tıklarsın import dersin veya file'dan
+15:00  gelirsin import dersin. Ya o kadar çok
+15:02  videoları aktarma şekli var ki tabii en
+15:04  basiti check bırak olduğu için herkes
+15:05  check bırakı kullanır. Mesela birkaç
+15:07  tane video atalım. Şöyle bu videoları
+15:09  attıktan sonra bak karman çorman
+15:11  görünmeye başladı. Halbuki ne kadar
+15:12  tertipli düzenledik değil mi? Ben
+15:14  gelirim bunları seçerim. Bunları
+15:16  seçtikten sonra burada klasör butonu
+15:18  var. Buraya toplarım. Mesela
+15:19  indirilenlerden
+15:22  getirdiklerim dedim mesela. Bunları yine
+15:24  bir klasör yapabilirim. Bak klasör
+15:26  klasör alt alta hepsi alt alta görünür.
+15:28  Bu yüzden böyle çalışma alanımı da yine
+15:30  klasörleme mantığıyla da tertipli
+15:32  düzenli kullanabilirim. Şimdi bir tane
+15:34  proje dosyası oluşturmak istiyoruz. Bak
+15:36  şu an kapkara her tarafımız. Çünkü
+15:37  herhangi bir proje açmadık. Şu anlık
+15:39  sadece dosyalarımızı içeri aktardık. Abi
+15:42  proje açmanın birden fazla şekli var.
+15:44  Gelirsin buradan bir tane yaprak bak new
+15:46  item diyor. Yeni bir yeni bir item
+15:48  oyunlarda olur ya. New item dediğine
+15:50  tıklıyorsun. Secans. Bak projemiz bütün
+15:54  dosyalarımızı ürettiğimiz yer. Sekans da
+15:56  video projelerimize denir. Yani tıkladık
+15:59  mesela buraya settings diyorsun. Bak
+16:01  burada hazır şablonları var. Sen bu
+16:03  hazır şablonları da kullanabilirsin.
+16:05  Mesela diyor ki sosyal medya portrey
+16:08  işte story ne? 1080'e 1920 30 FPS diyor.
+16:12  Biz geliyoruz buradan her zaman
+16:13  settings'e geliyoruz. Custom'ı
+16:15  seçiyoruz. Videomuzun ne olduğunu bilmek
+16:17  zorundayız. Mesela iPhone'a girdin.
+16:20  iPhone'da kamerayı açtın. Sağ üstte
+16:22  görürsün 1080 işte 30 FPS, 1080 60 FPS
+16:27  veya işte bir video indirdin. Videoyu
+16:28  indirdikten sonra sağ tıkladın.
+16:30  Özellikler dedin. Ne diyor bu videoya?
+16:32  Ayrıntılarda 2160'a
+16:35  4096 çözünürlüğü var. 25 kare video
+16:39  diyor. O zaman geliyorsun buraya 2160'a
+16:42  4096 yazdığında ve 25 kareyi seçtiğinde
+16:46  tam o videoya uygun bir proje açmış
+16:48  oluyorsun. Veya biz dedik ki abi ben
+16:51  mesela Reals üretiyorum Instagram'da.
+16:53  Onları nasıl yapıyorum? 50 FPS çekiyorum
+16:56  videolarımı kameramdan 4K çekim
+16:58  yapıyorum. Ama yayınlarken ben bunu 1080
+17:01  yayınlayacağım ya. O yüzden projemi 1080
+17:03  açabilirim. 1920 1080. Bu benim yayın
+17:07  render aldığımda göreceğim görüntü.
+17:09  1080'e 1920 50 FPS proje açıyorum. Bunun
+17:12  için de editimi yapıyorum. Çıktı
+17:14  aldığımda 1081 dikey videom oluyor. Ama
+17:17  sen şu an izlediğin video 4K bir video.
+17:19  Ben bunu editlersem ne yapacağım? Normal
+17:22  50 FPS olacak. 3840'a 2160. Bak ben bu
+17:27  rakamları neye göre veriyorum?
+17:28  Geliyorsun video çözünürlükleri yazdım.
+17:30  Bak zaten Google'ın AI bakışı
+17:32  gösteriyor. Diyor ki 8K 7680'e 4320'dir.
+17:36  4K 3840'a 2160'tır. 1080 1920'ye
+17:41  1080'dir. Bunlar genişlik yükseklik
+17:43  şeklinde düşün. Bunun tam tersi de dikey
+17:46  oluyor. Yani 1920'ye 1080 şu an
+17:48  izlediğin gibi yatay bir videoyken
+17:50  1080'e 1920 dikey reels kaydırma videosu
+17:54  oluyor. Bu aslında basit çözünürlükler.
+17:56  Bunları bir yerden sonra ezberliyorsun
+17:58  zaten. Ezberlemesen de Google'a bak.
+17:59  3840'a 2160 FPS. Şu an gördüğüm videoyu
+18:04  çekiyorum. Burada no field zaten seçili.
+18:07  50 FPS Time COD zaten seçili. İşte
+18:09  sample rate, display format, preview
+18:11  file format. Bunların hepsi seçili.
+18:13  Bunları değiştirmene gerek yok. Maksimum
+18:16  def, maximum render kalitesi dediğinde
+18:18  kafan karışmasın. Bunlarla senin bir
+18:20  işin yok. Her şey olduğu gibi böyle.
+18:22  Şimdi diyeceksin ki maksimum render
+18:24  kalitesini niye seçmiyoruz? Renderda
+18:25  falan neden sürekli bu seçili olmuyor?
+18:27  Ya kardeşim bazı şeyler vardır. Projeni
+18:29  yaparsın bu proje tekrar işleme
+18:31  girecektir. O zaman lazım o. Senin
+18:33  videon tekrar işleme girmeyecek ki. Sen
+18:35  mesela 10 GB bir video çekeceksin.
+18:37  Render alacaksın. YouTube'a yüklen
+18:39  YouTube onu sıkıştıracak. Sen burada
+18:40  sabaha kadar render kalitesi işaretle.
+18:43  Onun artık bir önemi kalmıyor. Boşu
+18:45  boşuna bilgisayarı yoruyorsun. Ben zaten
+18:47  bir şey yapmıyorsam mantıklı değildir
+18:48  yani. O yüzden bu haliyle al. Sonra da
+18:51  sekansına bir isim ver. Ali ve Ayşe.
+18:55  Yatay video dedim. Bak yatay video hani
+18:58  Ali ve Ayşe'ye save the date videosu
+19:00  denir bu gelin damatlarda. Bak hemen bir
+19:02  tane projemiz açıldı. İkinci projemizi
+19:04  açtık diyelim. Bunu direkt kopyalayalım.
+19:07  Sağ tıklayalım. Double kit. Double kit
+19:09  her zaman clone kopyalama işidir. Ve
+19:11  bunu dedik yatay video. Ya biz bunun
+19:13  ismini dikey video yapalım. Ama bu video
+19:17  ikisi aynı proje oldu. E nasıl
+19:18  değiştireceğiz? Day videoda geleceğiz.
+19:20  Bak sekans ayarları burada vardır. Hemen
+19:23  gireceğiz. Bunu değiştireceğiz. Yani
+19:24  1080'e 1920. Az önce gösterdiğim
+19:27  şeylerden 1080 1920 yaptık. Bak bu dikey
+19:30  oldu. Bu yatay video. Bu dikey video.
+19:32  Bak kopyaladım bir tane sekansı.
+19:34  Ayarlarını değiştirdim. Sonuç olarak hem
+19:37  yatay hem dikey projem oldu. Artık yatay
+19:40  videonun içerisine video atabilirim veya
+19:43  ben bu sekansları sildim. En kolay proje
+19:45  açma şeyini gösteriyorum. Taktiğini. Bu
+19:48  benim videom. Bak bu video benim
+19:50  çektiğim bir video. Gelip ayarlarına da
+19:52  bakalım isterseniz. 4K, 50 FPS, 18 GB
+19:56  kameramdan çıkan 10 bit 420 video
+19:59  dataları yani onlar kafanı
+20:00  karıştırmasın. Bir tane video kaliteli.
+20:02  Ben bu projeyi editlemek mi istiyorum? O
+20:05  zaman gidip bunun ayarlarıyla sekans
+20:07  açmama gerek yok. Bunu çekerim. Itemin
+20:10  üzerini bırakırım. Arol yatay diye bir
+20:13  proje oluşur. Bak bu video. Bu da proje.
+20:16  Hatta buna gelip video projesi diye
+20:20  tekrar isim verebilirim. Bak burada
+20:22  video projesi oldu. Artık böyle bir bak
+20:24  video projem oldu. Sol tarafta gördüğün
+20:26  ne? Source kaynak demek. Kaynak nedir?
+20:29  Ben bu videonun mesela bunu izledim. Bak
+20:31  gittim mesela kameraya bakıyorum.
+20:33  Videoyu çekmeyi, video çekmeyi bilen
+20:36  herkes koşsun gelsin. Şimdi mesela ı
+20:40  tuşları ben birazdan bunu göstereceğim.
+20:41  IO tuşlarıyla videonun bir bölümünü
+20:43  kestim. Bak bu kaynak. Bu da halihazırda
+20:46  gördüğüm projenin sonucu. Ben kaynakta
+20:50  videolarımı izlerim. Bunu çeker buraya
+20:52  bırakırım. Bak artık bu da projeme
+20:54  geldi. Gördün mü? Bu şekil projemi
+20:56  aldım. Yani sol tarafta projenin içine
+20:59  çekmek istediğin görüntüleri görüyorsun.
+21:01  Yani televizyon rejisi gibi düşün.
+21:02  Öncesinde bir bakıyorsun Arda Güler'i
+21:05  çeken kameraya. Arda Güler'i çeken
+21:07  kamera nasıl? Ha iyi. Tamam ona
+21:08  geçebiliriz diyorsun. geçtikten sonra
+21:10  artık herkes görüyor. Bunun gibi aslında
+21:12  reji gibi. Sol tarafta görüyorsun. Ha bu
+21:14  video nasıl güzel ha çek o zaman artık
+21:17  projede. Artık herkes görüyor. Sadece
+21:18  sen görmüyorsun. Mantık o şekil işliyor.
+21:20  O yüzden bir iki tane mesela bunu
+21:22  atalım. Bir tane böyle videomuz üst üste
+21:24  olsun. Hatta getirelim logo falan
+21:26  koyalım. Sadece bu değil. Görsel Capcut
+21:29  logosu koydum. Tamam mı? Bir tane de
+21:31  gittim Davinci logosu koydum. Hatta bak
+21:32  bunlar bunun arasında gezinebiliriz
+21:35  katmanlarımın arasında. İstersem bunun
+21:37  ucundan tutup küçültürsem katmanlarımı
+21:39  daha küçük görebilirim. Katman dedik.
+21:41  Katman nedir? Şimdi de konumuz katman.
+21:43  Katmanlar aslında videonun burada V1,
+21:46  V2, V3, V4 diye yazıyor ya. Videoları
+21:48  sıraladığımız hangi videonun
+21:50  görüntüleneceğini, hangi videoyu
+21:51  göreceğimize karar verdiğimiz yer.
+21:53  Burada şöyle bir fark var. Bu V1, V2, V3
+21:56  diye yukarı doğru gidiyor ya. Kitaplık
+21:58  mantığı gibi düşün. Şimdi ben hep bunu
+22:00  buradan örnek veririm. Bir tane cep
+22:02  kitabı vardır. Onun arkasında bir tane
+22:04  ders kitabı vardır. Onun arkasında bir
+22:06  tane ansiklopedi vardır. Eğer ki cep
+22:09  kitabı en öndeyse cep kitabını görürsün,
+22:12  değil mi? Ama ders kitabının arkasına
+22:14  cep kitabını koyarsan ne olur? Ders
+22:16  kitabını görürsün. Arada cep kitabı
+22:18  vardır. Onu görmezsin. Ansiklopediyi
+22:20  görürsün. Katmanlar tam olarak böyle
+22:22  çalışıyor. Hangisi üstteyse o en
+22:24  öndedir. Yani V4 her zaman ilk görünür.
+22:28  Sonra V4'ten kalan yerde V3'ü görürsün.
+22:31  Şu an kapattığım Davinciy'yi V3'ü
+22:34  görüyoruz. V3'ü görmediğimiz yerde V2'yi
+22:37  görüyoruz. Ama hala V1'i görmedik. V2'yi
+22:39  görmezsek eğer V1'i görüyoruz. Yani
+22:41  katmanlarda en üstte olan her zaman en
+22:45  ilk görünen olur. Bu Photoshop'ta da
+22:47  böyledir. Bütün video programlarında bu
+22:49  durum böyledir. En alttakiler görünmez.
+22:51  Her zaman en üsttekiler görünür. Bu
+22:53  yüzden videoları sıralarken ona göre
+22:55  sıralayacağız. İstersek mesela bu
+22:57  videonun altındaki video mesela bak
+23:00  sadece diğerlerinden taşan bölümlerde
+23:02  görüyoruz altındaki videoyu. Aynı şekil
+23:05  sesler de A1, A2, A3 diye gidiyor. Ama
+23:08  seste şöyle bir fark var. Ses bir
+23:09  görüntü olmadığı için A1, A2, A3'ü neye
+23:12  dizersen diz bütün çalan sesleri
+23:14  duyarsın. Anca ne olur? A2'nin sesini
+23:16  kısarsın. A1'in sesi yüksek gelir. O
+23:19  zaman bunların duyumu değişebilir. Ama
+23:21  A1, A2'de yani görüntü olmadığı için çok
+23:24  basit. Hangisi ne varsa onların hepsi
+23:26  çalar. Yani müzik koy, ses koy. Biri
+23:28  A1'de olsun, biri A3ü olsun hiç fark
+23:30  etmez. Hepsini duyarsın. Burada mesela
+23:32  bir tane müzik koyalım. Hepsini silelim.
+23:35  Bir tane müzik koyduk. Getirdik. Buraya
+23:36  ses efekti koyduk. Buraya da ses efekti
+23:38  koyduk. Bak
+23:42  bak iki tane geçe var. Hepsi duyuldu.
+23:44  Karman çorman hepsi duyuldu ya. Seste
+23:45  öyle bir farkımız yok. Peki en güzel
+23:48  noktalara gel. Başka bir video getirdim.
+23:49  Tam sesleri de görünsün. Şimdi bu böyle
+23:52  bir ürün inceleme videom. Aralarda da
+23:54  bak sesleri görüyorsun. Bazı boşluklar
+23:57  var. Bunun sebebi şu. Aldığım notlara
+23:59  bakıyorum. O sırada kameraya bakmıyorum
+24:01  veya işte ne bileyim bir sözcüğü yanlış
+24:04  telaffuz ettim. Bekliyorum. Bunu ne
+24:06  yapıyoruz biz bu videoyu izlediğin gibi?
+24:08  Jump cut yapıyoruz. Jump cut nedir?
+24:10  Konuşma boşluklarını, nefes seslerini,
+24:13  bekleme yerlerini, her yeri silmek veya
+24:15  yani neyi kastediyorum? Şunu. Şöyle bir
+24:17  güzel özelliği var. Mesela buraya
+24:19  kameralar bağladım ve mikrofonlar
+24:21  bağladın.
+24:22  Hani crossover bak gördün mü? Orada
+24:24  bekliyorum. Bağladın hani crossover.
+24:28  >> Niye orada böyle masaya vurdum ya bir
+24:30  ürünü bir onun sesi gitsin ondan sonra
+24:32  konuşayım gibi bir tribe girdim orada.
+24:34  Bütün YouTuberlar da bu tribe girer bu
+24:35  arada kanka. Burada ses boşluğu oldu.
+24:37  >> Mikrofonlar bağladın.
+24:39  >> E peki şimdi bir tane videomuz var. Biz
+24:41  bunu nasıl keseceğiz? İşte orada da a da
+24:44  bu dünyanın en önemli şeyleri devreye
+24:47  giriyor kardeşim. Ne bunlar? Araçlar,
+24:49  toolar. Ne dersen artık. Bu toolar
+24:52  sırasıyla şöyle yani zamanla zaten
+24:54  öğreneceksin. Birincisi seçim aracı. En
+24:56  çok kullandığımız şey. Bak bir şeyi
+24:58  seçmeye buna buna buna ne istediğin her
+25:00  şeyi seçmeye yarıyor. Geliyorsun logolar
+25:02  animasyon mesela bunu yaptın işte
+25:05  sonucunda ne koyalım ya? Beğeni abone ol
+25:07  zil koyalım diğerini silelim. Mesela bir
+25:09  tane TikTok bir tane Instagram koymuş
+25:12  olalım falan filan. Bak
+25:14  >> bak bu PNG dosyaları olur ya böyle
+25:16  resimlerde arka planı transparan. Bu da
+25:19  MOV. Aynı arka planı transparan video
+25:23  >> bunlar. Arka planı transparan videolar.
+25:25  Geliyorsun bunu mesela artık seçim aracı
+25:28  ya bak seçim aracında bu işe yarıyor her
+25:31  şeyi seçmeye. Sonra altta başka şeyler
+25:33  var. Bak track select forward tool var.
+25:35  Bu ne işe yarar? Der ki mesela bu bir
+25:39  video. Bu da başka video olsun. Bak bir
+25:41  video bu. Kestik. Oradan başka bir
+25:43  video. Eğer bir tane videoyu mesela
+25:45  bunları tek tek seçmek yerine topluca
+25:48  seçmek için ne yapabiliriz? İşte bunları
+25:50  böyle seçebiliriz. Shift'e basılı
+25:52  tutarak bunları böyle seçebiliriz. Bak
+25:55  shift'te tek tek basılı tutarak böyle
+25:57  seçebiliriz. Ama en güzel yollardan biri
+25:59  özellikle karmaşık proje dosyalarınız
+26:01  varsa geldik mesela track select forward
+26:04  to parantez içinde de hangi tuşla
+26:05  açılacağı yazar. Yani select selection
+26:08  tool V ya bak a V a mesela A'ya geldik
+26:12  ve buradan sonrakileri seçer. Bak tık
+26:15  buradan sonraki videoları seçiyor veya
+26:18  dedin ki shift A yaptın. Şu an
+26:21  bulunduğum yerden öncekileri seçer.
+26:24  Sadece önceki şeyleri seçiyor ama tam
+26:26  tersi buradayken sonrakileri seçer. Yani
+26:29  bir şeyleri bazı videoları, projedeki
+26:31  şeyleri topluca seçmeye yarar. Burada
+26:34  dört farklı şekil var. Aslında ripple,
+26:36  edit, tool falan senin biraz kafanı
+26:38  karıştıracak şeyler. Bak böyle videoları
+26:41  bu şekilde kırpmak falan ama genelde çok
+26:44  fazla kullanılmaz Premier'de. Çünkü daha
+26:46  elinin hızlanacağı noktalarda bu çok
+26:49  faydalı olmuyor. Biz daha tuşlarla
+26:51  yapmaya çalışıyoruz. Böyle yarar. Ama bu
+26:53  rate stretch tool herkesin işine
+26:55  yarayacak bir şey. Nedir abi? Rate
+26:57  stretch böyle bir videom var. R'ye
+26:59  bastım. Rate stretch tool. Bak böyle
+27:01  çektiğimde videomu %44 oranında
+27:04  yavaşlattım.
+27:07  >> Videoları yavaşlatmaya veya tam tersi
+27:10  böyle çekersen hızlandırmaya
+27:13  konuş.
+27:14  >> Gördün mü? Hızlandırmaya yarayan tuş rid
+27:16  stretcher. Remix toolda şarkıları
+27:18  temposunu bozmadan yavaşlatmaya. Mesela
+27:21  3 dakikalık bir şarkı 20 dakika, 20
+27:23  dakikalık bir şarkıyı 2 dakikaya
+27:25  düşürmek için özel bir ayardır. Yani
+27:27  temposunu falan ayarlar şarkıları
+27:29  bozmadan yapar bu işlemi. Yoksa sadece
+27:31  kesmez yani. Zaten bunların hepsini
+27:33  Remix Tool'u falan YouTube'a
+27:34  yazdığınızda bulacaksınız. En çok
+27:36  kullandığımız selection. İkincisi de
+27:38  Razer Tool. Bunu seveceksiniz. Neden?
+27:40  Çünkü az önce dediğim gibi biz bu
+27:42  boşlukları silmek için ne yapabiliriz?
+27:44  Aha da bu Razer Tool Neşter aracıdır.
+27:47  Bak neşter aracıyla gelip buralara kesik
+27:50  atarsanız artık V tuşuyla seçeceğiniz
+27:53  alanlar olur. Ve bunu delete tuşuyla
+27:56  sildiğinizde bak buraları artık
+27:58  silebilirsin. Ve diyelim ki A tuşuna
+28:00  bastın bunları çektin. A tuşuna bastın
+28:03  bunları çektin. Ne olur? Mikrofonlar
+28:05  bağladın. Hani crossover talksta
+28:07  konuşurlar ya böyle hangi kim konuşursa
+28:09  ona geçer. Bak gördün mü? Aralardaki
+28:11  konuşma boşluklarını sildik. O yüzden bu
+28:14  Razer Tool'da bizim en çok
+28:15  kullanacağımız ikinci şey. Ama bunu
+28:18  farklı tuşlarla da kullanabiliyoruz. O
+28:19  da profesyonelliğe gidiyor. Bak altında
+28:21  hemen slip tool var. Slip Tool'da
+28:23  videoyu mesela kestin. Atıyorum gelin
+28:26  damadın sarıldığı bir yere aldın ama
+28:28  videoyu biraz böyle öncesine alman
+28:30  lazım. Yani yanlış kesmişsin. Videonun
+28:32  içerisinde gezinip böyle öncesini veya
+28:35  sonrasını değiştirmeye yarar. Bunu zaten
+28:38  ses katmanından anlamışsındır. Videonun
+28:41  içerisinde gezinip cut yaptığın,
+28:42  kestiğin yerin kaydırmasını bu tuşla
+28:45  yapıyorsun. Bir de işte burada pen tool,
+28:47  rectangle tool gibi araçlar var.
+28:49  Rectangle tool aslında bu dördü aynı
+28:51  şeye yarıyor. Geldin mesela böyle bir
+28:54  şey yaptın. Kare bir tane şekil
+28:57  oluşturabiliyorsun. Bunu rectangle
+28:59  tool'la kare yapabilirsin. Elips'le
+29:02  shift'e basılı tutarak şekilli şekilde
+29:04  yani oranlı şekilde yuvarlak
+29:06  oluşturabilirsin. Poligon
+29:08  oluşturabilirsin
+29:09  veya gelirsin pen tool'a böyle istediğin
+29:12  gibi bir şekil yaparsın. Sağda da
+29:14  properties zaten açık olacak. Açamazsan
+29:16  buradan properties'e gel. Bunun şeklinin
+29:19  rengini mengini değişebilirsin. İşte
+29:21  dersin ki kırmızı içi kırmızı olsun
+29:23  dışında stroke yani çerçeve olsun. O
+29:26  çerçeve işte şu kadar olsun. Bak saçma
+29:28  sapan şeyler yaptık şu an. Sen bunu daha
+29:30  mantıklı şeyler yapacaksın. Bir de
+29:31  gölgesi olsun dedin. Gölgesi de hatta
+29:34  şey olsun ya beyaz. Gölgesi de sarı
+29:36  olsun. Sarı oldu. Böyle göründü.
+29:39  Uzaklığını değiştirdin. Böyle
+29:40  büyüklüğünü değiştirdin. Blurunu
+29:42  değiştirin. Anladın mı? Mesela şekil
+29:44  grafik diyor zaten. Ya bu pen tool'a
+29:46  kalem şeklinde. Diğerlerine de basılı
+29:48  tutarsan basılı tutarak görebileceğin
+29:50  şekilde şekiller oluşturabiliyorsun. Ama
+29:53  bunlardan çok daha önemli bir şey var ki
+29:55  aha da bura. Object mask tool, ellipse
+29:57  tool, rectangle tool, pen mask tool.
+29:59  Yani bir arka plan silme işlemi veya bir
+30:02  yeri sadece videonun içerisinden kırpmak
+30:04  istediğin bir şey varsa aha da orada
+30:07  bunlar sana lazım oluyor. Neden? Çünkü
+30:09  mesela en üst katmana şöyle bir video
+30:11  attık. Bu video ne abi? Böyle inşaat
+30:13  mühendisi videosu. Şimdi ben bunun
+30:15  adamın etrafını görmek istemiyorum. Veya
+30:17  işte bu şey de olabilir. Mesela bir tane
+30:18  araba attınız. Arabanın sadece plakasını
+30:20  göreceksiniz. Geri kalan yeri
+30:22  görmeyeceksiniz. Ne yapmanız gerekiyor?
+30:24  İşte orada maskeleme yapmanız gerekiyor.
+30:26  Bu mask tool o yüzden var. Ve bütün
+30:28  programlarda bu maskeleme olarak geçer.
+30:30  Ne tesadüfse. Yani geliyorsun burada
+30:33  maskeleme yapacağın araçlar görüyorsun.
+30:35  Bu object mask tool premiere'e yeni
+30:37  geldi. Diyor ki artık object mask tool'a
+30:40  adamı seçebilirsin. Üzerine gidip kağıdı
+30:42  seçebilirsin. Ve bundan sonra artık
+30:44  bunun kullanımı biraz daha profesyonel.
+30:46  O yüzden böyle yaptın. Adamın
+30:48  hareketleriyle birlikte maskeleme
+30:50  yapabiliyorsun. Bu da ne oluyor? Aha
+30:52  adamı bu hale getirebiliyorsun. Bak
+30:54  videomun üzerinde görelim. Bak adamı
+30:55  maskeledik. Gördün mü? Adamın saçını,
+30:58  maçını, her yerini maskeledik. Ama biz
+31:00  bunu bu şekilde yapmak istemedik
+31:01  diyelim. Adamı yuvarlak şekilde
+31:03  maskelemek istedik veya ben kendimi
+31:05  yuvarlak şekilde maskelemek istedim.
+31:07  Maske araçlarından ellips mask tool'u
+31:09  seçip gelip Elips mask tool'dan kendimi
+31:12  bu şekilde maskeleyebilirim.
+31:15  Maskeleme işlemini ilk önce burada bir
+31:17  yapıyorum diyorum. Böyle görüneyim.
+31:19  Şöyle görüneyim. Burada ayarları var.
+31:20  Mesela feather dediği yumuşaklık.
+31:22  Yumuşaklık ayarını yapıyorum. İşte
+31:25  expansion diyor. Dışa doğru, içe doğru
+31:27  girintili, çıkıntılı. Onu ayarlıyorsun.
+31:30  Her şeyi ayarladıktan sonra bitti ya
+31:31  işin. Geliyorsun sağ tıklıyorsun change
+31:34  opacity mask dediğinde bak kendimi bu
+31:36  şekilde maskeledim. Normalde böyleydi.
+31:38  Bu şekil oldu. Altına hatta bir tane
+31:41  yeni bir color mat dosyası atalım.
+31:43  Mesela beyaz bir color mat oluşturduk
+31:45  new itemden. Bunu altına attığımda
+31:48  görüyorsun. Aha da bu şekil oldu. O
+31:50  normalde böyleydi. Ne oldu? Bir tane
+31:52  maskeleme işlemi yaptık. Aşağıda mesela
+31:54  hand tool var. Yakınlaştım videoya.
+31:56  İçerisinde gezdiğim bak videonun
+31:58  konumunu falan değiştirmiyorsun. Yani
+32:01  mesela bak böyle videonun konumu hala
+32:03  aynı. Yakınlaştın. Sadece videonun bir
+32:05  yerine bakmak istiyorsun. Yüzüne falan
+32:06  dur bakayım diyorum. Nasıl görünüyor
+32:08  falan. Aa bayağı da çirkin
+32:09  görünüyormuşum diyorum. Uzaklaşıyorum.
+32:11  Bak burada fit yakınlaştığında %88
+32:14  yakınlaşmış oluyorum. Fit dediğimde de
+32:16  ekranıma dolduruyor. Bu hand tool'la da
+32:19  bunu geziyorum. Ya bu zaten H tuşuyla
+32:21  açılıyor. V' ile bastım mesela.
+32:24  Yakınlaştı. Yakınlaştın. H tuşuyla
+32:26  içinde gezebiliyorum. Videomu, projemi
+32:28  etkilemeden sadece yakınlaşıp bakmaya
+32:30  yarıyor. Zaten basılı tuttuğunda bir de
+32:31  zoom tool'u var. Zoom tool'a da
+32:33  geldiğinde uzaktasın mesela projeye. Z
+32:35  tuşuna bastın. Sadece buraya yakınlaşıp
+32:37  bakmak istiyorum dedin. Götürüyor seni
+32:39  oraya yakınlaştırıyor. Ya çok uzaktasın
+32:42  sadece buraya bakmak istedin. Hop oraya
+32:44  yakınlaştırıyor. Yani katmana aslında
+32:46  timeline'da zaman çizelgemizde
+32:48  baktığımız yerleri bunla
+32:49  ayarlayabiliyoruz ama zoom tool da o
+32:51  kadar kullandığımız bir şey değil. En
+32:52  sevdiğimiz yerlerden biri de type tool.
+32:55  Type tool'da tıkladıktan sonra ekrana
+32:57  herhangi bir yazı yazabileceğin, örnek
+32:59  yazı diye yazabileceğin ve bunu bir
+33:02  katman halinde yazan tuş. Aslında bunu
+33:05  da yine çok fazla kullanacağız. Çünkü
+33:07  yazı yazmak videonun her şeyidir. Yani
+33:09  herkes bir şekilde bir şey yazar yani.
+33:11  Şimdi burada artık biz neyin ne işe
+33:14  yaradığını az çok öğrendik. Projemiz
+33:16  burada katmanlarımız her şeyimiz
+33:18  properties işte efekt kontroller
+33:19  efektleri yaptığımız yer. Sonra bak
+33:22  burada katmanları öğrenirsek mesela bir
+33:23  videoya tıkladığında bak efekt kontrolüs
+33:25  açılır. Gördün mü? Videoyu bıraktım
+33:27  artık yok. Niye? Çünkü diyor ki efekt
+33:29  kontrolü paneliyim ben. Herhangi bir şey
+33:31  seçmeden onun efektini kontrol edemem.
+33:33  İlk önce efektlerini kontrol
+33:35  edebileceğim katmanı seç diyor. Seçtim
+33:37  kardeşim. Diyor ki tamam bak şu an bu
+33:39  dosyadayız. Bu dosyanın neyiyle
+33:41  oynayayım? motion'ı yani pozisyonu işte
+33:43  büyüklüğü konumu yani ben gelip buradan
+33:46  scale yani ölçek kelimesiyle
+33:48  çevirebiliriz. Scale'ını artırırsam
+33:50  videoya yakınlaşır projede. Az önceki
+33:52  gibi içine girip gezinme değil. Videoyu
+33:54  uzaklaştır dedim. Bak çerçeveden
+33:56  uzaklaştı. Videoları ne kadar yakın, ne
+33:58  kadar uzak göreceğimizi ayarlıyoruz.
+34:00  Mesela diyelim ki bir tane logo atalım.
+34:02  Logo mesela mesela Davinci logosu.
+34:04  Çektik attık. Buraya kadar olsun. Bak
+34:06  bunun artık scale'ini küçülttüğümde
+34:09  böyle position var ya position'ı böyle
+34:11  oynatıp istediğim yere götürebilirim.
+34:14  Ama zaten üstünden de videomu buradan
+34:16  böyle bu şekilde bırakabilirim. Farklı
+34:18  ayarlar var. Mesela rotasyon var.
+34:20  Çevirme rotasyon. Burada sağ tarafında
+34:25  hepsinin reset tuşu var. Resete
+34:26  bastığında normal haline gelir. Yani sen
+34:28  bunu büyüttün. Buraya getirdin. Sonra da
+34:32  rotasyonla oynadın. Dedin ki ya bu hiç
+34:34  iyi olmadı. Her şeyi orijinaline
+34:35  döndüreyim. Buna tıklıyorsun. Her şeyi
+34:37  orijinaline döndürüyor. Tekrar
+34:39  yapıyorsun veya tek tek küçülttün.
+34:42  Mesela buraya koydun. Pozisyonu iyi de
+34:45  ölçeğini çok sevmedim diyorsun. Buraya
+34:46  basıyorsun. %100'e alıyor. Sonra tekrar
+34:49  küçültebilirsin. Hepsini buradan
+34:50  ayarlayabiliyorsun. Opasite de opaklık.
+34:53  Bak böyle %20 %30'ümün üzerine
+34:55  getirdiğinde bak göreceksin. Bunu
+34:58  artırdım küçülttüm. Böyle işlere
+35:00  yarıyor. Bir de şu var öğreneceğiniz.
+35:03  Bak sadece yakınlaşıyorum şu an. videoya
+35:04  burada anchor point diye bir şey var.
+35:06  Bak anchor point şu an bu nokta. Anladın
+35:09  mı? Buer point'ti oynattığımda anchor
+35:11  point değişiyor. Sen bunu buraya getirip
+35:14  rotasyonla oynarsan böyle olur. Bak
+35:17  buranın çevresinde döner. Ama sen bunu
+35:20  götürüp en ortasına koyup rotasyonu
+35:23  çevirmeye başladığında onun çevresine
+35:25  döner. Bu çok önemlidir. Özellikle
+35:27  animasyon gibi işlerde acayip önemli bir
+35:29  konudur. Bir şeyi neyin etrafında
+35:31  çevirdiğine rotasyonuna ve ancher
+35:34  point'te karar veriyorsun. Bunu da
+35:35  köşeye koyduk. Yani genel olarak efekt
+35:37  kontrols panelimiz böyle. Efektler
+35:39  bölümünde bir sürü efekt var. Zaten
+35:41  bunları zamanla öğreneceksin. Blur
+35:43  sharpının içerisinde mesela bokeh blur
+35:45  diye bir efekt var. Sen bunu sildin.
+35:48  Bokeh blur'u videonun üzerine attığında
+35:50  bak artık burada videonun içerisine yeni
+35:53  bir efekt olarak geldi. Bir sürü efekt
+35:55  var. Bu efektleri atıp sonra da blur
+35:57  amount'uyla bak videona efekt
+35:59  verebilirsin. İnanılmaz güzel efektler
+36:00  var zaten yeni eklemelerle. Müthiş oldu.
+36:02  Öğrenebileceğimiz en iyi şeylerden biri
+36:04  hızlı jump cut yapmak. Çünkü YouTube'a
+36:06  kurgu yapacaksanız çok hızlı cam cut
+36:08  yapıp konuşma boşluklarını aşırı hızlı
+36:10  veya gereksiz yerleri aşırı hızlı kesmek
+36:13  istiyorsunuz. Orada öğreteceğim şeyi
+36:14  hızlıca öğretiyorum. Bak şimdi programın
+36:17  içerisinde keyboard shortcuts yani
+36:19  klavye kısa yolları diye bir yer var. Bu
+36:21  klavye kısa yollarında otomatik kendin
+36:23  ayarlayabileceğin şeyler var veya kendi
+36:26  programın işte buradan da yine Premiere
+36:28  Pro'nun has ayarlarına gidebileceğin bir
+36:30  yer var. Böyle ayarlar var. Bak bu
+36:31  ayarların orijinalinde Premiere Pro'nun
+36:33  geldiği orijinal haliyle Q ve W ayarları
+36:36  vardır. Bu zaten üstüne tıklanda
+36:38  görürsün. Ripple trim prevuse, ripple
+36:41  trim next. Böyle ayarlar vardır. Peki bu
+36:43  ne işe yarar? Bir de dur şu ayarı da
+36:45  yapalım. Burada mesela ben 1 tuşuna
+36:47  gelip buraya add edit to all tracks
+36:50  ayarlamışım. Buraya gelmişim. Şöyle bunu
+36:52  gelip 1'e basmışım. Artık bir tuşu add
+36:55  edited to all tracks yapıyor. 2'ye
+36:57  gelmişim. Ripple delete.
+37:00  Ripple delete yazmışım. Burada normalde
+37:02  2 yokmuş. Gelmiş boşluğuna basıp 2
+37:04  yazmışım. Ripple delete. Artık 1 2 qw
+37:08  tuşlarımla çok hızlı edit yapabileceğim.
+37:10  Bu ne? Gelip herhangi bir yerde bak
+37:12  mesela herhangi bir yerde gelip 1'e
+37:15  bastığınızda bütün o az önce C tuşuyla
+37:18  yaptığımız işlem var ya o C tuşuyla
+37:20  yaptığımız işlemi hepsine yapacak. Yani
+37:22  bu trim işlemini bütün katmanlara
+37:25  uygulayacak. veya geldin şuraya bir bak
+37:28  gördün mü? Sadece bu iki katman vardı.
+37:31  İki katmana da bu işlemi uyguladı. İkiye
+37:33  ayarladığım şey de ripple delete. Şimdi
+37:35  ripple delete bizim için neden önemli?
+37:37  Burayı ben çok gereksiz buldum. Mesela
+37:38  burayı sileceğim. Delete'e bastım. Bura
+37:40  boş kalıyor. Ya getireceğim bunları A
+37:43  tuşuyla böyle çekeceğim. Ya da geleceğim
+37:45  boşluğa tekrar tıklayıp bunu da
+37:47  sileceğim. Ama ben bunu istemiyorum
+37:49  kardeşim. Ben diyorum ki burayı
+37:50  sildikten sonra ora gelsin. Geri kalan
+37:52  her şey yapışsın. İşte burada 2 tuşunu
+37:55  ripple delete'i kullanıyorum. Mesela
+37:57  gereksiz yerleri kestim. 2'ye bastığımda
+37:59  siliyor ve geri kalan her şeyi ona
+38:01  yapıştırıyor. Aslında iki kere tıklamak
+38:03  yerine tek bir kere tıklıyorum. Peki 1'i
+38:05  ayarladık, 2'yi ayarladık. QW artık
+38:08  nasıl hızlı kurgu yapacağım? Geleceğim
+38:10  buraya. Burayı keseceğim. Boş çünkü
+38:12  artık konuşmuyorum. 1'e bastım. Buraya
+38:15  geldiğimde artık Q ile W öğreniyoruz.
+38:17  Bak Q dediğin şey bir önceki kesme
+38:20  damgası var ya burada bir kesme damgası.
+38:22  videonu keser ve oraya yapıştırır. Q bak
+38:26  gördün mü? Buraya geldim. Q bak buradan
+38:30  zaman çizelgem bakhe head diyor ya.
+38:33  Zaman kafası artık buna ne dersen. Zaman
+38:35  aracını nereye götürürsem buradayım ya.
+38:38  Q'ya bastığımda buraya bir kesik atacak
+38:40  aslında. Şunu yapacak. Buraya bir kesik
+38:42  atacak. Bunu seçecek. 2'ye basacak.
+38:45  Aynen. O o işe yarıyor aslında. Buradan
+38:47  öncesini siliyor. Bak Q. Gördün mü?
+38:49  Sildi. Tam tersi işlem. Mesela burada
+38:52  1'e bastım. Buradan sonrasını silmek
+38:54  istiyorum. W. Gördün mü? W. Şimdi bu
+38:57  bizim ne işimize yarıyor kardeşim?
+38:58  Geliyoruz buraya mesela çok hızlı cam
+39:00  cut yapacağız. Şu bölümü geldim. Buradan
+39:03  1'e bastım. Q'ya bastım. 1'e bastım.
+39:07  Q'ya bastım. Veya geldim
+39:10  1'e bastım.
+39:12  W'ya bastım. Bak artık burayı cam kat
+39:15  yaptım. Veya başka marka şuralara
+39:18  bağlayabiliyorsun. Direkt iki tane
+39:19  mikrofonun oluyor. Burada profesyonel
+39:22  ses çıkışları. Bak gördün mü? Konuşma
+39:24  boşluklarını, beklediğim yerleri sildim.
+39:26  Burayı da silelim. Gelelim buraya. 1 Q.
+39:30  Bunu birden fazla katmana da
+39:32  yapabilirdim. Aynı bu şekilde. Mesela
+39:33  bunlar farklı katmanlar olsun. 1 Q 1 Q
+39:39  mikrofonlarınızı bağladınız. Ato switch
+39:41  özelliği. Gördün mü? Hepsini bütün
+39:43  katmanlara bu işlemi yapıyor. Bir önceki
+39:45  kesik işaretine yapıştırıyor. Tabii
+39:48  bunun için bazen şey hatası alanlar var
+39:50  abi. Şu V1, V2, V3, V4 denen katmanlar
+39:53  böyle mavi olacak. Heh. Şöyle. Yoksa
+39:56  öbür türlü getirdim. Bir videoyu çektim,
+39:58  attım, atamıyorum falan. Bak bu kafanda
+40:00  olsun. Her zaman ilk yaşadığın hatada
+40:02  burayı kontrol et. Bunların mavi
+40:04  olmasına dikkat et. Diyelim ki siz oyun
+40:05  videosu çektiniz veya işte bir eğitim
+40:07  videosu çektiniz. Basitçe bu işi nasıl
+40:09  yapacaksınız? Bir tane video attık
+40:11  mesela. Bak bu video ne? Bu video bizim
+40:13  ekran kaydımız. Bak bu oyun videosu
+40:15  olabilirdi. Eğitim videomuz veya
+40:17  herhangi bir bambaşka bir video olsun
+40:19  mesela. Getirelim indirilenlerden
+40:21  bitirdik. Ali biçimlerin videosunu attık
+40:23  mesela. Alakası böyle bir video attık.
+40:25  Bu bir video bak. Ekran kaydı olabilir.
+40:28  Oyun kaydın olabilir. Valorant oynadığın
+40:30  ekran görüntüsü olabilir. O stüdyoyile
+40:32  çektiğin veya bambaşka gittin telefonunu
+40:35  koydun. El örgüsü yapan birisin. El
+40:37  örgüsü. onu çektin. Bu video bambaşka
+40:40  bir video. Sen bunun bir köşesine kendi
+40:43  kameranı koymak istiyorsun. Onu nasıl
+40:44  yapacaksın? Az önce öğrettim aslında
+40:46  basitçe. Aro'e girdin. Herhangi bir
+40:49  videoyu çektin. Bunun üzerine attın. Bak
+40:52  her zaman kameran işte facecam yapacağın
+40:55  o yuvarlak şekilde kendini köşeye
+40:57  konumlayacağın şey üst katmanda olmalı.
+40:59  Çünkü az önce ansiklopedi örneği verdim.
+41:02  En öndeki en üstteki en önde görünü
+41:04  getirdin. Sonra burada bak bir tane tuş
+41:06  vardı. Elips mask tool. Geldin. Elips
+41:09  mask tool'la kendini seçtin. Shift'e
+41:11  basılı tutarak bunu yuvarlak
+41:13  yapabilirsin böyle. Ve artık buna sağ
+41:16  tıklayıp bunu bir opacity maskesi haline
+41:18  getireceğiz. Çünkü bu neden böyle iki
+41:20  adımda çalışıyor? Diyor ki sen bu
+41:22  maskelemeyi yaptın ya. Bunu bir efekte
+41:24  de atabilirsin. Mesela bir mozaik efekt
+41:26  attın. Bir arabanın işte ne bileyim
+41:28  plakasını sansürleyeceksin. Bunun için
+41:30  de kullanabilirsin. Ben diyorum ki hayır
+41:31  onun için kullanmayacağım. Direkt
+41:33  videonun kendisine maske atacağım. Sağ
+41:35  tıklıyorum. Change to opacity mask
+41:37  diyorum. Kendimi bak buraya konumladım.
+41:39  Yuvarlak maske. Sonra da motion var ya
+41:41  bak motion motion bölümüyle bunu mesela
+41:44  scaleini küçülttüm. Sonra bunu kendimi
+41:46  köşeye aldım. Ne oldu? Bak artık köşede
+41:51  ekran kaydımın üstünde bir yerde ben
+41:53  varım kardeşim. Veya burada bir videonun
+41:56  üzerinde ben varım. Yani oyun videosu ne
+41:58  bileyim işte el örgüsü, yemek tarifi bir
+42:00  yerde kendinizi köşeye koymak
+42:02  istiyorsanız aşırı basit şekilde böyle
+42:04  koyabilirsiniz. A bir tane 12 dakikalık
+42:06  dikey videom var. Çektim, bıraktım.
+42:07  Şimdi ben burada bir tane video çekmişim
+42:10  ama elimde başka bir mikrofon var. Video
+42:13  çekmeyi bilen bir tane de ses dosyam
+42:15  var. Bunu çekip bıraktım. Bak aslında
+42:17  elimdeki mikrofon bu sesi kendi
+42:20  içerisine kaydetmiş. Bu da kameramın
+42:22  sesi. Şimdi bunların şöyle bir şey
+42:24  yapacağız. Ben kameramın sesini duymak
+42:25  istemiyorum. Mikrofonumun sesini duymak
+42:27  istiyorum. O zaman en güzel olaylardan
+42:30  biri ikisini seçip sağ tıklayıp
+42:32  senkronize yapacağım. Yani diyeceğim ki
+42:34  bunların seslerini bir eşle aynı yere
+42:35  getir. Senkronize yap dedim. Bak şimdi
+42:38  getirecek. Üstteki videoyu alttaki sesin
+42:41  üzerine tam olarak denk getirecek. Aha
+42:43  bak denk getirdi. Sonra dedi ki bu sesle
+42:46  bu ses böyle eşlendi. Bunu da öncesi
+42:49  silelim. Video çekmeyi bilen.
+42:50  >> Şimdi A1'de kameranın sesi var. Solo
+42:52  track deyip sadece o katmanı dinleyelim.
+42:54  >> Video çekmeyi bilen herk
+42:56  >> Sonra sağ tıklayıp diğer katmanı
+42:58  dinleyelim. Video çekmeyi bilen herkes
+43:00  koşsun gelsin. Bak çok daha temiz bir
+43:02  ses çünkü mikrofonun sesi. O zaman şöyle
+43:04  bir şey soracağım. Biz niye kameranın
+43:06  sesini duyalım ki? Biz kameranın sesini
+43:08  duymak istemiyoruz. O zaman geleceğiz ya
+43:10  sağ tıklayıp bunu sileceğiz ya da direkt
+43:12  komple katmanı sileceğiz. Sağ
+43:14  tıklayacağız. Delete track. Katmanı
+43:16  komple sildim. Sadece kameramın
+43:18  görüntüsü ve mikrofonumun sesi kaldı.
+43:21  Artık bunun üzerine kurgu yapabilirim.
+43:22  Video çekmeyi bilen herkes koşsun
+43:24  gelsin. Sonra geldim buna cam cut
+43:26  yapacağım. Mesela bunu büyütelim. Daha
+43:27  net görelim.
+43:29  1 Q 1 Q bak hisseyi biliyorsunuz. Eğer
+43:35  Apple, Nvidia gibi şirketlerden bak
+43:38  gördün mü? Mesela böyle kurgumu yaptım.
+43:40  Cumplarımı yaptım. Bunun altına müzik
+43:41  koymak istiyorum. Ne diyeceğiz? Bu kurgu
+43:43  yaptığımız videonun altına geliyoruz.
+43:45  Burada müzik ve ses bölümünde eğlenceli
+43:47  müziğimiz var. Çektik, bıraktık. Bak
+43:49  şimdi ikisi beraber de öylecek. Video
+43:51  çekmeyi bilen herkes koşsun gelsin.
+43:52  Çünkü PlayStation bu şarkıyı solo
+43:54  halinde dinlersek böyle ilerisi şöyle
+43:56  zaten anlıyorsun zaman dalgalarından.
+44:01  Burada şarkı giriyorsa C tuşuna
+44:03  basıyorum. Buna bir kesik atıyorum. V
+44:06  tuşuna basıyorum. Select seçim aracına
+44:08  gittim. Öncesini seçtim. Delete'e
+44:11  bastım. Öncesi bizim bir işimize
+44:12  yaramıyor çünkü. Sonra bunu başlangıcına
+44:15  getirdim ve video başladığında artık
+44:17  şarkımız da başlamış olacak. Video
+44:19  çekmeyi bilen herkes ksın gelsin.
+44:21  >> Aa ama müzik çok üstte. İşte bunun da
+44:23  birden fazla çözümü var. Sen komple bir
+44:26  katmanın sesini alçaltabilirsin. Mesela
+44:28  bak burada clip mixer var. Biz bunu
+44:30  kapatalım. Track mixerı açalım. Şu clip
+44:33  track farklı şey. Track dediği bu
+44:35  katman. Katmanların seslerini burada
+44:37  görüyoruz. Bak şimdi istersen buna şu
+44:38  ismi de verebilirsin. Video. Mesela
+44:40  müzik.
+44:42  Bak burası video. Bunun da altında
+44:44  yazacak zaten. Müzik. Videomun sesini
+44:47  kısabilirim, açabilirim. Video çekmeyi
+44:49  bilelim.
+44:50  PlayStation, iPad falan dağıtıyor. Bak
+44:52  sesini açtım ama çok mantıksız oldu.
+44:55  Bizim burada yapmamız gereken şey şu.
+44:56  Müziği kısmak. Video çekmeyi bilen
+44:58  herkes koşsun gelsin. Çünkü
+44:59  PlayStation, iPad falan dağıtıyorlar.
+45:01  Eğer Apple, bak 10 numara oldu. -22'ye
+45:04  getirdim. Video çekmeyi bilen herkes
+45:06  koşsun gelsin. Çünkü PlayStation, iPad
+45:07  falan da. Ama burada şöyle bir şey var.
+45:09  Ben niye dikeyi yatay bir projede
+45:11  görüyorum ki? İşte burada da mantıklı
+45:13  olan şey şu. Vertical'a geçmek. Bak,
+45:15  vertical'a geçtim. Aha da dikey projemi
+45:17  tam haliyle görüyorum. Ekranda bir
+45:19  kayıp, gereksiz bir yer kalmadı. Video
+45:21  çekmeyi bilen herkes koşsun.
+45:22  >> Ama istersen bak mesela katmanı diyelim
+45:24  ki sıfır yapalım. Hiç buradan mesela
+45:27  kanalın sesiyle uğraşmak istemedim.
+45:28  Dedim ki ya ben bu kanalın ilerisine
+45:31  normal duyulacak bir şeyler koyacağım.
+45:32  Ben sadece müziği kesmek istiyorum. Ya
+45:34  sadece şu şu sadece şu katmanın sesiyle
+45:37  uğraşmak istiyorum. Veya ben bu ikinci
+45:39  videoda ikinci cümlemde sesim az
+45:41  duyulmuş. Sadece orayı açmak istiyorum.
+45:43  Geliyorsun. Efekt krolle volümü
+45:46  artırabilirsin sadece onun. Ama en kolay
+45:48  yolu şu. Herhangi bir sese tıkladıktan
+45:51  sonra C'ye basmak. Burada artık şey
+45:53  diyor mesela ne yapmak istiyorsun? -5 5
+45:57  desbel eksiltir. 5 5 desibel artırır.
+46:00  -10 10 dbel düşürür. 10 10 desibel
+46:04  artırır sesi. Ben diyorum ki sen sesi e
+46:07  2 desibel artır. Müziğe de gel. C tuşuna
+46:09  bas. -22 desibel düşür. Artık video
+46:12  çekmeyi bilen herkes
+46:14  >> normalde böyleydi.
+46:15  >> Video çekmeyi bilen
+46:16  >> G -22 yaptık. Video çekmeyi bilen herkes
+46:19  böyle bir şey yapabiliriz. G tuşu da
+46:22  şarkıların, kliplerin levelını yani ses
+46:24  yüksekliğini ayarlar. Şimdi en güzel
+46:26  noktalardan birine geldik. Yine renk
+46:28  düzenleme. Neden? Çünkü videoları
+46:31  çekerken biz mesela ben bu videoyu
+46:33  direkt orijinal haliyle şu an gördüğün
+46:34  haliyle kameradan çekiyorum ama bu dikey
+46:36  videolarda öyle yapmıyorum. Çey
+46:38  videolarında diyorum ki farklı farklı
+46:40  şekillerde çekeyim. Sonra buna renk
+46:41  düzenlemeler yapabileyim. O yüzden de
+46:43  log videolar çekiyoruz. Sen normalde log
+46:46  videoyu çekmek için ya bir kamera satın
+46:48  almalısın ya da telefonda özel
+46:49  programlar falan kullanmalısın. Çok şart
+46:52  mı değil ama sinematik bir renk yapmak
+46:54  istiyorsan log görüntülü olması normal
+46:57  bir videodan daha avantajlı. Çünkü daha
+46:59  fazla renkle oynayabiliyorsun. Daha
+47:01  soluk bir görüntü çekiyor. Sen onu
+47:03  açarak istediğin rengi istediğin renge
+47:04  getirebiliyorsun. O yüzden de neyi
+47:06  öğrenmemiz gerekiyor? Renk düzenleme.
+47:09  Bunun hakkında çok detaylı videolarım
+47:10  var ama basitçe şöyle anlatabilirim.
+47:13  Letric color diye bir panel var. Sen
+47:15  gelip Windows'da Lumetric color'da bunu
+47:17  görebilirsin. Bu senin renk düzenleme
+47:20  yapacağın her şeyi kapsıyor. Ne? Mesela
+47:22  ilk başta mesela basic correction diyor.
+47:25  Basic correction'ı açtığın zaman diyor
+47:27  ki videonun sıcaklığı işte yeşil magenta
+47:30  ağırlığı bunların arasına gidip
+47:32  geliyorsun. doygunluğu. Sen şu an
+47:34  Instagram'a bir fotoğraf atsan basit
+47:36  ayarlar yapıyorsun ya. Aynı şey lan. Bak
+47:39  doygunluğunu artırıp kısıyorsun.
+47:40  Kıstığında siyah beyaz oluyor.
+47:42  Doygunluğunu artırdığında renkler artık
+47:44  daha da canlı olmaya başlıyor. Exposure
+47:47  bu videonun ışığı komple ışığını hatta
+47:50  bak bunu sana şöyle anlatabilirim.
+47:52  Lumetry scopes yani videoların bu
+47:55  videonun bir grafik üzerinde renklerinin
+47:58  dağılımını gösterdiği yer. Bu ne demek?
+48:00  Yukarıda 255 yazıyor ya. O taraf beyaz,
+48:03  aşağıda siyah. Siyahla beyaz arasındaki
+48:05  dengeyi görüyorsun. Mesela bak kıstın
+48:08  artık karanlığa gitti. Video açtın artık
+48:11  aydınlığa gitti. Zaten sağda da
+48:13  görüyorsun aydınlık. Bunu görüyorsun
+48:15  abi. Bu genel bütün görüntüyü aydınlık
+48:19  hale getirir. Çok dikkatli kullanılması
+48:21  gereken bir şeydir. Kontrast siyahla
+48:23  beyaz arasındaki farkı açar. Bak biraz
+48:25  kısık, soluk bir görüntü ya. Sen bunu
+48:28  artırdığında bak siyahla beyaz dağılmaya
+48:30  başlıyor. Sonra biz bunun mesela
+48:32  exposure'ını artırdık. Sonra highlight
+48:34  diyor. Highlight yüksek ışıklar. Bak
+48:37  parlak alanları açıyor. Shadow'da tahmin
+48:39  edebileceğin gibi gölgelerle oynuyor.
+48:42  Gölgeleri artırıp azaltıyor.
+48:44  Shadow'u düşürüp highlight'ı, ışıkları
+48:47  artırırsa ne olur? Kontrast olur. Yani
+48:49  siyah daha siyah, beyaz daha beyaz
+48:51  görünür. O zaman da az önce gördüğümüz
+48:53  görüntüyle mesela bakalım. FXle kapatıp
+48:55  açalım. Bak görüntümüz artık daha doygun
+48:58  oldu. Hatta doygunluğunu da artıralım.
+49:00  Bak daha da canlı görünmeye başladı.
+49:02  White'lar da tepeyazlar ve dip siyahları
+49:05  kontrol eder. Bu şekilde basit bir
+49:08  correction yani renk düzeltme işlemi
+49:09  sağlayabilirsin veya creative bölümünde
+49:12  gelip burada videona keskinlik
+49:14  ekleyebilirsin. Daha keskin görünmesini
+49:16  sağlayabilirsin. Mesela yakınlaşalım.
+49:18  Bak daha bulanık, daha keskin
+49:21  görünmesini sağlayabilirsin. 20'de
+49:23  bırakalım bunu. Daha da acayip. Yine
+49:24  dediğim gibi renk videolarında
+49:26  göreceğiniz üzere curves yani eğriler
+49:28  bölümü var. Eğriler bölümü de abi hü ve
+49:30  satürasyon diyor. Mesela mavileri daha
+49:32  mavi göstermek istersen sadece mavileri
+49:35  bak arkadaki mavilere bak sadece
+49:37  mavileri kontrol edebileceğin bir hale
+49:39  getirebilirsin. Veya dedin ki sadece
+49:42  sarıları kontrol etmek istiyorum. Ten
+49:43  rengini bak artık ten rengi de daha
+49:46  siyah beyaz. Bak siyah beyaz yapıyorum.
+49:48  Arkadaki mavi hala renkli mesela. Böyle
+49:50  yerler yapabilirsin. Bunun profesyonel
+49:52  hallerini dediğim gibi anlattım. Çok
+49:53  üzerinde durmayacağım. Burada da shadow,
+49:55  midon, highlight, yüksek ışıklar, orta
+49:57  tonlar, gölgeler. Yüksek ışıkları
+49:59  ayarlayabilirsin. Orta tonları
+50:01  ayarlayabilirsin. Böyle gölgeleri biraz
+50:04  kısarsın. Hatta highlight'ı daha böyle
+50:07  farklı tona, gölgeleri de farklı tona
+50:10  çekebilirsin. Bu da bir taktiktir. Hesel
+50:13  burada herhangi bir görüntüyü mesela
+50:16  geldin ten rengini seçip sadece ten
+50:18  rengine işlem uygulamak istersen buradan
+50:21  gelip ten rengini özel ayarlarla seçim
+50:23  yapabiliyorsun. Abi bak sadece
+50:24  uğraşıyorsun falan. Sadece ten rengini
+50:26  seçiyorsun. Sonra gidiyorsun sadece ten
+50:28  rengine sarılık veriyorsun. Anladın mı?
+50:30  Böyle ekstremu ekstrem bir ayar var. O
+50:33  yüzden biz bunu şu anlık istemiyoruz.
+50:36  Winet'te aslında bütün programlarda
+50:38  göreceğim Winet. Aha da bu etraftan
+50:41  karartı götürüyorsun videona. Renk
+50:43  düzenleme işlemleri. Basit renk
+50:45  düzenleme işlemleri yani bu kadar. Ama
+50:47  bakınca öyle ya da böyle görüntümüzü
+50:49  buradan bu hale getirdik. Neden? Çünkü
+50:52  color dediğimiz iş renk düzenleme işini
+50:54  basitçe bile yapsan bir noktada kendin
+50:57  eee bir faydasını görürsün. Hatta bunu
+50:59  böyle beyaza çekelim biraz. Bunu da
+51:01  böyle magentayı hafif magenta yapalım.
+51:04  Gereksiz şeyler yaptıysak bunları iki
+51:06  kere tıklayıp üzerine orijinal hallerini
+51:08  getirebiliriz. Getirdik. Hatta bunları
+51:12  mesela bütün ayarları kapatabiliriz.
+51:14  Vyet dursun. Sonra gelip bunu mesela
+51:16  sarı yaptık. Exposure. Böyle ayarlarla
+51:18  uğraşabilirsin. Ama bunların daha güzeli
+51:20  mesela log görüntünü normal hale
+51:22  getirecek şeyler var. Ama bu kameraya
+51:24  özel yani Alexa kamera, Ari kameraya
+51:26  özel ayarlar. Sen de kendi kameranın
+51:28  burada lootunu bulup atabilirsin. Benim
+51:31  kameram mesela Panasonic Lumix. Lumix'in
+51:33  e logundan R 709'una çeviren loot'u
+51:36  atabilirim. Hazır renk ayarı. Burada da
+51:38  hazır tonlar var. Mesela bak içerisinde
+51:41  gezince görüyorsun hafif. Mesela burada
+51:43  şey yapalım. Sadece kontrast yaptık
+51:45  geçtik. Artık normalde normalde
+51:47  görüntümüz buyken a da bunun içerisinde
+51:49  gezdiğinde farklı tonlarda videolar
+51:52  görebiliyorsun ama her şeyi gene
+51:54  sıfırlayalım. Geçiş efektleri. Geçiş
+51:55  efektleri aslında çok fazla
+51:57  kullanacağımız şeylerden biri. Nasıl
+51:59  atıyoruz? İki videonun arasına geçişi
+52:01  nasıl atıyoruz? Çok alakasız bir tane
+52:03  video çektik mesela. Buraya attık.
+52:05  Videomuz ne oluyor?
+52:06  >> iPad falan da atıyorlar. Eğer Apple,
+52:08  Nvidia gibi büyük firma.
+52:10  >> Bunu da mesela büyütelim tam görelim.
+52:12  Alakasız bir video attım. Herkes koşsun
+52:13  gelsin çünkü PlayStation, iPad falan da
+52:16  atıyorlar. Eğer Apple, Nvidia gibi büyük
+52:18  firmalardan hisse alıp paranı
+52:19  değerlendirmek istiyorsan müthiş bir
+52:21  platform. Bak şimdi bunun arasına bir
+52:24  geçiş efekti atacağım. Geliyorum efekt
+52:26  bölümünde. Video transition, video
+52:28  geçişleri. Bak burada video efektleri
+52:30  var. Burada ses efektleri var. Burada
+52:33  ses geçiş efektleri var. Seslerin böyle
+52:35  hafif içe geçerek geçmesini sağlayan.
+52:38  Burada da video geçiş efektleri var.
+52:41  Yani sen bir video efekti atmak istersen
+52:43  mesela blur'u çektin attın ikisinin
+52:45  arasını atamazsın. Ya soldaki videoyu
+52:47  atacaksın ya da sağdaki videoyu
+52:48  atacaksın. Çünkü bunlar video efekti.
+52:50  Geçiş efekti değil. Ama geçiş
+52:51  efektlerini atmak istersen mesela geldin
+52:54  ya glow glow diye bir efekti. Çekip
+52:56  atmak istersen sağa veya sola atamazsın.
+52:58  İki videonun aha da böyle arasına
+52:59  atarsın. Atınca artık bak böyle bir
+53:02  parlama efekti getirdi veya light sweep.
+53:07  Gördün mü? Bir geçiş efekti atıyor veya
+53:10  fotosfor. Fosfor pardon.
+53:13  >> Heh. Sonra bu geçiş efekti nasıl mesela
+53:16  >> falan da atıyorlar. Eğer aşırı hızlı ya
+53:18  sen bunu köşesinden çekip uzat.
+53:21  PlayStation, iPad falan da atıyorlar.
+53:23  Eğer Apple bak gördün mü? Uzattığında da
+53:25  daha yavaş bir işlem yapıyor. Sonra
+53:26  radyal bluration iPad falan da
+53:28  atıyorlar. Eğer Apple, Nvidia gibi büyük
+53:30  firmalar gördün mü? Geçiş efekti
+53:32  kullanımı da bu kadar basit. İki
+53:33  videonun arasında geçiş efekti
+53:34  atıyorsun. Mesela burada şöyle bir örnek
+53:36  verebilirim yine. Bak böyle bir maç
+53:38  özeti attın. Biz normal panelimize
+53:40  dönelim. Böyle bir maç özetimiz var. Bu
+53:42  maç özetlerinde şöyle bir sıkıntı var.
+53:43  Beors logosu göründüğünde telif yiyoruz.
+53:45  İnşallah ben burada telif yemem.
+53:47  Geliyorsun. Mozaik efektini çekip
+53:49  atıyorsun. Mesela burada legacy olan
+53:51  mozaik efektini çektim attım. Bak video
+53:54  mozaiklendi değil mi? Artık gelirim
+53:56  burada rectangle tool'la logoyu seçersem
+53:59  bak videonun üstündeki logoyu seçtim ve
+54:02  bunu çekip bunu küçültelim. Bunu çekip
+54:05  mozaik efektimi atarsam bak sadece
+54:08  mozaik efektimle videonun orasına mozaik
+54:10  dedim. Hatta bu bir tane daha olsun bu
+54:13  efekt. Bunun da mozaiği şura olsun.
+54:16  Artık bunun ayarlarını da yapabilirsin.
+54:17  Mesela 200'e
+54:20  200 oldu. Gördün mü? Mesela bura böyle
+54:22  oldu. Veya 100 bloğa 100 blok yaptık.
+54:26  Ayarlarını yaptık. Bak orayı
+54:27  mozaikledik. Artık bunu kapatıp
+54:28  açtığında yakınlaşalım. Sadece orayı
+54:31  mozaik yapabilirsin. Bu araba plakaları
+54:33  için falan da geçerli. Yani tütün
+54:35  mamulleri içiliyor diyelim. O tütün
+54:37  mamullerini mozaiklemek için
+54:38  kullanabilirsiniz. Ama efektlerde şöyle
+54:40  bir olay da var. Mesela efektleri
+54:42  anlattım ama çok daha önemli şeylerden
+54:44  biri şu. Mesela bir tane logo atalım
+54:46  buraya. Bunları zaten zamanla kullanarak
+54:48  öğreneceksin ama bak bir tane katmanın
+54:50  üzerine bu videomun üzerine bunu
+54:52  attığımda bak bir tane logom var.
+54:54  İkisini de etkiliyor çünkü üst katmanda
+54:57  altta videolar dönüyor. Bu işte kanal
+54:58  logosu falan da olabilir. Gelip
+55:00  itemlerden adjustment layer'ı açarsan
+55:03  bir tane adjustment layer. Adjustment
+55:05  layer nedir kardeşim? Ayarlama katmanı.
+55:07  Bu ne işe yarar? Sen bu adjustment
+55:09  layeri çekip videonun üzerine bıraktın.
+55:11  Hatta bunu üst katmanlara aldın ve
+55:13  altında hem videolar var hem de bir tane
+55:16  logo var. Bir tane de yazı olsun dedik.
+55:17  İstersek buradan T tuşuyla yazabiliriz.
+55:19  İstersek de Ctrl ile T yapıp bir tane
+55:22  katman açabiliriz. Bu katmanın da
+55:24  altında olsun. Spankram yazsın.
+55:26  Spunkram. Spankram yazdı. Tamam mı?
+55:29  Geldin fontunu büyüttün. Ortalı yazdın.
+55:33  Poppins bolt'la yazdın. Biraz da
+55:35  sıklığını küçülttün. Şöyle böyle bir
+55:38  tane altyazı yazar gibi yazdım. Artık
+55:40  adjustment layer en üstte ya. Aslında
+55:41  bak hiç kapatıp açıyorum hiçbir şey
+55:43  etkilemiyor ya. Adjustment layer şu işe
+55:45  yarıyor. Sen herhangi bir efekt
+55:47  çektiğinde mesela efektimiz ne olsun?
+55:49  Blur and glows dedi. Bak ben diyorum ki
+55:51  burada light glows. Hah burada daha
+55:53  önemli. Premier'in kendi efektlerinden
+55:56  echo glow'u çektik attık. Bak her şeyi
+55:59  etkiledi. Hatta ed glow'u atalım.
+56:01  Adjustment layer'ın üzerine edge glow'u
+56:03  attığım zaman adjustment layer altındaki
+56:06  her şeye bu efekti uygular. Bak bütün
+56:09  her şeyi yaptın. Topluca bu videoya renk
+56:12  düzenleme de yapabilirsin. Mesela ed
+56:13  glow atmadığında renk yapacaksın. Mesela
+56:16  buradan yine vertical'ımıza geçelim. Bak
+56:19  adjustment layer'a renk yapacağım.
+56:21  Sarıya çektim. Bak siyah beyaz yaptım.
+56:24  Her şey siyah beyaz oldu. Her şeyin
+56:26  aydınlığını ayarladım. Logo da
+56:28  aydınlandı. Video da aydınlandı. her
+56:31  şeyi etkiledi. Gördün mü? Yani
+56:32  adjustment layer üzerinde tek bir tane
+56:35  katmanla bütün katmanlara aynı efekti,
+56:37  aynı işlemi, aynı rengi uygulayabilirim.
+56:40  Adjustment layer da bu yüzden önemli bir
+56:42  şeydir. Çok fazla kullanacaksınız
+56:43  Premier kullandığınız hayatınız boyunca.
+56:45  Neyse yazı yazmıştık az önce. Yazıyı
+56:47  yazdıktan sonra properties bölümüyle
+56:49  düzenliyoruz. Zaten az önce de oraya
+56:51  düzenledik. Yani herhangi bir yazı
+56:53  yazdınız üzerine tıklayın veya hiçbir
+56:54  şey yapmayın. Gelin buradan üzerine
+56:56  tıklayın iki kere. Önemli değil.
+56:58  Properties ekranı açılacak. Efekt
+57:00  kontrolsen de yapabilirsin ama burada
+57:02  tex max biraz daha karman çorman
+57:04  görünüyor. Bu işin membaı aha da
+57:07  properties'dir. Her şeyini ayarlarsın.
+57:09  Üzerine kendi tarzların varsa mesela
+57:12  benim kendi tarzlarım var. Bunu
+57:13  seçtiğimde bak kendi yazı tarzım geldi.
+57:16  Bunları ben videolarımda kullanıyorum
+57:17  zaten. Monserat seçti. Bay seçti.
+57:20  İstersem bunu büyültüp küçültebilirim.
+57:22  İstersen mesela stroke ekleyebilirim.
+57:24  Stroke'u buradan solid yani tek bir renk
+57:26  olarak değil de renk geçişi olarak
+57:28  eklemişim. Mordan maviye geçiyor. Tıpkı
+57:30  arka planım gibi. Orada istersem
+57:31  background falan yapabilirim. Gölge
+57:33  vermişim falan filan. Yani yazılarımızı
+57:37  da buradan düzenliyoruz. Yazılarımıza
+57:39  mesela bir efekt atmak istedik. Diyelim
+57:41  ki glow mesela edge glow efektini sadece
+57:44  yazıya uyguladım. Burada senin
+57:46  öğreneceğin üstünde şu an çok uzun
+57:48  süreli durmayacağım ama en çok
+57:49  kullanacağın şeylerden biri çok fazla
+57:51  premier videosu izleyip çok fazla şey
+57:53  denemen gerekiyor bunu öğrenmen için.
+57:55  Keyframe. Keyframe nedir abi? Bir efekti
+57:58  bir halden başka bir hale geçiriyorsun.
+58:00  Yani zaman içerisinde bir efektin durumu
+58:02  değişiyor. Mesela şöyle iki yerden
+58:04  göstereyim. Yazımız position olarak
+58:07  burada ya mesela aşağıda olabilirdi,
+58:10  yukarıda olabilirdi. Ama eğer ki ben
+58:12  position'a bir tane nokta bırakırsam bu
+58:15  nokta bu haldeyken biraz ileride şu hale
+58:19  gelsin dersem bak şurada mesela
+58:21  mouse'umu takip et. Burada bu haldeydi.
+58:25  >> Burada bu hale geldi. Yani keyfame bir
+58:27  efekt uyguladığımızda o efekti bir
+58:30  yerden bir yere, bir halden bir hale
+58:31  getirmek için kullanılıyor. Veya Edge
+58:33  glow. Edge glow'a diyorum ki yazının
+58:36  başlangıcında Edge Glow'un intensity'si
+58:38  düşük olsun. Bir tane nokta bırakayım.
+58:41  Azıcık ilerlediğimizde mesela 1 saniye
+58:44  bak burada 1 saniye diyor. 1 saniyede
+58:47  artsın artık. 0dan 1'e kadar çekmeyi
+58:50  bilen herkes yavaş yavaş efekt oldu.
+58:52  Gördün mü? Bu yüzden
+58:53  keyfame aşırı önemlidir. Bu buradaki
+58:56  kronometre tuşuyla toggle animasyon
+58:58  yaparak keyfame yapabilirsin. Bunun da
+59:01  üstüne bir kere daha tıkladığında
+59:02  silebiliyorsun. Premier'ile alakalı çok
+59:05  fazla video izleyeceksin ve bu
+59:06  videoların içerisinde hep keyframe ile
+59:08  alakalı bir şeyler yapacağız. Bir halden
+59:10  bir hale getireceğiz. Bir yerden bir
+59:12  yere götüreceğiz. Bu çok çok önemli. O
+59:14  yüzden şu anlık en azından atıyorum bir
+59:16  videoyu yakınlaşma olarak öğrenelim.
+59:19  Motion'da scale'ımız 100 olsun
+59:21  başlangıcına. Videonun sonuna gelirken
+59:24  yakınlaşsın yakınlaşsın buraya kadar
+59:26  artık videoda
+59:27  >> video çekmeyi bilen herkes
+59:28  >> git gide bak tavana bak git gide
+59:30  yakınlaşıyoruz.
+59:30  >> Video çekmeyi bilen herkes koşsun gelsin
+59:32  çünkü PlayStation iPad falan
+59:34  dağıtıyorlar.
+59:34  >> Gördün mü? Git gideya yakınlaştık. Çünkü
+59:37  zoom'u başta 100'dü sonra 150'ye geldi.
+59:40  100'den 150'ye doğru gitmeye başladı. Bu
+59:42  yüzden bu da yine çok çok önemlidir.
+59:44  Altyazılar yine bizim altyazılar yine
+59:47  olmazsa olmazımızdır kardeşim ama
+59:49  maalesef tek bir sıkıntımız var.
+59:51  Premier'de alzılar otomatik olarak
+59:53  Türkçe yazılmıyor. Biz bunun için
+59:55  eklentiler kullanıyoruz. Yukarıdan
+59:57  Windows'dan texte geleceksin. Text bak
+59:59  burada captions bölümü altyazıdır. Diyor
+1:00:02  ki altyazılarını nasıl oluşturmak
+1:00:04  istersin? Create captions from
+1:00:06  transcript. Buna tıkladığında diyor ki
+1:00:08  videolarını otomatik olarak caption
+1:00:09  edeyim. Yapamıyor çünkü. Niye?
+1:00:11  tıkladığımızda bunu İngilizce olarak
+1:00:13  yapabiliyor. İşte Türkçe yok. İtalyanca,
+1:00:16  Spanish, Mipenish her şey var. Türkçe
+1:00:18  yok. Türkçe yapamıyor. O yüzden bu tuşu
+1:00:19  kullanmıyoruz şu anlık. Create new
+1:00:22  caption track. Birinci kullanacağımız
+1:00:24  şey yani elle altyazılarımızı yazacağız
+1:00:26  tek. Dea import captions from file yani
+1:00:30  SYT dosyaları altyazı dosyalarıdır. Noks
+1:00:32  diye geçer. Eğer ki altyazı dosyanız
+1:00:34  varsa bunu buraya import edebilirsiniz.
+1:00:36  Yani mesela bazı programlar var. videonu
+1:00:39  atıyorsun. Altyazılarını sana veriyor
+1:00:41  SRT dosyası olarak veya capcut'ta
+1:00:43  altyazı yazıyorsun. Otomatik bunu SRT
+1:00:46  çıktı alıp buraya captions from file
+1:00:48  olarak atabiliyorsun. Veya dediğim gibi
+1:00:50  mesela Firecut diye bir eklenti var.
+1:00:52  Aşağıya linkini bırakırım. Bu paralı bir
+1:00:54  eklenti. Ben mesela Captions otomatik
+1:00:56  altyazılar çıkarmak için bu eklentiyi
+1:00:58  kullanıyorum. Buradan create new caption
+1:01:00  track deyip bir tane subtitle yani
+1:01:03  altyazı katmanı oluşturuyorum. Ve okey
+1:01:06  dediğimde de bir tane bak yukarıya
+1:01:07  subtitle katmanı oluştu. Artık artıya
+1:01:09  basıp ne demişim mesela?
+1:01:11  >> Video çekmeyi bilen herkes koşsun
+1:01:13  gelsin.
+1:01:14  >> Video çekmeyi bilen herkes koşsun gelsin
+1:01:19  dedim. Video çekmeyi bilen herkes koşsun
+1:01:22  gelsin. Burada C atayım direkt iki tane
+1:01:24  olsun.
+1:01:25  >> Çünkü PlayStation
+1:01:26  >> Çünkü PlayStation
+1:01:29  iPad
+1:01:31  falan dağıtıyorlar
+1:01:34  dedik mesela. Bak altyazı yazdık. Video
+1:01:36  çekmeyi bilen herkes koşsun gelsin.
+1:01:37  Çünkü PlayStation iPad falan
+1:01:39  dağıtıyorlar. Elinle böyle yazabilirsin.
+1:01:41  Sonra bu her şeyi seçtin. Mesela burada
+1:01:43  zibilyon tane 100 tane katman olsun, 100
+1:01:46  tane altyazı olsun hepsini seçtikten
+1:01:47  sonra properties'de tek bir kere ayar
+1:01:49  yap. Mesela küçült bunları ortaya al.
+1:01:52  Biraz aşağı al. Hatta git daha da
+1:01:54  acayibi benim kendi altyazı stilim var.
+1:01:56  Altyazı stilimi seç. Böyle seç. Getir
+1:01:59  bak.
+1:02:01  >> Gördün mü? Bunu da mesela aşağıya
+1:02:02  çektiğinde artık koysun gelsin. Çünkü
+1:02:04  PlayStation bütün altyazılarım o hale
+1:02:06  geliyor. Altyazıları bu şekilde
+1:02:08  yazabilirsin. Dediğim gibi ben eklenti
+1:02:09  kullanıyorum ama sen elinle de böyle
+1:02:11  yazabilirsin. Altyazı nasıl yazılır diye
+1:02:14  Premier'de de videolarım var. Premier'de
+1:02:15  altyazı nasıl yazılır yazarsan çok fazla
+1:02:17  videomu yine görürsün. Birden fazla
+1:02:18  videom vardır. Burada Atomix görüyorsun.
+1:02:20  Bu benim kendi eklentim. Ekrana direkt
+1:02:22  video olarak koyayım. Burada anla. Bu
+1:02:24  hem ücretsiz versiyon alan ücretsiz
+1:02:26  versiyonunda 100 tane efekt olan, hem de
+1:02:28  ücretli versiyon alan. ücretli
+1:02:30  versiyonda da 2.000'den fazla efekti
+1:02:32  olan ki ücretsizi de sınırsız hayat boyu
+1:02:34  kullanabilirsiniz. Bir süre sınırı yok.
+1:02:35  Bir Premiere Pro eklentisi ve alanında
+1:02:38  en çok satılan Premier Pro eklentisi.
+1:02:40  Çünkü bunu yaparken üzerine çok
+1:02:41  düşündük, çok fazla uğraştık ve
+1:02:43  insanlara çok fazla hizmet verdik.
+1:02:45  Yaklaşık 3 seneden fazla bir süredir,
+1:02:47  3,5 senedir hizmet de veriyoruz. Eğer ki
+1:02:49  Premier'i çok iyi kullanırsanız
+1:02:51  kesinlikle işinize yarayacak ki çok iyi
+1:02:53  kullanmasanız bile ücretsizini
+1:02:55  kullanabilirsiniz. Spun Crime Library'yi
+1:02:57  bilgisayarınıza kuruyorsunuz. Bu kendi
+1:02:59  içerisinde Premier'de yapamadığınız,
+1:03:01  yapmak için çok fazla uğraşacağınız bir
+1:03:03  sürü animasyon geçiş efektini size çok
+1:03:06  hızlı şekilde yazdırabiliyor. Mesela
+1:03:08  Spangram birden çekip bir tane abone ol
+1:03:10  butonu koyuyorum. Premier'de normalde
+1:03:12  olmayan bir abone ol butonu buraya
+1:03:14  geliyor. Sonra onun gidip sayılarını
+1:03:15  değiştirebiliyorum. Ne bileyim işte
+1:03:17  kendi fotoğrafımı koyabiliyorum. Çok
+1:03:19  hızlı şekilde düzenleyip istediğim gibi
+1:03:21  müthiş animasyonlar yapabiliyorum. Veya
+1:03:23  bir geçiş efekti atmak istedim. Mesela
+1:03:24  bir tane geçiş efekti atayım şuradan.
+1:03:26  Hop. Böyle bir geçiş efekti farklı bir
+1:03:28  video gördünüz. O videodan tekrar bana
+1:03:30  doğru geçtiğinde sesli geçiş efektleri
+1:03:31  atabiliyorsunuz. İçerisinde neredeyse
+1:03:33  400'e yakın geçiş efekti var. Hepsi
+1:03:35  sesli şekilde geliyor. Binlerce
+1:03:37  animasyon var. Özel paneller var.
+1:03:40  Herhangi üzerine yazılar yazabileceğiniz
+1:03:41  arka planlar var. Bir sürü ses efekti
+1:03:43  var. Hepsini kullanabiliyorsunuz. Spun
+1:03:45  Cram Library'yi özellikle Premier
+1:03:47  kullanmayı öğrendiyseniz kesinlikle
+1:03:49  kulağınızın bir ucuna takın. Böyle küpe
+1:03:51  olsun kardeşim. Açıklamaya bırakacağım
+1:03:53  ne kadar detay varsa. Videonun sonunda
+1:03:54  da yine yönlendirmesini yapıyorum.
+1:03:56  spunram.com'dan bütün bununla alakalı
+1:03:58  her şeye bakabilirsin. Ücretsizin de
+1:03:59  kesin kurmanızı öneriyorum kardeşim.
+1:04:01  After Effects'te de var, Premiere Pro'da
+1:04:03  da var, Davinile de var. Hangisinde
+1:04:05  isterseniz herhangi bir şeyi içeri
+1:04:06  aktarmak istedim. Mesela dosyalarımın
+1:04:09  içerisinde maç özeti var. Bunu gelip
+1:04:11  sadece gol bölümüne almak istedin. Gelip
+1:04:14  ı tuşuna basıyorsun. I in demek. Yani
+1:04:17  burada kaynakta gördüğümüz videonun
+1:04:20  giriş noktasını belirledik. I tuşuyla
+1:04:22  başlattık.
+1:04:24  >> İlerlettik biraz. Buraya kadar kesmek
+1:04:26  istiyorum. O tuşuna bastım. Bak buraya
+1:04:29  bir tane giriş, bir tane de çıkış bölümü
+1:04:31  ekledi. Artık bunu çekip bırakıp
+1:04:34  videomun sadece o bölümünü atabilirim
+1:04:36  veya istersem o bölümün sadece sesini
+1:04:39  çekip atabilirim. Bak sadece sesini
+1:04:41  çekip atabilirim. Veya istersem direkt
+1:04:45  ekrandan çekip hem sesi hem de videoyu
+1:04:48  projeme çekip bırakabilirim. Sesiyle
+1:04:50  birlikte gelir mesela. Böyle olurch
+1:04:55  karşısında
+1:04:56  >> bak gördün mü? Orada devam ediyor.
+1:04:58  Basitçe bir yı kurgulamak için ne
+1:05:00  yapacağız? Geleceğiz hafif bir renk
+1:05:02  yapacağız. Öyle. Tamam. Videomuza çok
+1:05:04  ufak bir renk yaptık. Şimdi burada e cut
+1:05:06  yapacağız ya. Cam cut. Burada videomuzun
+1:05:09  müziğinin etkilenmesi istemiyoruz. Zaten
+1:05:11  müziğimiz kesilip biçilmesin. Geleceğim
+1:05:13  vizye bir tane toggle tracklck
+1:05:15  ekleyeceğim. Yani o katmanı kitledim.
+1:05:16  Artık yapacağım hiçbir işlem onu
+1:05:18  etkilemeyecek. Geleceğim bir video
+1:05:20  çekmeyi bilen herkes koşsun gelsin.
+1:05:22  Çünkü PlayStation iPad falan
+1:05:24  dağıtıyorlar. BTC Türk hisseyi
+1:05:25  biliyorsunuz. BTC Türk eğer Apple,
+1:05:29  Nvidia gibi şirketlerden hisse alarak
+1:05:31  paranı değerlendirmek istiyorsan müthiş
+1:05:33  platform. Eğer Apple, Nvidia gibi
+1:05:35  bedavaya
+1:05:37  krallar gibi cihaz kovalayabiliyorsun.
+1:05:39  Daha ne olsun? Şartları falan açıklamaya
+1:05:41  yazarım.
+1:05:43  Herkes bir video çeksin mesela. Basitçe
+1:05:45  dandik döndük bir tane kat yaptım. Şu
+1:05:46  burada eee öğrenmemiz gereken bazı
+1:05:49  şeyler var. Çok ufak. Mesela Reals
+1:05:51  videosu yaptım. C tuşuna basıyorum. Daha
+1:05:53  önce sesimi -22 desibel yaptım ya. -4
+1:05:57  yapıp -26 yani bu katlana katlana
+1:06:00  toplaya toplaya gidiyor. -4'e bastım.
+1:06:02  Bir 4 desibel daha kıstım. Video çekmeyi
+1:06:04  bilen herkes koşsun gelsin. Çünkü
+1:06:06  PlayStation iPad falan dağıtıyorlar.
+1:06:08  Buna ne yapacağım? Git gide yakınlaşmak
+1:06:10  istiyorum. Hemen burada position ve
+1:06:12  scale'a birer keyfame bıraktım. En sonda
+1:06:16  gelip şu hale gelmesini istiyorum. Video
+1:06:18  çekmeyi bilen herkes koşsun gelsin.
+1:06:20  Çünkü PlayStation, iPad falan dağlar.
+1:06:22  Eğer Apple, Nvidia gibi büyük
+1:06:24  firmalardan hisse alıp paranı
+1:06:25  değerlendirmek istiyorsan müthiş bir
+1:06:27  platform. Adamlar burada bak bir
+1:06:30  platform. Adamlar git gide mesela bir
+1:06:32  tane videoyu normal gördük diğerinde
+1:06:34  yakınlaşacağım. Neden? Çünkü sinemada
+1:06:36  punch in punch out var. Yani bir videoyu
+1:06:39  normal haliyle 4 saniyeden, 5 saniyeden
+1:06:41  fazla görmek sıkıcıdır. Biz de kameraya
+1:06:44  düz konuştuğumuz için yakınlaşıp
+1:06:45  uzaklaşıp, yakınlaşıp uzaklaşıp videonun
+1:06:47  sıkıcılığını almaya çalışıyoruz. O
+1:06:49  yüzden bu video normal.
+1:06:51  >> Burada daha yakın görmek istiyoruz.
+1:06:53  Geldik %129 yakınlaştık. Gelip bu motion
+1:06:56  da kopyalayalım. Elimizde dursunam.
+1:06:58  Müthiş bir platform. Adamlar bak daha
+1:07:00  yakın. Bunlar harika bir haberle
+1:07:02  gelmişler. ABD borsalarına yatırım
+1:07:04  yapmanın ne kadar burada mesela anlatan
+1:07:06  bir video çekip de yakınlaşacağım ctrl V
+1:07:08  yaptım onu götürdü direkt motion'a
+1:07:10  yapıştırdı. Olduğunu anlatan bir video
+1:07:12  çekip paylaşırsan paylaşırsana da
+1:07:14  koyalım kolay olduğunu anlatan bir video
+1:07:15  çekip paylaşırsan iPad Air PlayStation 5
+1:07:18  ya da bir tane daha yakınlaşalım AirPods
+1:07:20  Pro 3 kazanma şansım var. Telefonu açıp
+1:07:23  video çekerek bedavaya krallar gibi
+1:07:25  cihaz kovalayabiliyorsunuz. Daha ne
+1:07:27  olsun? Şartları falan açıklamaya
+1:07:28  yazarım. Herkes bir video çeksin
+1:07:31  denesin.
+1:07:32  >> Tamam. Müziğimiz burada bitecek. C'ye
+1:07:34  basıp müziği sildik. Buradan artık
+1:07:36  oradan sonrası önemli
+1:07:37  >> değil. Biliyorsunuz. Daha ne olsun?
+1:07:39  Şartları falan açıklamaya yazarım.
+1:07:40  Herkes bir video çeksin denesin. Burada
+1:07:42  artık müziğimin yavaş yavaş bitmesini
+1:07:44  istiyorum. Geliyorum. Size en basit
+1:07:47  haliyle şöyle gösterebilirim. Ses geçiş
+1:07:49  efektleri var ya crossweight. Constant
+1:07:51  power'ı çekip bırakırsanız videonun
+1:07:53  sonuna. Sonra bunu açıp mesela videonun
+1:07:57  burasından artık ses yavaş yavaş düşsün.
+1:08:00  İşaretledik. Daha ne olsun? Şartları
+1:08:02  falan açıklamaya yazarım. Herkes bir
+1:08:04  video çeksin denesin. Bak git gide artık
+1:08:06  müzik bitti. Düştü git gide. Ne olsun?
+1:08:08  Şartları falan açıklamaya yazarım.
+1:08:09  Herkes bir video çeksin denesin. Gördün
+1:08:11  mü? Git gide müziğimiz kesildi. Bunun en
+1:08:14  basit olayı da şudur. Normal her sesin
+1:08:17  bak bir tane bir ikon var böyle hani
+1:08:19  geçiş ikonu. O geçiş ikonundan çekip
+1:08:21  böyle istediğin gibi yamultarak geçiş
+1:08:24  efekti atabiliyorsun. Cihaz
+1:08:25  kovalayabiliyorsunuz. Daha ne olsun?
+1:08:27  Şart. Bu da bunun en kolay halidir
+1:08:29  kardeşim. Şartları falan açıklamaya
+1:08:30  yazarım. Herkes bir video çeksin denesin
+1:08:32  >> burada. İstersen aynı şeyi videona da
+1:08:33  yapabilirsin. Mesela videonun sağında da
+1:08:35  var aynı şey. Bunu da böyle çektin
+1:08:37  diyelim. Git gide kararacak.
+1:08:39  >> Yazarım herkes bir video çeksin dene.
+1:08:41  >> Gördün mü? Videon git gide karardı. Bu
+1:08:43  da bir tekniktir. Yani basit bir kurgu
+1:08:45  yaptık. Bunun altyazılarını yazacağız.
+1:08:47  Dediğim gibi altyazılarda ben firecut
+1:08:49  kullanıyorum. Hemen dedim ki kral burayı
+1:08:51  hızlıca transcript et. Ya bir sürü böyle
+1:08:53  altyazı eklentisi var da ben şu anlık
+1:08:55  Firecut kullanıyorum açıkçası ama farklı
+1:08:57  farklı eklentilerde bilgisayarımda,
+1:08:58  premier'imde yüklü. Zaten zamanla
+1:09:00  mantıklı şeyler bulduğumu inceliyorum.
+1:09:02  Aa bu eklenti güzelmiş falan diye
+1:09:04  sizlere bunları söylüyorum. Bunun da
+1:09:06  videosunu çekmiştim. Açıklamaya atarım.
+1:09:08  En güncel halini hatta açıklamaya
+1:09:10  atarım. Bunu captions olarak ekle dedim.
+1:09:12  A da captions olarak ekledi. Burada
+1:09:14  altyazılar ekledi. Bütün altyazıları
+1:09:16  seçtim. Hepsine kendi altyazı şablonumu
+1:09:19  koydum.
+1:09:21  koşsun gelsin. Çünkü PlayStation, iPad
+1:09:23  falan dağıtıyorlar.
+1:09:24  >> Böyle altyazıları yazdık. Güzel bir ayar
+1:09:26  yapamadık ama olsun.
+1:09:29  >> Hepsini videonun ortasına getirip hafif
+1:09:32  de aşağı alalım.
+1:09:35  >> Mesela Apple Nvidia diyoruz ya. ABD
+1:09:38  hisseleri dedik. Buradan geldik. Mesela
+1:09:40  bunu indireceğiz. Herhangi bir görseli
+1:09:43  çekip römimize bu şekilde bıraktık. Bak
+1:09:45  böyle. Bunu da büyüttük diyelim. Hop
+1:09:48  böyle. diyorum ki bu soldan böyle zaten
+1:09:52  çok fazla reels profesyonel reels
+1:09:54  kurgusu anlattım şu an çok basit halde
+1:09:55  anlatıyorum ama soldan sağa doğru gelsin
+1:09:58  niye key frame attım bak eğer Apple
+1:10:00  Nvidia gibi büyük firmalardan bunun
+1:10:03  arasına geçiş efekti atacağım mesela
+1:10:04  hazır yıldızladığım geçiş efektlerimden
+1:10:06  çektim bıraktım geldi hatta bunu
+1:10:09  kopyalayacağım alt tuşuna basılı tutarak
+1:10:11  yapıştıracağım falan da atıyorlar eğer
+1:10:13  Apple Nvidia gibi büyük firmalardan
+1:10:15  hisse alıp paranı değerlendirmek
+1:10:17  istiyorsan müthiş bir platform. Adamlar
+1:10:19  harika bir bak gördün mü? Geçiş efektli,
+1:10:21  sesli şekilde geldi falan. Çok basit her
+1:10:22  şey. Artık videom bitti diyelim.
+1:10:24  Videomuzun çıktısı için iki farklı
+1:10:26  seçeneğimiz var. Birisi export. Export
+1:10:29  dediğimiz videonun artık detaylı şekilde
+1:10:31  çıktı. Ayarlarını ayarladığımız yer. Bir
+1:10:33  de sağ üstte quick export var. Hızlı
+1:10:36  şekilde diyorsun ki ya ben bu videoyu
+1:10:38  biraz farklı şekilde render alacağım. Ya
+1:10:40  özel bir render alacağım. Ayarlarını
+1:10:42  özellikle yapacağım dersen export
+1:10:44  bölümüne gidiyorsun. Bak, export
+1:10:46  bölümünde Premiere Pro'nun export
+1:10:48  ayarları diye detaylı bir videom var.
+1:10:50  Orada her şeyi görebilirsin. Videonun
+1:10:52  ayarlarını yapabiliyorsun çıktığı için
+1:10:54  ses ayarlarını yapabiliyorsun.
+1:10:56  Altyazıların ayarlarını yapıyorsun.
+1:10:58  Efektlerini, metadata her şeyini
+1:10:59  yapabiliyorsun. Ama normal edit yaparken
+1:11:02  sağ üstten quick export'a tıklayıp
+1:11:04  burada mesela match source adaptive high
+1:11:07  quality'ye tıkladığında diyor ki sana
+1:11:09  ben temel bir 4K render alıyorum. Çünkü
+1:11:13  biz bu projeyi 4K açtık. Normalde 1080
+1:11:15  açmamız gerekirdi çünkü dikey videoyor
+1:11:17  ama diyor ki sen senin projen 4K olduğu
+1:11:19  için 4K 50 FPS 126 megbit direkt 7091
+1:11:24  çıktı alıyorum ama benim burada özel
+1:11:26  ayarlarım da var bu 1080'e düşürüyor.
+1:11:28  1080 50 FPS 20 megbit çıktı alıyorum
+1:11:32  diyor ki nereye çıktı alayım? Ben Quick
+1:11:35  Export'u daha çok seviyorum açıkçası.
+1:11:37  Masaüstüne Premier 2026'nın arasına
+1:11:40  render veya çıktı. Export. Ne dersen
+1:11:44  artık çıktı diyelim. Video çıktısını
+1:11:46  export dediğimizde aha da videoyu baştan
+1:11:49  sona render ediyor. Bu kadar kolay. Aha
+1:11:52  bakardan hisse alı değerlendirmek
+1:11:54  istiyorsam müthiş bir platform. Adamlar
+1:11:56  harika bir haberle gelmişler. ABD
+1:11:58  borsalarına yatırım yapmanın ne? Bu
+1:12:00  kadar aslında. Biz videomuzu yaptık.
+1:12:03  Premier'i öğrendik. Çıktımızı aldık.
+1:12:05  Bundan sonra öğrenilecek şeyler yok mu?
+1:12:07  Tabii ki var kanka. Yani bitmez. Premier
+1:12:09  de derya deniz günün sonunda ama temel
+1:12:12  olarak adımınızı attınız. Artık
+1:12:14  Premier'le alakalı bütün videoları
+1:12:16  izleyin. Sadece izlemekle kalmayın. Yani
+1:12:18  sonuç olarak bu matematik Türkçe dersi
+1:12:20  değil. Bir şey izle ve onu yap. Bir şey
+1:12:22  izle ve onu yap. Zaten ben net
+1:12:24  söylüyorum. Bir insan premier öğrenmek
+1:12:27  isterse bence 20 gün, 15 gün çok
+1:12:30  yeterli. Çünkü mentalinizi biraz
+1:12:32  ayırdığınızda aslında bir şeylerin ne
+1:12:34  kadar kolay olduğunu anlıyorsunuz. Video
+1:12:36  editin tamamen biraz programı öğrenmek
+1:12:38  değil de çok fazla pratik olduğunu
+1:12:40  anlıyorsunuz. Yani programı öğrenmek çok
+1:12:42  basit zaten. Otur, buş buuş öğreniyorsun
+1:12:45  bitiyor. Ama önemli olan ne kadar çok
+1:12:47  kurgu yaparsanız, ne kadar çok edit
+1:12:49  yaparsanız atıyorum klip mi
+1:12:51  montajlayacaksınız? 20 tane, 80 tane,
+1:12:53  100 tane klip montajladığınızda daha da
+1:12:56  profesyonelleşiyorsunuz. Artık bir
+1:12:57  klipte ne yapmak istediğini biliyorsun.
+1:13:00  Veya işte bir yatay videoları dikey
+1:13:02  videoya çeviren biri misin? git gide
+1:13:04  yapa yapa yapa yapa premierin
+1:13:05  içerisindeki yatay videodan dike videoya
+1:13:07  çevirme tuşlarını falan öğreniyorsun.
+1:13:10  Her şeyin bir kısa yolu var ama sen
+1:13:12  onları öğrenmek için ilk önce çok fazla
+1:13:14  bir şeyler yapman lazım. Ya ben nereden
+1:13:16  bulayım edit yapacak video dersen de
+1:13:18  kameranı açıp çekeceksin hayali şeyler.
+1:13:20  Yani İngilizce öğrenmek istersen nasıl
+1:13:22  öğreniyorsun? Sallıyorum chat GPT'ye
+1:13:24  giriyorsun diyorsun ki bana hayali bir
+1:13:26  senaryodan İngilizce konuşturt diyorsun.
+1:13:28  İngilizce konuşuyorsun. O gerekmiyor
+1:13:30  öyle bir konuşmak ama çalışmak öyle bir
+1:13:31  şeydir. Yani sen otur yayınlamayacağın
+1:13:34  bir oyun videosunu çek bugün.
+1:13:36  Yayınlamayacağın, yayınlamayacağın bir
+1:13:38  yemek tarifini çek. Yayınlamayacağın bir
+1:13:40  eğitim videosunu çek. Sonra onu
+1:13:42  Premier'de montajla, hatalarla karşılaş.
+1:13:45  De ki, "Aa, ben bunu nasıl yapacağım?
+1:13:47  Araştır. Onur Naci'yi bul." Onur Naci
+1:13:49  zaten sana öğretecek. Sonra sen devam
+1:13:51  edeceksin. Para harcamana gerek yok.
+1:13:52  Sadece bir şeyler çekmeye başla.
+1:13:55  çektiğin hayali kurgular, hayali
+1:13:57  senaryolar, gerçekten yayınlamayacağın
+1:13:59  bir kısa filmi editlerken bu programı
+1:14:02  öğreneceksin. Çok basittir. 2026'da
+1:14:05  zaten her şey çok kolaylaştı. Daha da
+1:14:07  kolaylaşacak ama bu programı biz
+1:14:09  senelerce kullanmaya devam edeceğiz.
+1:14:11  Yapay zeka işimizi elimizden aldı
+1:14:13  kolpalarına bulaşmayacak en son
+1:14:16  programlardan biridir kardeşim. Bu
+1:14:17  yüzden Onurcı Özüler kanalına abone
+1:14:19  oluyorsunuz. Bu videolardan haberdar
+1:14:21  oluyorsunuz. Instagram'dan ve TikTok'tan
+1:14:23  dikey eğitimlerimde ara ara Premiere'a
+1:14:25  After Effects'e, Davinger Zolve'a yer
+1:14:27  veriyorum. Teknoloji videoları, ürün
+1:14:29  incelemelerde yapıyorum. Bahsettiğim
+1:14:31  Span Crime'ler biri aşırı önemli bir
+1:14:33  eklentidir. İnternette en çok satılan
+1:14:35  Premier Pro eklentilerinin başında
+1:14:37  geliyor. Sitede zaten girdiğinizde most
+1:14:39  popülera tıklayın. Direkt ilk başta
+1:14:41  bizim eklentimizi göreceksiniz. Span
+1:14:43  laberinin ücretsiz ve ücretli hallerinin
+1:14:46  bütün detaylarını spanram.com'dan
+1:14:48  bakabilir, öğrenebilirsiniz. Geri kalan
+1:14:50  her şeyde açıklamada var. Bir dahaki
+1:14:52  videoda görüşmek üzere. Bay bay.

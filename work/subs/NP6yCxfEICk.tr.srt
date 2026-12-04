@@ -1,0 +1,4192 @@
+1
+00:00:00,000 --> 00:00:04,799
+hoş geldiniz Ben Muhlis Akkoca Bu
+
+2
+00:00:02,100 --> 00:00:07,440
+videoda sizlere tek bir videoda sıfırdan
+
+3
+00:00:04,799 --> 00:00:09,720
+Premier Pro 2023'ün tüm detaylarını
+
+4
+00:00:07,440 --> 00:00:12,240
+göstermeye çalışacağım en basite indir
+
+5
+00:00:09,720 --> 00:00:14,340
+diyerek hiçbir şey bilmeseniz dahi Bu
+
+6
+00:00:12,240 --> 00:00:16,080
+videoda Premier temel düzeyde öğrenmiş
+
+7
+00:00:14,340 --> 00:00:18,060
+olacaksınız Eğer bu video ile ilgili
+
+8
+00:00:16,080 --> 00:00:19,980
+görürse veya yorumlarda bu tarzda
+
+9
+00:00:18,060 --> 00:00:21,960
+Premier Pro eğitimleri dersleri
+
+10
+00:00:19,980 --> 00:00:24,060
+isterseniz ileride yeni videolarda
+
+11
+00:00:21,960 --> 00:00:26,519
+çekebilirim Şimdi arkadaşlar 3 tane
+
+12
+00:00:24,060 --> 00:00:29,400
+temel video montaj programı var Bunlar
+
+13
+00:00:26,519 --> 00:00:31,920
+Premier Pro Da Vinci ve final kart her
+
+14
+00:00:29,400 --> 00:00:34,800
+ne öğreneceksiniz bu üç programdan en az
+
+15
+00:00:31,920 --> 00:00:36,660
+bir tanesinde uzmanlaşmanızı tavsiye
+
+16
+00:00:34,800 --> 00:00:38,700
+ederim ben tercihimi Premier pro'dan
+
+17
+00:00:36,660 --> 00:00:40,860
+yana kullandım Çünkü tüm dünyada en
+
+18
+00:00:38,700 --> 00:00:42,600
+fazla kullanılan en fazla eklenti
+
+19
+00:00:40,860 --> 00:00:44,760
+bulabildiğiniz program aynı zamanda
+
+20
+00:00:42,600 --> 00:00:47,100
+bunun meslek haline getirip ileride işte
+
+21
+00:00:44,760 --> 00:00:49,500
+video montajı video düzenleme kurgu
+
+22
+00:00:47,100 --> 00:00:51,180
+işleri yapmak isterseniz de çoğu ajansla
+
+23
+00:00:49,500 --> 00:00:53,160
+şirkette genellikle Premier Pro
+
+24
+00:00:51,180 --> 00:00:55,440
+kullanılır O yüzden meslek edinme gibi
+
+25
+00:00:53,160 --> 00:00:57,719
+bir derdiniz varsa da Premier pro'yu
+
+26
+00:00:55,440 --> 00:00:59,960
+öğrenmek biraz daha avantajlı öncelikli
+
+27
+00:00:57,719 --> 00:01:02,100
+bu bilgileri vermek istedim şimdi Gelin
+
+28
+00:00:59,960 --> 00:01:04,440
+Bilgisayarımın ekranına geçip sizlere
+
+29
+00:01:02,100 --> 00:01:06,540
+tek bir videoda Premier pro'yu öğretmeye
+
+30
+00:01:04,440 --> 00:01:08,700
+çalışayım Evet Bilgisayarımın ekran
+
+31
+00:01:06,540 --> 00:01:11,520
+kaydını açtım ve Premier pro'ya giriş
+
+32
+00:01:08,700 --> 00:01:13,380
+yaptım girdiğinizde arkadaşlar 2023
+
+33
+00:01:11,520 --> 00:01:15,240
+versiyonunda böyle bir ekran sizleri
+
+34
+00:01:13,380 --> 00:01:17,640
+karşılıyor Bu arada videonun başındayken
+
+35
+00:01:15,240 --> 00:01:18,840
+şunu söyleyeyim ister 2023 versiyonunu
+
+36
+00:01:17,640 --> 00:01:21,720
+kullanın
+
+37
+00:01:18,840 --> 00:01:23,400
+isusuz kullanın ister 2028-2035 kullanın
+
+38
+00:01:21,720 --> 00:01:25,740
+fark etmiyor arkadaşlar videoda
+
+39
+00:01:23,400 --> 00:01:27,360
+göstereceğim detayların tamamı tüm
+
+40
+00:01:25,740 --> 00:01:29,880
+sürümlerde hangi yılda çıkmış olursa
+
+41
+00:01:27,360 --> 00:01:31,259
+olsun geçerli olacak o yüzden Premier
+
+42
+00:01:29,880 --> 00:01:33,360
+Pro kullandığınız sürüme çok fazla
+
+43
+00:01:31,259 --> 00:01:35,460
+takılmayın dediğim gibi bilgiler aynı
+
+44
+00:01:33,360 --> 00:01:36,900
+şekilde geçerli Bu videoyu Birkaç yıl
+
+45
+00:01:35,460 --> 00:01:38,759
+sonra da izliyor olabilirsiniz yine aynı
+
+46
+00:01:36,900 --> 00:01:40,380
+şekilde geçerli olacaktır Sadece ara
+
+47
+00:01:38,759 --> 00:01:42,119
+yüzde belki ufak farklı değişiklikler
+
+48
+00:01:40,380 --> 00:01:44,159
+olabilir çok radikal değişiklikler
+
+49
+00:01:42,119 --> 00:01:46,079
+olursa da güncel videolar da çekmeye
+
+50
+00:01:44,159 --> 00:01:47,460
+çalışacağım şimdi Premiere açtığımızda
+
+51
+00:01:46,079 --> 00:01:49,200
+böyle bir ekran karşılıyor demiştim
+
+52
+00:01:47,460 --> 00:01:51,299
+burada arkadaşlar daha önce yaptığım
+
+53
+00:01:49,200 --> 00:01:53,399
+projeleri şuradan görebiliyorum mesela 2
+
+54
+00:01:51,299 --> 00:01:55,920
+saat önce bir proje Yapmışım
+
+55
+00:01:53,399 --> 00:01:57,840
+iki gün önce 3 gün önce
+
+56
+00:01:55,920 --> 00:01:59,759
+4 ay daha önce Yaptığım projeler benim
+
+57
+00:01:57,840 --> 00:02:01,320
+karşıma çıkıyor Ben şimdi yeni bir proje
+
+58
+00:01:59,759 --> 00:02:03,659
+yapmak istiyorum Yeni bir video
+
+59
+00:02:01,320 --> 00:02:05,280
+montajına başlamak istiyorum buradan New
+
+60
+00:02:03,659 --> 00:02:08,099
+Project ve Open Project var open'dan
+
+61
+00:02:05,280 --> 00:02:10,039
+mevcut bir projeyi açabilirim veya New
+
+62
+00:02:08,099 --> 00:02:12,360
+Project kısmından da yeni bir proje
+
+63
+00:02:10,039 --> 00:02:14,220
+oluşturabilirim Şimdi ben New Project
+
+64
+00:02:12,360 --> 00:02:15,660
+diyeceğim tabii ki yeni proje kısmına
+
+65
+00:02:14,220 --> 00:02:18,000
+geldiğimde burada bir İsim vermem
+
+66
+00:02:15,660 --> 00:02:20,540
+gerekiyor burada proje ismini video
+
+67
+00:02:18,000 --> 00:02:23,160
+montaj eğitimi dedim proj
+
+68
+00:02:20,540 --> 00:02:24,959
+İstediğiniz yere bu projeyi
+
+69
+00:02:23,160 --> 00:02:26,640
+kaydedebiliyorsunuz Premier Pro
+
+70
+00:02:24,959 --> 00:02:28,560
+dosyasını kaydedebiliyorsunuz Ben
+
+71
+00:02:26,640 --> 00:02:30,480
+masaüstünde proje dosyaları isminde bir
+
+72
+00:02:28,560 --> 00:02:32,160
+klasör açtım bütün yaptığım video
+
+73
+00:02:30,480 --> 00:02:34,440
+montajlarını o klasörün içerisine
+
+74
+00:02:32,160 --> 00:02:36,599
+yedekliyorum Buradan lokasyonumuzu
+
+75
+00:02:34,440 --> 00:02:38,700
+seçtikten sonra arkadaşlar başka burada
+
+76
+00:02:36,599 --> 00:02:40,200
+yapmanız gereken hiçbir şey yok Proje
+
+77
+00:02:38,700 --> 00:02:42,239
+ismimizi verdik projenin nereye
+
+78
+00:02:40,200 --> 00:02:43,920
+kaydedileceğini seçtik ve ardından
+
+79
+00:02:42,239 --> 00:02:46,620
+Şuradaki create kısmından oluştur
+
+80
+00:02:43,920 --> 00:02:48,840
+kısmından oluşturuyoruz şimdi Premier
+
+81
+00:02:46,620 --> 00:02:51,720
+promuza giriş yaptık bizleri böyle bir
+
+82
+00:02:48,840 --> 00:02:53,760
+ekran karşıladı bu ekranların tamamının
+
+83
+00:02:51,720 --> 00:02:55,379
+ne işe yaradığını nasıl kullanıldığını
+
+84
+00:02:53,760 --> 00:02:57,780
+sizlere tek tek göstermeye çalışacağım
+
+85
+00:02:55,379 --> 00:02:59,580
+Öncelikle Siz de buna benzer bir ekran
+
+86
+00:02:57,780 --> 00:03:01,260
+açılmış olabilir veya biraz daha farklı
+
+87
+00:02:59,580 --> 00:03:03,120
+ekran açılmış olabilir Daha fazla Detay
+
+88
+00:03:01,260 --> 00:03:05,459
+içerisinde bulunmuş olabilir veyahut
+
+89
+00:03:03,120 --> 00:03:07,739
+kullanırken yanlışlıkla bazı yerleri
+
+90
+00:03:05,459 --> 00:03:09,120
+kapatmış olabilirsiniz bu tarz şeylerde
+
+91
+00:03:07,739 --> 00:03:11,700
+hiç endişelenmenize gerek yok Şuradan
+
+92
+00:03:09,120 --> 00:03:13,860
+window kısmına geleceksiniz workspace
+
+93
+00:03:11,700 --> 00:03:16,260
+kısmından şuradan resete bastığınızda
+
+94
+00:03:13,860 --> 00:03:18,239
+yine buradaki şablonlara reset atacak
+
+95
+00:03:16,260 --> 00:03:20,640
+şekilde Premier programın içerisine
+
+96
+00:03:18,239 --> 00:03:22,260
+düzenliyor Yani herhangi kapattığımızda
+
+97
+00:03:20,640 --> 00:03:24,540
+endişelenmenize gerek yok şimdi ilk
+
+98
+00:03:22,260 --> 00:03:27,180
+olarak arkadaşlar şurada import mevduat
+
+99
+00:03:24,540 --> 00:03:28,920
+var buraya Ben videolarımı eklemem
+
+100
+00:03:27,180 --> 00:03:31,800
+gerekiyor ilk olarak hemen şuraya geldim
+
+101
+00:03:28,920 --> 00:03:34,019
+buradan videolarımı ekleyeceğim Hatta
+
+102
+00:03:31,800 --> 00:03:36,239
+bir tane fotoğraf da var şuraya ekledim
+
+103
+00:03:34,019 --> 00:03:37,860
+biraz daha şöyle açayım ardından bir
+
+104
+00:03:36,239 --> 00:03:40,580
+tane müzik dosyam var onu da buraya
+
+105
+00:03:37,860 --> 00:03:43,560
+ekliyorum şöyle onu da ekledim buraya
+
+106
+00:03:40,580 --> 00:03:46,260
+dosyalarımı eklemiş oldum şimdi ilk
+
+107
+00:03:43,560 --> 00:03:48,360
+yapmam gereken şey bir sekans oluşturmak
+
+108
+00:03:46,260 --> 00:03:50,760
+yani sahne oluşturmak onu da hemen
+
+109
+00:03:48,360 --> 00:03:52,860
+Şuradaki kısma geliyoruz New item diyor
+
+110
+00:03:50,760 --> 00:03:55,500
+New item'den tıkladık sekans'a geldik ve
+
+111
+00:03:52,860 --> 00:03:58,019
+karşımıza böyle bir ekran çıktı Burada
+
+112
+00:03:55,500 --> 00:03:59,940
+sadece settin kısmına geliyoruz buradan
+
+113
+00:03:58,019 --> 00:04:01,379
+edit'teki motor kastım diyorum ben
+
+114
+00:03:59,940 --> 00:04:03,720
+kendim manuel olarak ayarlayacağım
+
+115
+00:04:01,379 --> 00:04:06,239
+burada FPS değerimi ayarlıyorum mesela
+
+116
+00:04:03,720 --> 00:04:08,900
+25 FPS diyeceğim ve burada da frame yani
+
+117
+00:04:06,239 --> 00:04:11,879
+çözünürlük detaylarını gireceğim Ben
+
+118
+00:04:08,900 --> 00:04:13,500
+1920'ye 1080 yani full HD çözünürlüğünde
+
+119
+00:04:11,879 --> 00:04:16,380
+bir video montajı yapmak istiyorum
+
+120
+00:04:13,500 --> 00:04:17,940
+buradan o şekilde değerlere gireceğim 4K
+
+121
+00:04:16,380 --> 00:04:19,560
+düzenleyecek olabilirsiniz veya daha
+
+122
+00:04:17,940 --> 00:04:21,840
+düşük değerler düzenleyecek olabilir
+
+123
+00:04:19,560 --> 00:04:23,040
+artık daha düşük değer kalmadı veya
+
+124
+00:04:21,840 --> 00:04:25,320
+dikey formatta düzenleyecek
+
+125
+00:04:23,040 --> 00:04:26,940
+olabilirsiniz buraya hemen 1080'e 1920
+
+126
+00:04:25,320 --> 00:04:29,280
+yaparsanız ve ortical yani dikey
+
+127
+00:04:26,940 --> 00:04:32,220
+formatta video üretmiş olursunuz Ben
+
+128
+00:04:29,280 --> 00:04:34,080
+şimdi yatay video şeklinde
+
+129
+00:04:32,220 --> 00:04:37,020
+bir video montajı yapacağım buraya
+
+130
+00:04:34,080 --> 00:04:39,720
+1920'ye 1080 yaptım ardından Şuradaki
+
+131
+00:04:37,020 --> 00:04:42,180
+hiçbir detayı tıklamıyoruz ardından
+
+132
+00:04:39,720 --> 00:04:44,340
+Şuradaki arkadaşlar maksimum derinlikte
+
+133
+00:04:42,180 --> 00:04:46,500
+bir trade almasını istiyorum bunu okey
+
+134
+00:04:44,340 --> 00:04:47,960
+diyorum render kalitesini de maksimum
+
+135
+00:04:46,500 --> 00:04:50,280
+şekilde ayarlamak istiyorum Bunlar
+
+136
+00:04:47,960 --> 00:04:52,020
+videodan render alacağınız zaman en
+
+137
+00:04:50,280 --> 00:04:53,639
+sonunda sizlere göstereceğim süreyi
+
+138
+00:04:52,020 --> 00:04:55,500
+biraz daha uzatıyor videonun çıktısını
+
+139
+00:04:53,639 --> 00:04:57,560
+aldığınızda fakat biraz daha kaliteli
+
+140
+00:04:55,500 --> 00:04:59,639
+çıktı almanızı sağlıyor O yüzden
+
+141
+00:04:57,560 --> 00:05:01,320
+ayarlarınızı bu şekilde yapacağız şimdi
+
+142
+00:04:59,639 --> 00:05:03,660
+size kalsın neyim diyor buradan İstersen
+
+143
+00:05:01,320 --> 00:05:05,699
+bir sahne ismi oluşturabilirim video
+
+144
+00:05:03,660 --> 00:05:08,460
+montaj sahnesi diyorum örnek olması için
+
+145
+00:05:05,699 --> 00:05:10,380
+yaptım okeye bastım okeye Bastım da
+
+146
+00:05:08,460 --> 00:05:13,199
+arkadaşlar bakın burada bana bir ekran
+
+147
+00:05:10,380 --> 00:05:16,080
+açtı Burada yapacağım Tüm detayları şu
+
+148
+00:05:13,199 --> 00:05:17,940
+ekranda son halini göreceğim 1920'ye bir
+
+149
+00:05:16,080 --> 00:05:21,000
+ekran açtım ve bana bu şekilde bir
+
+150
+00:05:17,940 --> 00:05:22,860
+sekans oluşturmuş oldu daha önce buraya
+
+151
+00:05:21,000 --> 00:05:24,680
+attığımız videoları Sağ tuş yaptığında
+
+152
+00:05:22,860 --> 00:05:27,180
+aşağıya doğru geldiğimde burada
+
+153
+00:05:24,680 --> 00:05:28,620
+proportus kısmı var yani yanlış telaffuz
+
+154
+00:05:27,180 --> 00:05:30,600
+ediyor olabilirim Kusura bakmayın buna
+
+155
+00:05:28,620 --> 00:05:32,160
+tıkladığınızda burada videomun
+
+156
+00:05:30,600 --> 00:05:35,520
+çözünürlük değerlerini görebiliyorum
+
+157
+00:05:32,160 --> 00:05:37,380
+Mesela bu 4K 1 video'ymuş işte 50 fps'te
+
+158
+00:05:35,520 --> 00:05:39,600
+bu video çekilmiş boyutu da 50
+
+159
+00:05:37,380 --> 00:05:41,039
+megabaytlık bir boyutmuş Şimdi şöyle bir
+
+160
+00:05:39,600 --> 00:05:42,539
+detay var Onu hemen size aktarmaya
+
+161
+00:05:41,039 --> 00:05:45,180
+çalışayım şimdi biz size şansımızı ne
+
+162
+00:05:42,539 --> 00:05:47,520
+ayarlamıştık 1920'ye 1080 full HD şimdi
+
+163
+00:05:45,180 --> 00:05:49,740
+bunun çözünürlüğü farklı Dolayısıyla ben
+
+164
+00:05:47,520 --> 00:05:51,479
+bunu alıp sürüklediğimde Şuradaki Time
+
+165
+00:05:49,740 --> 00:05:53,580
+lime kısmına sürüklediğimde bana bir
+
+166
+00:05:51,479 --> 00:05:55,919
+soru soruyor diyor ki sen bunu 1920'ye
+
+167
+00:05:53,580 --> 00:05:58,080
+1080 mi 80 soruşturmuştun bunun sekans
+
+168
+00:05:55,919 --> 00:05:59,880
+ayarları farklı Ben diyor bu sekans
+
+169
+00:05:58,080 --> 00:06:01,940
+ayarlarını o videoya geri mi yapayım
+
+170
+00:05:59,880 --> 00:06:04,380
+diyor yoksa senin ayarladığın şekilde
+
+171
+00:06:01,940 --> 00:06:07,080
+1920 1080 olarak mı ayarlayayım diyor
+
+172
+00:06:04,380 --> 00:06:09,479
+şuraya tıkladığımda videom benim size
+
+173
+00:06:07,080 --> 00:06:11,639
+Aslında ayarlanmış olacak Hatta şuradan
+
+174
+00:06:09,479 --> 00:06:14,100
+da Time lime kısmına büyütüyorum ve
+
+175
+00:06:11,639 --> 00:06:16,139
+benim size şansımı ayarlamış oldu şimdi
+
+176
+00:06:14,100 --> 00:06:18,060
+detaylarına çok fazla girmiyorum buradan
+
+177
+00:06:16,139 --> 00:06:20,100
+arkadaşlar bütün videoları alıp Şuradaki
+
+178
+00:06:18,060 --> 00:06:22,139
+Time lime kısmıma sürükleyebiliyorum
+
+179
+00:06:20,100 --> 00:06:24,240
+Şuradaki sürüklediğim videolarımı bu
+
+180
+00:06:22,139 --> 00:06:25,380
+şekilde yaptım sizlere genel şablonla
+
+181
+00:06:24,240 --> 00:06:26,699
+alakalı bilgiler vermeye çalışayım
+
+182
+00:06:25,380 --> 00:06:28,740
+buraya attığımız dediğim gibi
+
+183
+00:06:26,699 --> 00:06:30,539
+projelerimiz burada bütün proje
+
+184
+00:06:28,740 --> 00:06:32,759
+dosyalarımızı bu kısımda görebiliyoruz
+
+185
+00:06:30,539 --> 00:06:34,080
+burada efekt kısmı var köpeklerle
+
+186
+00:06:32,759 --> 00:06:35,940
+alakalı Burada bazı detayları
+
+187
+00:06:34,080 --> 00:06:37,919
+yapabiliyoruz restore kısmı var buradan
+
+188
+00:06:35,940 --> 00:06:39,479
+yaptığımız işlemlerin tarih sırasına
+
+189
+00:06:37,919 --> 00:06:41,280
+göre geçmişe istersek dönebiliyoruz
+
+190
+00:06:39,479 --> 00:06:43,139
+Burada da Medya Browser var burası çok
+
+191
+00:06:41,280 --> 00:06:44,340
+önemli değil buna tıklayıp Plus panel
+
+192
+00:06:43,139 --> 00:06:45,960
+dediğim zaman oradaki paneli
+
+193
+00:06:44,340 --> 00:06:47,699
+kapatabiliyorum veya burada İstediğiniz
+
+194
+00:06:45,960 --> 00:06:49,800
+bir paneli yanlışlıkla kapattığınızda
+
+195
+00:06:47,699 --> 00:06:51,840
+şuradan window kısmından o paneli geri
+
+196
+00:06:49,800 --> 00:06:53,400
+getirebiliyorsunuz Hatta o panelin
+
+197
+00:06:51,840 --> 00:06:54,960
+ismini biliyorsunuz ama nerede olduğunu
+
+198
+00:06:53,400 --> 00:06:57,180
+bilmiyorsanız da şuradan her kısmına
+
+199
+00:06:54,960 --> 00:06:59,220
+Search kısmına yazdığınızda Mesela bir
+
+200
+00:06:57,180 --> 00:07:01,080
+soru yazdım Buradan nerede olduğunu da
+
+201
+00:06:59,220 --> 00:07:03,360
+tıkladığımda bana bunu getirebiliyor
+
+202
+00:07:01,080 --> 00:07:05,280
+böyle bir kolaylığı da var şimdi Proje
+
+203
+00:07:03,360 --> 00:07:07,020
+dosyalarımı Şuradaki Time lime kısmına
+
+204
+00:07:05,280 --> 00:07:09,360
+attım time ile arkadaşlar zaman
+
+205
+00:07:07,020 --> 00:07:12,180
+çizelgesi bizim bütün videolarımızın
+
+206
+00:07:09,360 --> 00:07:14,160
+kesmesini biçmesini tüm ayarlarını
+
+207
+00:07:12,180 --> 00:07:16,199
+yaşadığımız yer burası Buradan tüm
+
+208
+00:07:14,160 --> 00:07:18,840
+ayarlarımızı yapıyoruz yaptığımız bütün
+
+209
+00:07:16,199 --> 00:07:21,120
+ayarları da bu kısımda son halini
+
+210
+00:07:18,840 --> 00:07:23,340
+görüyoruz yani videonun orijinal halini
+
+211
+00:07:21,120 --> 00:07:25,560
+burada görmüş oluyoruz ek olarak mesela
+
+212
+00:07:23,340 --> 00:07:27,660
+videonun bir tanesini tıkladığımda şu
+
+213
+00:07:25,560 --> 00:07:29,880
+kısımdan da efekt kontrol kısmından da
+
+214
+00:07:27,660 --> 00:07:33,120
+şöyle tıklayalım bütün video ile alakalı
+
+215
+00:07:29,880 --> 00:07:36,479
+işte büyüklük küçüklük sağa sola gitmeye
+
+216
+00:07:33,120 --> 00:07:38,580
+işte rotasyon ayarları opaklığı vesaire
+
+217
+00:07:36,479 --> 00:07:40,500
+hızı bütün detayları da buradaki efekt
+
+218
+00:07:38,580 --> 00:07:42,660
+kontrol kısmından yapabiliyoruz Şimdi
+
+219
+00:07:40,500 --> 00:07:44,340
+ben kendime böyle bir şablon oluşturdum
+
+220
+00:07:42,660 --> 00:07:45,660
+Yani siz buradaki şablonların hepsini
+
+221
+00:07:44,340 --> 00:07:47,699
+boyutlarını vesaire
+
+222
+00:07:45,660 --> 00:07:49,500
+özelleştirebiliyorsunuz özelleştirmek
+
+223
+00:07:47,699 --> 00:07:51,360
+istediğinizde window'a geliyorsunuz yine
+
+224
+00:07:49,500 --> 00:07:53,639
+buradan workspace'e geliyoruz ve Mesela
+
+225
+00:07:51,360 --> 00:07:55,080
+ben burada Muhlis son pp şablonu diye
+
+226
+00:07:53,639 --> 00:07:57,539
+bir şablon kaydetmiştim ben buradaki
+
+227
+00:07:55,080 --> 00:07:59,160
+bütün şablonumu bozsam dahi buradan work
+
+228
+00:07:57,539 --> 00:08:01,199
+space'den Buraya geldiğinde otomatik
+
+229
+00:07:59,160 --> 00:08:04,139
+olarak bu şablona beni getirecektir
+
+230
+00:08:01,199 --> 00:08:06,419
+Dolayısıyla Siz de İlerleyen zamanlarda
+
+231
+00:08:04,139 --> 00:08:08,520
+size en kolay en rahatına geliyorsa o
+
+232
+00:08:06,419 --> 00:08:10,500
+şekilde buradaki genel görüntüyü
+
+233
+00:08:08,520 --> 00:08:12,599
+değiştirebiliyorsunuz şimdi ana
+
+234
+00:08:10,500 --> 00:08:14,639
+Sayfamızın genel tanıtımını yaptık
+
+235
+00:08:12,599 --> 00:08:17,039
+Öncelikle ben buradaki Time lime
+
+236
+00:08:14,639 --> 00:08:18,599
+kısmındaki neler yapabiliyoruz onlarla
+
+237
+00:08:17,039 --> 00:08:20,039
+alakalı sizlere detayları vermeye
+
+238
+00:08:18,599 --> 00:08:22,379
+başladık şimdi şurada bir kısım var
+
+239
+00:08:20,039 --> 00:08:24,660
+arkadaşlar Bakın Şu an mavi çerçeveye
+
+240
+00:08:22,379 --> 00:08:26,039
+aldı burada bizim Time Line kısmında
+
+241
+00:08:24,660 --> 00:08:28,139
+yapacağımız Bütün ayarlar var mesela
+
+242
+00:08:26,039 --> 00:08:30,300
+şuna tıkladığımda selection tool yani
+
+243
+00:08:28,139 --> 00:08:32,099
+v'ye tıklıyorum v'ye tıkladığımda Ben
+
+244
+00:08:30,300 --> 00:08:34,440
+buradaki dosyayı İstediğim yere bu
+
+245
+00:08:32,099 --> 00:08:36,419
+şekilde taşıyabiliyorum aynı zamanda
+
+246
+00:08:34,440 --> 00:08:38,099
+taşıdıktan sonra Mesela bu taraftan alıp
+
+247
+00:08:36,419 --> 00:08:40,020
+kesebilirim buradan alıp uzatabilirim
+
+248
+00:08:38,099 --> 00:08:42,419
+buradan alıp kesebilirim mouse'u üstüne
+
+249
+00:08:40,020 --> 00:08:44,880
+Getirdiğimde kırpma kesme vesaire
+
+250
+00:08:42,419 --> 00:08:46,680
+yapılabiliyor aynı zamanda burada Trex
+
+251
+00:08:44,880 --> 00:08:48,480
+Select Power tool var yani A'ya
+
+252
+00:08:46,680 --> 00:08:51,300
+bastığımda kısa yolu A ben bütün
+
+253
+00:08:48,480 --> 00:08:53,040
+seçtiğim dosyalardan itibaren bunları
+
+254
+00:08:51,300 --> 00:08:54,420
+toplu olarak taşıyabiliyorum bakın bütün
+
+255
+00:08:53,040 --> 00:08:57,000
+dosyaları seçtim mesela şuraya geldim
+
+256
+00:08:54,420 --> 00:08:59,100
+buna tıkladım bundan sonrakileri Seçti
+
+257
+00:08:57,000 --> 00:09:01,740
+Bu şekilde bir düzenleme yapılabiliyor
+
+258
+00:08:59,100 --> 00:09:03,959
+Mesela v'ye bastım yani Şuradaki seçme
+
+259
+00:09:01,740 --> 00:09:05,339
+kısmına Bastım selectiona Bastım burada
+
+260
+00:09:03,959 --> 00:09:08,040
+bir boşluk oluştu örnek veriyorum O
+
+261
+00:09:05,339 --> 00:09:10,140
+boşluğa tıkladım buradan dilayte bastım
+
+262
+00:09:08,040 --> 00:09:11,940
+Hemen onları yapıştırdı mıknatıs olarak
+
+263
+00:09:10,140 --> 00:09:14,040
+Eğer siz de bunu yapmıyorsa şurada
+
+264
+00:09:11,940 --> 00:09:15,839
+mıknatıs var arkadaşlar o mıknatısı
+
+265
+00:09:14,040 --> 00:09:18,839
+açmanız gerekiyor Şu an mesela kapalı
+
+266
+00:09:15,839 --> 00:09:20,220
+bastım mavi oldu ve açıldı burada olası
+
+267
+00:09:18,839 --> 00:09:22,560
+bir yanlış bir hareket yaptığınızda
+
+268
+00:09:20,220 --> 00:09:25,320
+comment Z veya kontrol Z'ye bastığınızda
+
+269
+00:09:22,560 --> 00:09:27,240
+yaptığınız işlemi geri alacaktır daha da
+
+270
+00:09:25,320 --> 00:09:28,680
+geçmişe gitmek isterseniz de History
+
+271
+00:09:27,240 --> 00:09:29,339
+kısmından daha geçmişte yaptınız
+
+272
+00:09:28,680 --> 00:09:31,260
+ayarları da buradan
+
+273
+00:09:29,339 --> 00:09:33,240
+düzenleyebiliyorsunuz Başka ne
+
+274
+00:09:31,260 --> 00:09:34,740
+yapabiliyoruz ilk etapta Sizin işinize
+
+275
+00:09:33,240 --> 00:09:37,200
+yarayacak detayları göstermeye
+
+276
+00:09:34,740 --> 00:09:39,180
+çalışacağım en fazla kullanacağınız şey
+
+277
+00:09:37,200 --> 00:09:41,519
+şuradan kesme aracı arkadaşlar kısa
+
+278
+00:09:39,180 --> 00:09:43,560
+yolda C bakın C'ye bastım direkt seçti
+
+279
+00:09:41,519 --> 00:09:45,720
+A'ya bastım mesela burayı seçti C'ye
+
+280
+00:09:43,560 --> 00:09:48,060
+bastım kesmeyi seçti ben buraya gelip
+
+281
+00:09:45,720 --> 00:09:50,880
+videomun istediğim yerini bu şekilde
+
+282
+00:09:48,060 --> 00:09:52,860
+kesip aralarda bu şekilde işlemler
+
+283
+00:09:50,880 --> 00:09:54,720
+yapabiliyorum kontrol Z'ye bastım geri
+
+284
+00:09:52,860 --> 00:09:57,240
+aldım Bu arada Şuradaki Time like
+
+285
+00:09:54,720 --> 00:09:58,860
+kısmından istediğim gibi Time Line'ı
+
+286
+00:09:57,240 --> 00:10:00,720
+büyütüp küçülte biliyorum arkadaşlar
+
+287
+00:09:58,860 --> 00:10:03,540
+Hatta şunu biraz daha şöyle sola alayım
+
+288
+00:10:00,720 --> 00:10:04,860
+daha rahat gözükmesi için 14 inç MacBook
+
+289
+00:10:03,540 --> 00:10:06,360
+Pro kullanıyorum o yüzden ekran biraz
+
+290
+00:10:04,860 --> 00:10:08,519
+küçük geliyor olabilir
+
+291
+00:10:06,360 --> 00:10:10,260
+Siz bu videoyu telefondan izlemeyin
+
+292
+00:10:08,519 --> 00:10:11,519
+arkadaşlar Mümkün Mertebe büyük
+
+293
+00:10:10,260 --> 00:10:13,440
+ekranlardan izlemeye çalışın
+
+294
+00:10:11,519 --> 00:10:15,300
+bilgisayardan izlemeye çalışın detayları
+
+295
+00:10:13,440 --> 00:10:17,160
+çok daha iyi görme şansınız olacaktır
+
+296
+00:10:15,300 --> 00:10:19,080
+daha iyi öğrenme şansınız olacaktır bu
+
+297
+00:10:17,160 --> 00:10:20,820
+bilgi de vermiş olayım şimdi peki başka
+
+298
+00:10:19,080 --> 00:10:22,080
+ne yapabiliyoruz buradan pentioğlu
+
+299
+00:10:20,820 --> 00:10:24,480
+aracımız var maskeleme yaparken
+
+300
+00:10:22,080 --> 00:10:26,580
+kullanıyoruz Ayrıyetten burada yazı
+
+301
+00:10:24,480 --> 00:10:28,680
+yazmak için tart tool aracımız var Buna
+
+302
+00:10:26,580 --> 00:10:30,320
+tıkladığımızda da yazı geçişleri yazı
+
+303
+00:10:28,680 --> 00:10:32,640
+efektleri yazılar video içerisinde
+
+304
+00:10:30,320 --> 00:10:35,040
+yapabiliyoruz şimdi bunları da gördük
+
+305
+00:10:32,640 --> 00:10:36,600
+herhangi bir videoma tıkladığımda burada
+
+306
+00:10:35,040 --> 00:10:38,820
+efekt kontrol kısmına geliyorum
+
+307
+00:10:36,600 --> 00:10:40,800
+arkadaşlar sol üst kısımda yani şu
+
+308
+00:10:38,820 --> 00:10:42,720
+kısımda Şimdi burada Mesela position
+
+309
+00:10:40,800 --> 00:10:44,160
+diyor ben bu videomun pozisyonunu
+
+310
+00:10:42,720 --> 00:10:46,079
+ayarlayabilirim sağa sola çekebilirim
+
+311
+00:10:44,160 --> 00:10:49,260
+aşağı yukarı çekebilirim buradaki
+
+312
+00:10:46,079 --> 00:10:51,420
+kısımlardan yapabiliyorum mesela 960'ın
+
+313
+00:10:49,260 --> 00:10:53,880
+üzerine geldiğimde bastım sağa doğru
+
+314
+00:10:51,420 --> 00:10:55,260
+çektim videom sana doğru gitti sola
+
+315
+00:10:53,880 --> 00:10:57,600
+doğru çektim videom sola doğru gitti
+
+316
+00:10:55,260 --> 00:10:59,880
+veya Şuradaki 540 kısmına geldim bastım
+
+317
+00:10:57,600 --> 00:11:02,220
+masumla yukarı çektim aşağıya gitti
+
+318
+00:10:59,880 --> 00:11:03,600
+aşağıya çektim yukarı gitti vesaire bu
+
+319
+00:11:02,220 --> 00:11:06,000
+şekilde düzenlemeler yapabiliyorsunuz
+
+320
+00:11:03,600 --> 00:11:08,640
+burada skail kısmı var mesela kısmından
+
+321
+00:11:06,000 --> 00:11:10,380
+da buradan büyütme küçültme işlemleri
+
+322
+00:11:08,640 --> 00:11:12,660
+yapabiliyoruz küçülttüğümde benim
+
+323
+00:11:10,380 --> 00:11:14,040
+sekansım 1920-1080 olduğu için ve
+
+324
+00:11:12,660 --> 00:11:16,140
+küçülttüğünde bu sekans daha da
+
+325
+00:11:14,040 --> 00:11:18,660
+daraldığı için kenarlarda siyah ekranı
+
+326
+00:11:16,140 --> 00:11:19,920
+görüyorsunuz ctrl'ye bastım yer aldım şu
+
+327
+00:11:18,660 --> 00:11:23,040
+ilk videoda Mesela ben şunu yapmıştık
+
+328
+00:11:19,920 --> 00:11:25,260
+biz 1920-1080 sekans oluşturmuştuk ya Bu
+
+329
+00:11:23,040 --> 00:11:26,940
+videoda 4k'lı videoyu Dolayısıyla Bu
+
+330
+00:11:25,260 --> 00:11:29,640
+videoda şöyle bir Artım var benim şimdi
+
+331
+00:11:26,940 --> 00:11:32,279
+bu ska kısmından %100 Ya bunu aşağıya
+
+332
+00:11:29,640 --> 00:11:34,440
+doğru aldığımda bakın videonun orijinal
+
+333
+00:11:32,279 --> 00:11:36,839
+görüntüsünü 48'e geldiğimde ben
+
+334
+00:11:34,440 --> 00:11:39,360
+görebiliyorum Çünkü bu video 4k'ydı Ben
+
+335
+00:11:36,839 --> 00:11:41,640
+1080'lik bir sekans oluşturdum bunu yarı
+
+336
+00:11:39,360 --> 00:11:43,980
+yarıya düşürdüğümde tam görüntü elde
+
+337
+00:11:41,640 --> 00:11:45,899
+etme şansım oluyor Ama normal 1920'ye
+
+338
+00:11:43,980 --> 00:11:48,660
+1080 yarı yarıya düşürdüğümde gördüğünüz
+
+339
+00:11:45,899 --> 00:11:50,519
+gibi video küçülmüş oluyor bu bilgiyi de
+
+340
+00:11:48,660 --> 00:11:51,959
+vermiş olayım rotasyon kısmı da şu
+
+341
+00:11:50,519 --> 00:11:54,300
+Arkadaşlar bu şekilde eğip
+
+342
+00:11:51,959 --> 00:11:56,339
+bükebiliyorsunuz Onun haricinde opasite
+
+343
+00:11:54,300 --> 00:11:58,380
+kısmından sizlere bahsedeyim opasitede
+
+344
+00:11:56,339 --> 00:12:00,180
+şöyle bir olay var Mesela ben şu videoya
+
+345
+00:11:58,380 --> 00:12:02,220
+geldim burayı tıkladım biraz daha
+
+346
+00:12:00,180 --> 00:12:04,440
+yakınlaştırıyorum o pasitti kısmı şu
+
+347
+00:12:02,220 --> 00:12:06,180
+anda %100 bunu istersem opaklığını
+
+348
+00:12:04,440 --> 00:12:10,440
+parlaklığını kısabiliyorum Bakın şu anda
+
+349
+00:12:06,180 --> 00:12:12,240
+%31 oldu kıstım %50 oldu kıstım istersen
+
+350
+00:12:10,440 --> 00:12:14,279
+şunu da yapabilirim Mesela buraya geldim
+
+351
+00:12:12,240 --> 00:12:16,380
+tıkladım Şuradaki mavi çizgiyi
+
+352
+00:12:14,279 --> 00:12:18,600
+görüyorsunuz opacity kısmındaki Şuradaki
+
+353
+00:12:16,380 --> 00:12:21,000
+ikona bastım bir işaret bıraktım şuradan
+
+354
+00:12:18,600 --> 00:12:23,279
+videoya geldim en son kısmına geldim
+
+355
+00:12:21,000 --> 00:12:25,260
+tekrardan buradaki opasite kısmını
+
+356
+00:12:23,279 --> 00:12:27,480
+şuradan bir işaret daha bıraktım Bir
+
+357
+00:12:25,260 --> 00:12:29,519
+keyframe bıraktım buradaki opasiteyi de
+
+358
+00:12:27,480 --> 00:12:31,860
+0 yaptım şimdi Bu ne oldu biliyor
+
+359
+00:12:29,519 --> 00:12:34,920
+musunuz yavaş yavaş işaret bıraktığım
+
+360
+00:12:31,860 --> 00:12:36,480
+yerlerdeki opacity %100'den 0'a doğru
+
+361
+00:12:34,920 --> 00:12:38,100
+yavaş yavaş kararmaya başlayacak hemen
+
+362
+00:12:36,480 --> 00:12:40,079
+bakalım Nasıl oldu Bakın şu anda
+
+363
+00:12:38,100 --> 00:12:42,180
+oynatıyorum gördüğünüz gibi yavaş yavaş
+
+364
+00:12:40,079 --> 00:12:44,940
+ekran karardı ve opasite sıfır oldu
+
+365
+00:12:42,180 --> 00:12:46,860
+İsterseniz bu şekilde opasite ile
+
+366
+00:12:44,940 --> 00:12:49,320
+oynamalar yapabiliyorsunuz zaten
+
+367
+00:12:46,860 --> 00:12:51,060
+neredeyse birçok videoda böyle o pastayı
+
+368
+00:12:49,320 --> 00:12:53,339
+%100'den yavaşça böyle karartırlar
+
+369
+00:12:51,060 --> 00:12:55,740
+videoyu bitirirler veya farklı sahne
+
+370
+00:12:53,339 --> 00:12:58,200
+geçişlerinde bu taktiği pek çok kez
+
+371
+00:12:55,740 --> 00:12:59,700
+uygularlar o yüzden bunu da en başta
+
+372
+00:12:58,200 --> 00:13:01,440
+söylemiş olalım Şuradaki keyframeleri
+
+373
+00:12:59,700 --> 00:13:03,779
+şimdi bireyte basarak seçip siliyorum
+
+374
+00:13:01,440 --> 00:13:05,519
+normal bir şekilde videolarımız gözüksün
+
+375
+00:13:03,779 --> 00:13:07,200
+zaten sildiğinde yine her yer %100 oldu
+
+376
+00:13:05,519 --> 00:13:09,000
+gördüğünüz gibi şimdi ben başka neler
+
+377
+00:13:07,200 --> 00:13:10,860
+yapabilirim mesela buradan arkadaşlar
+
+378
+00:13:09,000 --> 00:13:13,560
+Sağ tuş yapıyorum Sağ tuş yaptığımda
+
+379
+00:13:10,860 --> 00:13:15,720
+mesela Speed Direction var speedration'a
+
+380
+00:13:13,560 --> 00:13:18,839
+geldim Şu anda Benim videom %100 Ben
+
+381
+00:13:15,720 --> 00:13:21,660
+bunu %150 yaptığımda bakın buradaki yer
+
+382
+00:13:18,839 --> 00:13:24,540
+biraz küçüldü ve videom %150 daha
+
+383
+00:13:21,660 --> 00:13:27,019
+hızlanmış oldu örnek veriyorum comment
+
+384
+00:13:24,540 --> 00:13:29,339
+Bu arada Kontrol basabilirsiniz
+
+385
+00:13:27,019 --> 00:13:32,700
+speedration yani hızlandırma yavaşlatma
+
+386
+00:13:29,339 --> 00:13:35,639
+işlemini kısayolları da comment R veya
+
+387
+00:13:32,700 --> 00:13:37,139
+resiinin reisi veya kontrol Rize ile bu
+
+388
+00:13:35,639 --> 00:13:39,899
+direkt olarak ulaşabiliyorsunuz yani
+
+389
+00:13:37,139 --> 00:13:42,540
+videoya tıklıyorsunuz comment R yaptım
+
+390
+00:13:39,899 --> 00:13:44,220
+macbook'ta Hemen speedine tıkladım yüzde
+
+391
+00:13:42,540 --> 00:13:45,540
+300 yapıyorum mesela bunu 3 katı
+
+392
+00:13:44,220 --> 00:13:47,279
+hızlandırdım zaten gördüğünüz gibi
+
+393
+00:13:45,540 --> 00:13:48,959
+time'da kısalıyor Çünkü 3 kat
+
+394
+00:13:47,279 --> 00:13:51,060
+hızlandırdığım için Şöyle mesela geldim
+
+395
+00:13:48,959 --> 00:13:53,420
+Space tuşuna bastım uzun tuşa hemen
+
+396
+00:13:51,060 --> 00:13:55,920
+videoyu hızlandırdı böyle etkilerdi
+
+397
+00:13:53,420 --> 00:13:57,480
+yapabiliyorsunuz veyahut Game kısmı var
+
+398
+00:13:55,920 --> 00:13:58,620
+Game kısmından da ses Ayarlara
+
+399
+00:13:57,480 --> 00:14:00,540
+yapabiliyoruz onu da hemen şöyle
+
+400
+00:13:58,620 --> 00:14:02,579
+göstereyim bir ses dosyası atmıştık O
+
+401
+00:14:00,540 --> 00:14:04,860
+Ses dosyasına tıkladım hemen aldım
+
+402
+00:14:02,579 --> 00:14:07,320
+buraya doğru sürükledim yine Time
+
+403
+00:14:04,860 --> 00:14:09,839
+bıraktım ses dosyama geldiğimde şöyle
+
+404
+00:14:07,320 --> 00:14:11,279
+Hatta sesini kısalım bakın Şurada da ses
+
+405
+00:14:09,839 --> 00:14:13,380
+seviyelerini görebiliyorsunuz Eğer
+
+406
+00:14:11,279 --> 00:14:15,600
+arkadaşlar ses seviyesi kırmızıdaysa
+
+407
+00:14:13,380 --> 00:14:16,920
+sesler patlıyor demek oluyor ve bu sesi
+
+408
+00:14:15,600 --> 00:14:18,779
+biraz kısmamız gerekiyor demek oluyor
+
+409
+00:14:16,920 --> 00:14:20,339
+şimdi ben bu sesi kısaca ama nasıl
+
+410
+00:14:18,779 --> 00:14:22,560
+kısacağım yine buradaki ses dosyama
+
+411
+00:14:20,339 --> 00:14:25,740
+tıkladım Giresun'un g'sine bastım ve
+
+412
+00:14:22,560 --> 00:14:27,480
+Audi Game kısmı çıktı beyinden aklınızda
+
+413
+00:14:25,740 --> 00:14:29,279
+bulunsun veyahut şöyle de yapabilirsiniz
+
+414
+00:14:27,480 --> 00:14:31,680
+Sağ tuş yaparsınız aşağıya doğru
+
+415
+00:14:29,279 --> 00:14:33,959
+gelirsiniz buradan Audi Game kısmından
+
+416
+00:14:31,680 --> 00:14:36,000
+da burayı açabiliyorsunuz Şimdi şöyle
+
+417
+00:14:33,959 --> 00:14:38,639
+bir detay var burada buradaki desibel
+
+418
+00:14:36,000 --> 00:14:41,820
+ayarı 0 yazıyor Ben bunu eksi 10 yapıp
+
+419
+00:14:38,639 --> 00:14:43,680
+Okey yaparsam yaklaşık %10 bu videonun
+
+420
+00:14:41,820 --> 00:14:45,420
+sesini düşürmüş oldu bakın buradaki
+
+421
+00:14:43,680 --> 00:14:47,940
+sesleri düştü Arkadaşlar gördüğünüz gibi
+
+422
+00:14:45,420 --> 00:14:50,220
+tekrar buraya tıkladım g'ye bastım 5
+
+423
+00:14:47,940 --> 00:14:52,860
+yaptım Mesela bu 5'te artı 5 oluyor yani
+
+424
+00:14:50,220 --> 00:14:54,779
+eksiye bastığınızda değerleri aşağıya
+
+425
+00:14:52,860 --> 00:14:57,120
+doğru alır alçaltır hiçbir değer
+
+426
+00:14:54,779 --> 00:14:59,279
+vermeyip 5-10 yaptığınızda %5 %10
+
+427
+00:14:57,120 --> 00:15:01,740
+arttırır Ben şimdi 5 yaptım okeye bastım
+
+428
+00:14:59,279 --> 00:15:04,740
+ve şimdi %5 artırmış oldum bu şekilde
+
+429
+00:15:01,740 --> 00:15:06,420
+bir ses olmuş oldu ses kesme işlemi ile
+
+430
+00:15:04,740 --> 00:15:08,160
+alakalı yine buradan C'ye basıp
+
+431
+00:15:06,420 --> 00:15:09,959
+yapabilirsiniz aynı zamanda şöyle bir
+
+432
+00:15:08,160 --> 00:15:11,820
+detay daha vermeye çalışayım şurada
+
+433
+00:15:09,959 --> 00:15:13,800
+gördüğünüz gibi sola direkt var sola
+
+434
+00:15:11,820 --> 00:15:16,440
+freye bastığınızda Eğer burada farklı
+
+435
+00:15:13,800 --> 00:15:18,959
+2-3 ses dosyası varsa sadece bastığınız
+
+436
+00:15:16,440 --> 00:15:20,940
+yerdeki sesi size duyurur veyahut şurada
+
+437
+00:15:18,959 --> 00:15:22,980
+bakın göz işaretleri var Ona
+
+438
+00:15:20,940 --> 00:15:24,899
+bastığınızda örnek veriyorum şöyle iki
+
+439
+00:15:22,980 --> 00:15:26,940
+dosyayı yan yana getireyim üst üste
+
+440
+00:15:24,899 --> 00:15:28,380
+getireyim Şimdi burada Hatta şunun bir
+
+441
+00:15:26,940 --> 00:15:30,180
+opasitesini kısayım şöyle iki tane
+
+442
+00:15:28,380 --> 00:15:32,459
+görüntü var buradaki göz ikonlarının
+
+443
+00:15:30,180 --> 00:15:35,160
+birini kapattığınızda sadece bir tane
+
+444
+00:15:32,459 --> 00:15:37,320
+videoyu sizlere gösterir Arkadaşlar bu
+
+445
+00:15:35,160 --> 00:15:39,360
+şekilde bir etkisi de var aynı zamanda
+
+446
+00:15:37,320 --> 00:15:41,279
+video düzenleme ile alakalı şunu da
+
+447
+00:15:39,360 --> 00:15:42,720
+göstermek istiyorum buradaki proje
+
+448
+00:15:41,279 --> 00:15:44,399
+dosyamızda herhangi bir dosyaya tıkladık
+
+449
+00:15:42,720 --> 00:15:46,320
+çift tıkladığınızda arkadaşlar şurada
+
+450
+00:15:44,399 --> 00:15:48,000
+Search kısmında video açılır Bu videoda
+
+451
+00:15:46,320 --> 00:15:50,160
+şöyle önizlemede videoyu
+
+452
+00:15:48,000 --> 00:15:51,480
+izleyebilirsiniz şimdi örnek veriyorum
+
+453
+00:15:50,160 --> 00:15:53,220
+bu video kaç dakikalık videoda 22
+
+454
+00:15:51,480 --> 00:15:54,779
+Saniyelik bir video ben bu videonun
+
+455
+00:15:53,220 --> 00:15:57,060
+tamamını kullanmak istemiyorum Sadece
+
+456
+00:15:54,779 --> 00:15:59,519
+belli bir kısmını alıp Time getirmek
+
+457
+00:15:57,060 --> 00:16:01,500
+istiyorum buradan aldım ben mesela
+
+458
+00:15:59,519 --> 00:16:03,779
+şuradan şuraya işaretledim şu sahneyi
+
+459
+00:16:01,500 --> 00:16:06,120
+sevdim ı'ya basıyorum Iğdır'ın ı'sın
+
+460
+00:16:03,779 --> 00:16:08,220
+bastığımda şöyle bir şey yaptı şöyle bir
+
+461
+00:16:06,120 --> 00:16:11,180
+işaret oluşturdu Buraya doğru geldim
+
+462
+00:16:08,220 --> 00:16:14,160
+ordunun osuna bastım ve burada
+
+463
+00:16:11,180 --> 00:16:17,459
+işaretlerimi bu sahnemi işaretlemiş oldu
+
+464
+00:16:14,160 --> 00:16:19,079
+ı ile seçiyorum Ordu'nun 10'suyla seçimi
+
+465
+00:16:17,459 --> 00:16:21,839
+bitiriyorum Bu şekilde bir sahne seçtim
+
+466
+00:16:19,079 --> 00:16:23,579
+bunu aldığımda buraya sürüklediğini
+
+467
+00:16:21,839 --> 00:16:25,500
+Sadece seçtiğim sahneyi burada
+
+468
+00:16:23,579 --> 00:16:27,120
+sürüklüyor bakın burada dört kaydı
+
+469
+00:16:25,500 --> 00:16:28,920
+Mesela ben burada yine efekt kontrole
+
+470
+00:16:27,120 --> 00:16:31,199
+geldim şunu biraz küçülttüm bu şekilde
+
+471
+00:16:28,920 --> 00:16:32,880
+yaptım veya geldim devam ettim şu kısmı
+
+472
+00:16:31,199 --> 00:16:35,180
+çok sevdim diyelim yine ıya bastım
+
+473
+00:16:32,880 --> 00:16:38,279
+işaret bıraktım devam ettim o ya bastım
+
+474
+00:16:35,180 --> 00:16:40,339
+sahnemi seçtim yine aldım sürükledim
+
+475
+00:16:38,279 --> 00:16:42,360
+Time lime koydum Dolayısıyla burada
+
+476
+00:16:40,339 --> 00:16:44,279
+istediğimiz sahneleri seçimlerini
+
+477
+00:16:42,360 --> 00:16:47,100
+yapabilirsiniz Seçtiğiniz sahneleri
+
+478
+00:16:44,279 --> 00:16:49,079
+timeline atarsanız time'dan da son
+
+479
+00:16:47,100 --> 00:16:51,720
+düzenlemelerinizi yaparsanız böylelik
+
+480
+00:16:49,079 --> 00:16:53,940
+biraz daha kolay olmuş olur sizler için
+
+481
+00:16:51,720 --> 00:16:55,380
+Çünkü burada manuel bir şekilde bunların
+
+482
+00:16:53,940 --> 00:16:57,180
+seçimlerini yapabiliyoruz YouTube buna
+
+483
+00:16:55,380 --> 00:17:00,600
+bize izin veriyor şöyle bir detay daha
+
+484
+00:16:57,180 --> 00:17:02,160
+var şimdi burada 1/4 var Full var 7
+
+485
+00:17:00,600 --> 00:17:03,959
+/8 Bunlar ne demek oluyor şu Arkadaşlar
+
+486
+00:17:02,160 --> 00:17:06,120
+bazen yüksek çözünürlükte videolar
+
+487
+00:17:03,959 --> 00:17:09,179
+çektiğinizde Eğer bilgisayarınızın
+
+488
+00:17:06,120 --> 00:17:11,400
+donanımı düşükse Siz burada önizlemede
+
+489
+00:17:09,179 --> 00:17:12,780
+video 100 açtığınızda biraz kasma donma
+
+490
+00:17:11,400 --> 00:17:14,760
+vesaire yapabilir Siz bunu örnek
+
+491
+00:17:12,780 --> 00:17:17,040
+veriyorum bir nokta sekize 1/8'i
+
+492
+00:17:14,760 --> 00:17:19,260
+aldığınızda buradaki video çözünürlüğü
+
+493
+00:17:17,040 --> 00:17:21,059
+biraz düşer ama video donmadan daha
+
+494
+00:17:19,260 --> 00:17:23,339
+akışkan bir şekilde olur aynı şekilde
+
+495
+00:17:21,059 --> 00:17:25,199
+burada yani videonuzun son halini
+
+496
+00:17:23,339 --> 00:17:27,419
+gördüğünüz yerde full dediğinizde Ben
+
+497
+00:17:25,199 --> 00:17:29,280
+videomun gerçek çözünürünü buradan ön
+
+498
+00:17:27,419 --> 00:17:31,020
+izleyebilirim ama gerçek çözünürlüğünde
+
+499
+00:17:29,280 --> 00:17:33,540
+öyle izlediğimde videoda çok fazla kasma
+
+500
+00:17:31,020 --> 00:17:35,400
+donma olur yani Ben m2 işlemcili m2 Pro
+
+501
+00:17:33,540 --> 00:17:37,500
+işlemcili MacBook Pro kullanıyorum Ona
+
+502
+00:17:35,400 --> 00:17:39,240
+rağmen 4K videolarda bazen kasmalar
+
+503
+00:17:37,500 --> 00:17:41,760
+donmalar olabiliyor O yüzden ben
+
+504
+00:17:39,240 --> 00:17:43,679
+genellikle 1/4 kullanıyorum ki Herhangi
+
+505
+00:17:41,760 --> 00:17:45,360
+bir kasmadan mı olmasın hızlı bir
+
+506
+00:17:43,679 --> 00:17:47,700
+şekilde videolarımı izleyebileyim doğru
+
+507
+00:17:45,360 --> 00:17:49,820
+sahneleri seçebileyim ardından Time lime
+
+508
+00:17:47,700 --> 00:17:51,900
+koyup video bu en hızlı bir şekilde
+
+509
+00:17:49,820 --> 00:17:53,700
+bitirebileyim Çünkü bu işte hız çok
+
+510
+00:17:51,900 --> 00:17:55,620
+önemli video montajlarımız ne kadar
+
+511
+00:17:53,700 --> 00:17:58,679
+pratik ne kadar hızlı yaparsanız o kadar
+
+512
+00:17:55,620 --> 00:18:00,539
+şanslı ve daha fazla başka işlere
+
+513
+00:17:58,679 --> 00:18:02,340
+ayıracak vaktiniz olur
+
+514
+00:18:00,539 --> 00:18:03,960
+aynı zamanda isterseniz buradan da
+
+515
+00:18:02,340 --> 00:18:06,000
+seçimler yapabilirsiniz Şuradaki
+
+516
+00:18:03,960 --> 00:18:08,640
+kısayolları tıklayarak Hatta bakın
+
+517
+00:18:06,000 --> 00:18:10,980
+burada Martin diyor ı demiş Mark O diyor
+
+518
+00:18:08,640 --> 00:18:13,919
+Mark out yani o demiş Buradan da
+
+519
+00:18:10,980 --> 00:18:15,960
+seçimlerinizi yapabilirsiniz ama Premier
+
+520
+00:18:13,919 --> 00:18:17,940
+Pro kullanıyorsanız her zaman kısa
+
+521
+00:18:15,960 --> 00:18:21,539
+yolları öğrenmeniz gerekiyor ki pratik
+
+522
+00:18:17,940 --> 00:18:23,820
+bir şekilde yapabilelim bütün kısayollar
+
+523
+00:18:21,539 --> 00:18:25,440
+Neyse onları ezberlemeniz gerekiyor
+
+524
+00:18:23,820 --> 00:18:27,120
+zaten zamanla ezberliyorsunuz hiç
+
+525
+00:18:25,440 --> 00:18:29,520
+ezberlemek için oturup kasmanıza gerek
+
+526
+00:18:27,120 --> 00:18:32,039
+yok programı Kullandıkça zaten zihninize
+
+527
+00:18:29,520 --> 00:18:34,080
+yerleşmiş oluyor her zaman Premiere
+
+528
+00:18:32,039 --> 00:18:37,020
+kullanırken kısa yollarla kullanmak bize
+
+529
+00:18:34,080 --> 00:18:38,340
+ciddi şekilde avantaj sağlıyor Burada en
+
+530
+00:18:37,020 --> 00:18:39,660
+fazla kullanılan şu özelliği de
+
+531
+00:18:38,340 --> 00:18:41,460
+göstereyim burada Bir fotoğraf çekme
+
+532
+00:18:39,660 --> 00:18:43,260
+özelliği var arkadaşlar export frame
+
+533
+00:18:41,460 --> 00:18:44,820
+diyor buraya bastığınızda bu sahnenin
+
+534
+00:18:43,260 --> 00:18:46,740
+fotoğrafını çekebilirsiniz isterseniz
+
+535
+00:18:44,820 --> 00:18:49,020
+buradan da yine aynı şekilde buraya
+
+536
+00:18:46,740 --> 00:18:51,260
+bastığınızda bu sahnenin fotoğrafını
+
+537
+00:18:49,020 --> 00:18:53,400
+çekip gpack veya diğer formatlarda
+
+538
+00:18:51,260 --> 00:18:54,840
+bilgisayarınıza kaydedebilirsiniz bu
+
+539
+00:18:53,400 --> 00:18:57,660
+bilgi de vermiş olayım Şimdi gelelim
+
+540
+00:18:54,840 --> 00:18:59,820
+geçiş efektlerine yazı efektlerini bazı
+
+541
+00:18:57,660 --> 00:19:01,320
+animasyonları yapmaya vesaire bunları
+
+542
+00:18:59,820 --> 00:19:03,780
+nasıl yapacağız bunlarla alakalı
+
+543
+00:19:01,320 --> 00:19:06,179
+arkadaşlar Premier kompozer eklentisi
+
+544
+00:19:03,780 --> 00:19:08,520
+var şimdi bu eklentiyi bilgisayarınıza
+
+545
+00:19:06,179 --> 00:19:11,220
+kurup hazır eklentiler sayesinde geçiş
+
+546
+00:19:08,520 --> 00:19:13,080
+efektleri yazı efektleri işte abone ol
+
+547
+00:19:11,220 --> 00:19:14,820
+animasyonu Instagram'dan takip et
+
+548
+00:19:13,080 --> 00:19:16,679
+animasyonu vesaire bunların tamamını
+
+549
+00:19:14,820 --> 00:19:18,360
+yapabiliyoruz Premier kompozer ile
+
+550
+00:19:16,679 --> 00:19:20,460
+alakalı sizlere bir video yapmıştım
+
+551
+00:19:18,360 --> 00:19:22,200
+geçmiş zamanlarda bu eklenti
+
+552
+00:19:20,460 --> 00:19:23,820
+Bilgisayarım nasıl kurulur Premier
+
+553
+00:19:22,200 --> 00:19:25,860
+pro'nun içerisinde nasıl kurulur vesaire
+
+554
+00:19:23,820 --> 00:19:27,660
+o videomda linkini açıklamalar kısmına
+
+555
+00:19:25,860 --> 00:19:29,520
+koyacağım şimdi bunun nasıl yapıldığını
+
+556
+00:19:27,660 --> 00:19:31,140
+göstermeyeceğim Çünkü 8-10 dakika boşu
+
+557
+00:19:29,520 --> 00:19:33,360
+boşuna video bu süremiz uzamasın o
+
+558
+00:19:31,140 --> 00:19:34,740
+videoyu izlediğinizde Premier Kompoze
+
+559
+00:19:33,360 --> 00:19:36,360
+nasıl kurulduğunu gördüğünüzde
+
+560
+00:19:34,740 --> 00:19:38,340
+öğrendiğinizde ve bilgisayarınızda
+
+561
+00:19:36,360 --> 00:19:39,419
+programınıza kurduğunuzda benim bu
+
+562
+00:19:38,340 --> 00:19:41,039
+yapacağım işlemlerin hepsini
+
+563
+00:19:39,419 --> 00:19:43,620
+yapabiliyorsunuz arkadaşlar Şimdi ben
+
+564
+00:19:41,039 --> 00:19:45,660
+nasıl yapıldığını bu geçiş efektlerinin
+
+565
+00:19:43,620 --> 00:19:47,220
+animasyonların yazıları vesaire sizlere
+
+566
+00:19:45,660 --> 00:19:49,320
+göstereceğim şimdi buradan Premier
+
+567
+00:19:47,220 --> 00:19:50,880
+kompoze'a geldim eğer eklentiyi
+
+568
+00:19:49,320 --> 00:19:52,919
+kurduğunuzda Premier Kompoze
+
+569
+00:19:50,880 --> 00:19:54,660
+gözükmüyorsa buradan window kısmına
+
+570
+00:19:52,919 --> 00:19:56,700
+geliyorsunuz extension kısmına
+
+571
+00:19:54,660 --> 00:19:58,080
+geliyorsunuz ve buradan eklentileri
+
+572
+00:19:56,700 --> 00:19:59,700
+görüyorsunuz Premier kombozlara
+
+573
+00:19:58,080 --> 00:20:01,440
+tıkladığınızda burada aynı şekilde
+
+574
+00:19:59,700 --> 00:20:03,419
+açılacaktır Şimdi arkadaşlar burada
+
+575
+00:20:01,440 --> 00:20:05,520
+Translation diyor buraya geldiğinde
+
+576
+00:20:03,419 --> 00:20:07,860
+hatta hepsine tıklayalım burada pek çok
+
+577
+00:20:05,520 --> 00:20:10,140
+geçiş efekti var hatta sesli bir şekilde
+
+578
+00:20:07,860 --> 00:20:11,880
+var Şimdi burada benim iki tane sahnem
+
+579
+00:20:10,140 --> 00:20:14,280
+var şimdi müzik sesini Öncelikle şuradan
+
+580
+00:20:11,880 --> 00:20:16,380
+bir kısacağım Şuraya da hatta Time iyice
+
+581
+00:20:14,280 --> 00:20:18,179
+yaklaşayım yaklaştığımda şu birinci
+
+582
+00:20:16,380 --> 00:20:19,679
+videomdan ikinci videoma geçiyor bakın
+
+583
+00:20:18,179 --> 00:20:22,200
+şurada bir geçiş var şimdi ben buraya
+
+584
+00:20:19,679 --> 00:20:25,140
+iyice yaklaştım şurada Benim zumin
+
+585
+00:20:22,200 --> 00:20:27,360
+geçişim var bu Zoom ile seçtim bunu
+
+586
+00:20:25,140 --> 00:20:28,919
+buraya Hatta şöyle daha da yaklaşmam
+
+587
+00:20:27,360 --> 00:20:31,020
+gerekiyor Size daha iyi gösterebilmem
+
+588
+00:20:28,919 --> 00:20:34,380
+için şöyle daha da yaklaştım Zoom yine
+
+589
+00:20:31,020 --> 00:20:36,240
+geldim şöyle 2 sahnenin tam ortasına bu
+
+590
+00:20:34,380 --> 00:20:38,100
+şekilde çizgilere şurada dikkat edin
+
+591
+00:20:36,240 --> 00:20:40,320
+oraya koydum buradaki sahneleri
+
+592
+00:20:38,100 --> 00:20:44,100
+görüyorsunuz tam çizgileri denk getirdim
+
+593
+00:20:40,320 --> 00:20:45,840
+Şimdi bakın nasıl bir efekt geçiş olmuş
+
+594
+00:20:44,100 --> 00:20:48,840
+hemen bakalım
+
+595
+00:20:45,840 --> 00:20:50,580
+gördüğünüz gibi sesli bir şekilde geçiş
+
+596
+00:20:48,840 --> 00:20:52,320
+efektimi burada tamamladım Bu arada şunu
+
+597
+00:20:50,580 --> 00:20:53,760
+da söyleyeyim Buraya geldiğinizde proje
+
+598
+00:20:52,320 --> 00:20:55,799
+kısmınızda şuraya çift tıkladığınızda
+
+599
+00:20:53,760 --> 00:20:57,600
+tam ekran olarak yaptığınız son video
+
+600
+00:20:55,799 --> 00:20:59,580
+düzenlemesini görebiliyorsunuz tekrardan
+
+601
+00:20:57,600 --> 00:21:01,799
+çift tıkladığınızda da eski haline
+
+602
+00:20:59,580 --> 00:21:04,320
+geliyor peki başka neler var Mesela ben
+
+603
+00:21:01,799 --> 00:21:06,059
+bunu sildim veya silmeyi kalsın şuraya
+
+604
+00:21:04,320 --> 00:21:08,580
+geleyim başka bir iki video arasına
+
+605
+00:21:06,059 --> 00:21:10,740
+geleyim şurası güzel tekrardan yaklaştım
+
+606
+00:21:08,580 --> 00:21:13,559
+burada puan geçiş efekti var buraya
+
+607
+00:21:10,740 --> 00:21:16,320
+tıkladım aldım bunu buraya yerleştirdim
+
+608
+00:21:13,559 --> 00:21:18,840
+şöyle yaklaştım tam yerleştirebilmişim
+
+609
+00:21:16,320 --> 00:21:20,400
+mi diye bakın tam yerleştirebilmiş hem
+
+610
+00:21:18,840 --> 00:21:22,080
+geçiş efekti mi veriyor hem de ses
+
+611
+00:21:20,400 --> 00:21:24,059
+efekti veriyor otomatik olarak şöyle bir
+
+612
+00:21:22,080 --> 00:21:26,940
+bakalım Nasıl olmuş Hemen büyütüyorum
+
+613
+00:21:24,059 --> 00:21:30,179
+space'e basıyorum ve başlıyorum
+
+614
+00:21:26,940 --> 00:21:32,159
+Bu şekilde bir geçiş efektim olmuş oldu
+
+615
+00:21:30,179 --> 00:21:34,440
+Hem sesli hem görüntülü bir şekilde
+
+616
+00:21:32,159 --> 00:21:37,020
+şimdi geçişleri öğrendik Peki başka
+
+617
+00:21:34,440 --> 00:21:38,820
+neler var mesela burada sosyal medya
+
+618
+00:21:37,020 --> 00:21:40,320
+diyor sosyal medya ile alakalı burada
+
+619
+00:21:38,820 --> 00:21:42,780
+butonlar animasyonlar ekleyebiliyorsunuz
+
+620
+00:21:40,320 --> 00:21:43,980
+Örneğin ben bir Instagram animasyonu
+
+621
+00:21:42,780 --> 00:21:46,080
+eklemek istiyorum Instagram'ın üzerine
+
+622
+00:21:43,980 --> 00:21:48,480
+geldim bunu sürükledim Şuraya koydum
+
+623
+00:21:46,080 --> 00:21:51,059
+Şimdi bunu koydum şöyle getirdim fakat
+
+624
+00:21:48,480 --> 00:21:52,679
+ismim özelleştirmem gerekiyor ismini
+
+625
+00:21:51,059 --> 00:21:55,559
+nasıl özelleştireceğim bununla alakalı
+
+626
+00:21:52,679 --> 00:21:56,900
+arkadaşlar ister Premier kompoze'un
+
+627
+00:21:55,559 --> 00:21:59,940
+içerisinden bunu özelleştirebilirsiniz
+
+628
+00:21:56,900 --> 00:22:01,320
+isterseniz de ki benim en büyük tavsiyem
+
+629
+00:21:59,940 --> 00:22:04,620
+çünkü bütün detayları oradan
+
+630
+00:22:01,320 --> 00:22:06,679
+yapıyorsunuz şurada Esen Işıl grafiks
+
+631
+00:22:04,620 --> 00:22:09,539
+kısmı vardır şuraya tekrardan geleyim
+
+632
+00:22:06,679 --> 00:22:11,460
+time'da Biraz büyüteyim bunun da time'da
+
+633
+00:22:09,539 --> 00:22:13,980
+sola doğru çekiyorum şimdi Esen Işıl
+
+634
+00:22:11,460 --> 00:22:16,080
+grafiks kısmında biz bu tarz detayları
+
+635
+00:22:13,980 --> 00:22:17,580
+buradan özelleştirebiliyoruz Esence
+
+636
+00:22:16,080 --> 00:22:19,440
+grafik ise nereden ulaşabiliriz Eğer
+
+637
+00:22:17,580 --> 00:22:21,600
+sizde açık değilse 1000 dolara
+
+638
+00:22:19,440 --> 00:22:23,780
+geliyorsunuz window'a geldiğinizde
+
+639
+00:22:21,600 --> 00:22:26,280
+şurada esential grafiks kısmındaki
+
+640
+00:22:23,780 --> 00:22:28,559
+tıkladığınızda orası açılacaktır
+
+641
+00:22:26,280 --> 00:22:30,480
+arkadaşlar burada açıldığı gibi buradaki
+
+642
+00:22:28,559 --> 00:22:32,700
+Instagram animasyonu butonuna
+
+643
+00:22:30,480 --> 00:22:35,220
+tıkladığınızda burada detaylar açılıyor
+
+644
+00:22:32,700 --> 00:22:36,960
+Mesela ben buraya geldim et Muhlis
+
+645
+00:22:35,220 --> 00:22:39,900
+Akkoca yaptım bakın burayı değiştirdim
+
+646
+00:22:36,960 --> 00:22:42,600
+gördüğünüz gibi burada hemen değişmiş
+
+647
+00:22:39,900 --> 00:22:45,059
+oldu burada ben eğikliğimi istersem
+
+648
+00:22:42,600 --> 00:22:47,760
+ayarlarım istersem buradan yazı fontumu
+
+649
+00:22:45,059 --> 00:22:49,620
+değiştiririm mesela Comfort yapayım Bolt
+
+650
+00:22:47,760 --> 00:22:51,299
+Comfort olsun buradan büyüklüğünü
+
+651
+00:22:49,620 --> 00:22:52,799
+ayarlayabilirim skill kısmından aynı
+
+652
+00:22:51,299 --> 00:22:55,020
+zamanda buradan positi ayarlayabilirim
+
+653
+00:22:52,799 --> 00:22:57,840
+bakın Sol altta biraz daha aşağı attım
+
+654
+00:22:55,020 --> 00:22:59,880
+şu kısımdan bakın position diyor X ve Y
+
+655
+00:22:57,840 --> 00:23:01,799
+kısımları var buradan da aşağı doğru
+
+656
+00:22:59,880 --> 00:23:04,039
+attım skill kısmından Bir tık daha
+
+657
+00:23:01,799 --> 00:23:06,000
+küçüktüm bunu şöyle biraz daha attım
+
+658
+00:23:04,039 --> 00:23:08,340
+İstersen bunu rengini de
+
+659
+00:23:06,000 --> 00:23:10,260
+değiştirebilirim mesela ikon demiş ben
+
+660
+00:23:08,340 --> 00:23:11,820
+bunu alıp farklı bir renkte istersen
+
+661
+00:23:10,260 --> 00:23:13,500
+yapabilirim Instagram Hani konumu Tabii
+
+662
+00:23:11,820 --> 00:23:15,480
+ki bunu yapmayın yani sadece bir yol
+
+663
+00:23:13,500 --> 00:23:16,740
+için söylüyorum ama burada Mesela Tex
+
+664
+00:23:15,480 --> 00:23:18,539
+diyor yani yazı şeylerini
+
+665
+00:23:16,740 --> 00:23:20,940
+değiştirebilirim mesela burada beyaz
+
+666
+00:23:18,539 --> 00:23:23,280
+olan Şu arka planı farklı bir renkle
+
+667
+00:23:20,940 --> 00:23:24,720
+mesela gri yapalım şöyle saçma oldu ama
+
+668
+00:23:23,280 --> 00:23:26,159
+isterseniz buradan farklı
+
+669
+00:23:24,720 --> 00:23:28,020
+özelleştirmeler yapabiliyorsunuz şimdi
+
+670
+00:23:26,159 --> 00:23:30,539
+peki Nasıl oldu bakalım şöyle bir
+
+671
+00:23:28,020 --> 00:23:32,460
+büyüteyim space'e basalım bakın
+
+672
+00:23:30,539 --> 00:23:35,100
+gördüğünüz gibi Hatta şunu full yapalım
+
+673
+00:23:32,460 --> 00:23:37,620
+Umarım kasmadan gösterir
+
+674
+00:23:35,100 --> 00:23:39,299
+Bu şekilde bir Instagram animasyonu çok
+
+675
+00:23:37,620 --> 00:23:40,380
+basit bir şekilde yapmış oldum Başka ne
+
+676
+00:23:39,299 --> 00:23:41,940
+yapabilirim tekrardan Premier
+
+677
+00:23:40,380 --> 00:23:43,799
+kompozolara geldim Burada ne var abi
+
+678
+00:23:41,940 --> 00:23:45,900
+başka bakalım bakın burada abone ol
+
+679
+00:23:43,799 --> 00:23:47,580
+butonları Var facebook'lar twitterlar
+
+680
+00:23:45,900 --> 00:23:49,380
+vesaire pek çok şey var ben bir tane
+
+681
+00:23:47,580 --> 00:23:51,240
+daha abone ol şey yapayım Mesela şunu
+
+682
+00:23:49,380 --> 00:23:53,039
+beğendim diyelim bunu aldım buraya
+
+683
+00:23:51,240 --> 00:23:54,299
+getirdim arkadaşlar yine aynı şekilde
+
+684
+00:23:53,039 --> 00:23:56,820
+bunun üstüne geldim tıkladım
+
+685
+00:23:54,299 --> 00:23:58,799
+tıkladığımda essential grafikse burada
+
+686
+00:23:56,820 --> 00:24:00,659
+detaylar açıldı mesela bunu Türkçeye
+
+687
+00:23:58,799 --> 00:24:03,840
+çevireceğim abone ol dedim biraz
+
+688
+00:24:00,659 --> 00:24:05,280
+ilerledim abone olundu dedim animasyonun
+
+689
+00:24:03,840 --> 00:24:06,960
+yazılarını değiştiriyorum İngilizceden
+
+690
+00:24:05,280 --> 00:24:08,820
+Türkçe yapıyorum şimdi şunu biraz daha
+
+691
+00:24:06,960 --> 00:24:10,559
+büyütelim şöyle daha net anlaşılsın
+
+692
+00:24:08,820 --> 00:24:12,419
+tekrardan buraya tıkladı ve Esenyalı
+
+693
+00:24:10,559 --> 00:24:14,280
+grafikten scale'den Bir tık bunu
+
+694
+00:24:12,419 --> 00:24:17,520
+büyüttüm biraz da aşağı doğru aldım
+
+695
+00:24:14,280 --> 00:24:19,220
+Şimdi hemen izleyelim bakalım nasıl
+
+696
+00:24:17,520 --> 00:24:22,620
+olmuş
+
+697
+00:24:19,220 --> 00:24:24,960
+beğendi abone oldu ve bildirimleri açtı
+
+698
+00:24:22,620 --> 00:24:26,940
+Hatta tiktik seslerini Mouse seslerini
+
+699
+00:24:24,960 --> 00:24:28,740
+duyuyorsunuz mesela abone olundu
+
+700
+00:24:26,940 --> 00:24:30,900
+kısmındaki Şuradaki gri şey tam böyle
+
+701
+00:24:28,740 --> 00:24:32,640
+güzel olmadı Bunu nasıl değiştirebiliriz
+
+702
+00:24:30,900 --> 00:24:33,960
+mesela bakalım şu an bunu ben de
+
+703
+00:24:32,640 --> 00:24:36,179
+bilmiyorum bakıp göreceğim sizlerle
+
+704
+00:24:33,960 --> 00:24:38,159
+beraber burada Mesela bazı detaylar var
+
+705
+00:24:36,179 --> 00:24:39,900
+İstersen ben buradaki Mouse boyutu
+
+706
+00:24:38,159 --> 00:24:41,400
+mesela büyütebiliyormuşum başka neyi
+
+707
+00:24:39,900 --> 00:24:42,840
+büyütebiliyorum bunun ne olduğunu
+
+708
+00:24:41,400 --> 00:24:44,039
+hakkında hiçbir fikrim yok İstersen
+
+709
+00:24:42,840 --> 00:24:45,659
+yazıyı büyütebiliyorum veya
+
+710
+00:24:44,039 --> 00:24:47,159
+küçültebiliyorum istersen buradaki
+
+711
+00:24:45,659 --> 00:24:48,419
+tracking kısmını yani yazının
+
+712
+00:24:47,159 --> 00:24:50,100
+aralarındaki boşlukları
+
+713
+00:24:48,419 --> 00:24:52,320
+ayarlayabiliyorum başka neler varmış
+
+714
+00:24:50,100 --> 00:24:54,360
+İşte burada pek çok Detay var buradaymış
+
+715
+00:24:52,320 --> 00:24:56,520
+mesela gri alanı buradan ben büyüttüm
+
+716
+00:24:54,360 --> 00:25:00,000
+bütün yapacağınız animasyonlardaki Tüm
+
+717
+00:24:56,520 --> 00:25:01,260
+detayları A'dan Z'ye grafik kısmından
+
+718
+00:25:00,000 --> 00:25:03,419
+istediğiniz gibi değiştirebiliyorsunuz
+
+719
+00:25:01,260 --> 00:25:05,400
+ister rengini değiştirin ister konumunu
+
+720
+00:25:03,419 --> 00:25:07,260
+değiştirin ikonlarını değiştirin yazı
+
+721
+00:25:05,400 --> 00:25:08,940
+fontlarımı değiştirin istediğiniz yazıyı
+
+722
+00:25:07,260 --> 00:25:10,980
+yazın fark etmez buradan tüm detaylara
+
+723
+00:25:08,940 --> 00:25:12,720
+erişebiliyorsunuz peki başka ne var
+
+724
+00:25:10,980 --> 00:25:14,700
+Premier kompozer'da bunu da baktık
+
+725
+00:25:12,720 --> 00:25:16,020
+burada Sound efektleri var bazı ses
+
+726
+00:25:14,700 --> 00:25:18,840
+efektleri şöyle birkaç tanesini açalım
+
+727
+00:25:16,020 --> 00:25:20,460
+Hatta Şuradaki ekranda Şöyle kısayım ki
+
+728
+00:25:18,840 --> 00:25:22,140
+daha detaylı bir şekilde görelim böyle
+
+729
+00:25:20,460 --> 00:25:23,340
+bir ses varmış mesela kullanmak
+
+730
+00:25:22,140 --> 00:25:25,740
+isterseniz kullanabilirsiniz burada
+
+731
+00:25:23,340 --> 00:25:28,200
+texpresset kısımları var yani text yazı
+
+732
+00:25:25,740 --> 00:25:30,659
+geçişleri var mesela neler varmış şöyle
+
+733
+00:25:28,200 --> 00:25:32,340
+bir Bakalım burada ne varmış mesela bir
+
+734
+00:25:30,659 --> 00:25:34,740
+tane örnek olması için yine yapalım
+
+735
+00:25:32,340 --> 00:25:37,140
+Burada textbox kısmına geldik şurada
+
+736
+00:25:34,740 --> 00:25:39,240
+örnek veriyorum şunu aldım buraya attım
+
+737
+00:25:37,140 --> 00:25:41,460
+yine buraya tıkladım yine buradan geldim
+
+738
+00:25:39,240 --> 00:25:43,620
+Essence grafikse yine şuradan detayına
+
+739
+00:25:41,460 --> 00:25:46,260
+geldim Essence grafikse geldiğimde
+
+740
+00:25:43,620 --> 00:25:48,900
+buradan mesela ismimi yazdım Şuradaki
+
+741
+00:25:46,260 --> 00:25:50,640
+yazı fontunu değiştireceğim bunu yine
+
+742
+00:25:48,900 --> 00:25:53,159
+position'da şöyle ayarlayabilirim çok
+
+743
+00:25:50,640 --> 00:25:55,140
+büyük oldu böyle ayarladım aşağı aldım
+
+744
+00:25:53,159 --> 00:25:56,700
+bunun rengini istersem değiştirebilirim
+
+745
+00:25:55,140 --> 00:25:59,460
+mesela bunu sevmedim diyelim kırmızı
+
+746
+00:25:56,700 --> 00:26:02,100
+yaptım çerçevesini yazısını da siyah
+
+747
+00:25:59,460 --> 00:26:04,320
+yaptım diyelim buradan değiştirdim Tabii
+
+748
+00:26:02,100 --> 00:26:07,260
+çok kötü oldu Şu anda beyaz daha görünür
+
+749
+00:26:04,320 --> 00:26:09,900
+bir şekildeydi Bu şekilde bir geçiş bir
+
+750
+00:26:07,260 --> 00:26:11,820
+yazı geçişi böyle ayarlayabilirim Bunun
+
+751
+00:26:09,900 --> 00:26:14,220
+içerisinde Premier Kompoze içerisinde
+
+752
+00:26:11,820 --> 00:26:16,620
+bunlar var peki başka neler var burada
+
+753
+00:26:14,220 --> 00:26:18,779
+Shape element diyor bazı ikonlar vesaire
+
+754
+00:26:16,620 --> 00:26:20,820
+var yani isterseniz bunları da kullan
+
+755
+00:26:18,779 --> 00:26:22,860
+biliyorsunuz Arkadaşlar şimdi şuraya bir
+
+756
+00:26:20,820 --> 00:26:24,659
+toparlayalım çok dağıttık Premier
+
+757
+00:26:22,860 --> 00:26:26,460
+promuzu bütün detayları göstermeye
+
+758
+00:26:24,659 --> 00:26:27,840
+çalışırken Bu arada istediğim gibi bakın
+
+759
+00:26:26,460 --> 00:26:30,240
+buradan sürükleyebiliyorum arkadaşlar
+
+760
+00:26:27,840 --> 00:26:32,159
+Mesela ben Şuradaki proje kısmını görmek
+
+761
+00:26:30,240 --> 00:26:34,380
+istemiyorum Şuradaki Time lime kısmında
+
+762
+00:26:32,159 --> 00:26:37,799
+tutuyorum mouse'mla beraber hop burayı
+
+763
+00:26:34,380 --> 00:26:39,480
+kaydırdım ve daha fazla Time alanı açmış
+
+764
+00:26:37,799 --> 00:26:41,460
+olabiliyorum ve mesela efekt kontrol
+
+765
+00:26:39,480 --> 00:26:42,900
+kısmındayım şurada buradaki çizginin
+
+766
+00:26:41,460 --> 00:26:45,360
+oraya tıkladım bakın zaten geldiğinde
+
+767
+00:26:42,900 --> 00:26:46,860
+Mouse değişiyor mouse'una tıkladım sağa
+
+768
+00:26:45,360 --> 00:26:48,600
+sola istediğim gibi bunu büyütüp küçülte
+
+769
+00:26:46,860 --> 00:26:50,520
+biliyorum böyle bir esneklik sağlıyor
+
+770
+00:26:48,600 --> 00:26:52,200
+program bana ses ayarlarıyla alakalı
+
+771
+00:26:50,520 --> 00:26:53,880
+sizlere birkaç Detay göstermek istiyorum
+
+772
+00:26:52,200 --> 00:26:55,980
+şimdi ben buraya bir müzik Ekledim ama
+
+773
+00:26:53,880 --> 00:26:58,500
+normal mikrofon sesini de eklemiş
+
+774
+00:26:55,980 --> 00:27:00,240
+olabilirim Yani şu an kameraya konuşma
+
+775
+00:26:58,500 --> 00:27:02,039
+yaptığım videoyu buraya eklediğimde
+
+776
+00:27:00,240 --> 00:27:04,080
+Dolayısıyla hem videom hem de ses
+
+777
+00:27:02,039 --> 00:27:06,240
+dosyası 2 tane dosya burada çıkmış
+
+778
+00:27:04,080 --> 00:27:08,039
+oluyor Ben her ne kadar kaliteli bir
+
+779
+00:27:06,240 --> 00:27:09,600
+mikrofon kullansam da rottwilight Go 2
+
+780
+00:27:08,039 --> 00:27:11,820
+kullanıyorum gayet kaliteli bir mikrofon
+
+781
+00:27:09,600 --> 00:27:13,980
+Fakat her ne olursa olsun ben her zaman
+
+782
+00:27:11,820 --> 00:27:16,200
+bir noise giderme işlemi yapıyorum yani
+
+783
+00:27:13,980 --> 00:27:18,299
+gürültü giderme işlemi yapıyorum Her
+
+784
+00:27:16,200 --> 00:27:21,299
+zaman ufak bir dip ses oluyor bu dip
+
+785
+00:27:18,299 --> 00:27:23,039
+sesi için Premier pro'nun içerisinde bu
+
+786
+00:27:21,299 --> 00:27:25,020
+dip sesleri giderebiliyor bunu nasıl
+
+787
+00:27:23,039 --> 00:27:27,080
+yapıyorum Öncelikle Şuradaki proje kısmı
+
+788
+00:27:25,020 --> 00:27:30,000
+açıyorum buradan efekt kısmına geliyorum
+
+789
+00:27:27,080 --> 00:27:31,980
+noise yazıyorum no ise burada denoş var
+
+790
+00:27:30,000 --> 00:27:34,679
+arkadaşlar denoxy aldım tıkladım
+
+791
+00:27:31,980 --> 00:27:37,020
+buradaki ses dosyama bıraktım
+
+792
+00:27:34,679 --> 00:27:38,820
+bıraktıktan sonra bakın burada denen
+
+793
+00:27:37,020 --> 00:27:40,620
+diye bir şey açıldı Şimdi ben efekt
+
+794
+00:27:38,820 --> 00:27:42,779
+kısmından Time lime kısmına her ne
+
+795
+00:27:40,620 --> 00:27:44,100
+atarsam atayım efekt kontrol kısmından
+
+796
+00:27:42,779 --> 00:27:46,020
+da bunu düzenleyebiliyorum böyle bir
+
+797
+00:27:44,100 --> 00:27:48,480
+olay var ve ben buraya deneme sattım
+
+798
+00:27:46,020 --> 00:27:50,220
+atar atmaz efekt kontrol kısmına da
+
+799
+00:27:48,480 --> 00:27:51,659
+şurada bana Ben Oysa açıldı Dolayısıyla
+
+800
+00:27:50,220 --> 00:27:53,100
+ben bu şekilde düzenlemeler yapacağım
+
+801
+00:27:51,659 --> 00:27:56,279
+şimdi şurada edit kısmı var arkadaşlar
+
+802
+00:27:53,100 --> 00:27:59,520
+edite bastığımda burada
+
+803
+00:27:56,279 --> 00:28:01,020
+hection ve like Edition var yani güçlü
+
+804
+00:27:59,520 --> 00:28:03,240
+bir şekilde dip ses temizliği yapıyor
+
+805
+00:28:01,020 --> 00:28:04,620
+fakat ses de biraz böyle bozukluk
+
+806
+00:28:03,240 --> 00:28:06,720
+yapabiliyor biraz daha böyle robot gibi
+
+807
+00:28:04,620 --> 00:28:08,400
+konuşabiliyorsunuz çok fazla sesle işlem
+
+808
+00:28:06,720 --> 00:28:10,980
+yaptığı için ben bunu çok tavsiye etmem
+
+809
+00:28:08,400 --> 00:28:13,320
+sizlere like monstations alsaydım bu
+
+810
+00:28:10,980 --> 00:28:15,779
+biraz daha hafif ve daha sesinizi
+
+811
+00:28:13,320 --> 00:28:17,220
+değiştirmeden yumuşak bir Mouse giderme
+
+812
+00:28:15,779 --> 00:28:18,799
+işlemi yapıyor gürültü giderme işlemi
+
+813
+00:28:17,220 --> 00:28:21,779
+yapıyor O yüzden her zaman bunu
+
+814
+00:28:18,799 --> 00:28:23,940
+tıklamanızda fayda var Life mostone
+
+815
+00:28:21,779 --> 00:28:25,799
+tıkladığımda buradaki Şu anda benim dip
+
+816
+00:28:23,940 --> 00:28:28,020
+seslerimi temizlemiş oldu Arkadaşlar
+
+817
+00:28:25,799 --> 00:28:29,940
+şöyle bir detay daha var Sizlere o
+
+818
+00:28:28,020 --> 00:28:32,100
+detayı da göstereyim şimdi örnek
+
+819
+00:28:29,940 --> 00:28:33,960
+veriyorum şöyle Time açayım benim
+
+820
+00:28:32,100 --> 00:28:35,880
+videolarım ne kadar süre Mesela şunu
+
+821
+00:28:33,960 --> 00:28:38,279
+kapatalım sesi de biraz kapatalım benim
+
+822
+00:28:35,880 --> 00:28:39,480
+videolarım bir dakika 45 saniye Şimdi
+
+823
+00:28:38,279 --> 00:28:41,360
+ben
+
+824
+00:28:39,480 --> 00:28:43,200
+yaparsam buradaki ses dosyamı
+
+825
+00:28:41,360 --> 00:28:45,179
+mixleyebiliyorum otomatik Mix
+
+826
+00:28:43,200 --> 00:28:47,880
+yapabiliyorum ve otomatik Mix ile
+
+827
+00:28:45,179 --> 00:28:49,559
+yaptığımda 1 dakika 45 saniyede başlayıp
+
+828
+00:28:47,880 --> 00:28:52,020
+bitmesini sağlayabiliyorum ve bunu
+
+829
+00:28:49,559 --> 00:28:53,340
+sağlarken Premier Pro Tıpkı tiktok'ta
+
+830
+00:28:52,020 --> 00:28:55,440
+olduğu gibi Instagram'da olduğu gibi
+
+831
+00:28:53,340 --> 00:28:57,360
+nasıl müziklerim böyle en can alıcı
+
+832
+00:28:55,440 --> 00:28:59,880
+noktalarını dinlerseniz ya Mix yaparken
+
+833
+00:28:57,360 --> 00:29:02,279
+de o canı alıcı noktaları harmanlayarak
+
+834
+00:28:59,880 --> 00:29:03,840
+Mix yapıyor ve o şekilde müziğin en
+
+835
+00:29:02,279 --> 00:29:05,640
+güzel kısımlarını sesin en güzel
+
+836
+00:29:03,840 --> 00:29:07,260
+kısımlarını siz mi isteyebiliyorsunuz
+
+837
+00:29:05,640 --> 00:29:08,159
+isterseniz Bunun dışında nasıl
+
+838
+00:29:07,260 --> 00:29:10,620
+yapıyorsanız Hemen onu da size
+
+839
+00:29:08,159 --> 00:29:12,299
+göstereyim arkadaşlar Essence kısmı var
+
+840
+00:29:10,620 --> 00:29:13,919
+şimdi bu essential Sağ ol Size yine
+
+841
+00:29:12,299 --> 00:29:15,120
+çıkmıyor olabilir yine window'a
+
+842
+00:29:13,919 --> 00:29:17,159
+geliyoruz bu tarz şeylerin hepsini
+
+843
+00:29:15,120 --> 00:29:19,620
+window pencere kısmından bakın Şuradaki
+
+844
+00:29:17,159 --> 00:29:21,419
+ben bazı şeyleri açmışım solda tikler
+
+845
+00:29:19,620 --> 00:29:22,520
+işaretli bazı şeyleri açmamışım
+
+846
+00:29:21,419 --> 00:29:24,419
+kullandıklarımı açıyorum
+
+847
+00:29:22,520 --> 00:29:26,520
+kullanmadıklarımı kalabalık yapmaması
+
+848
+00:29:24,419 --> 00:29:27,600
+için açmıyorum Eğer siz de esention
+
+849
+00:29:26,520 --> 00:29:29,399
+Sound açık değilse bunu
+
+850
+00:29:27,600 --> 00:29:31,500
+tıklayabiliyorsunuz tıkladığınızda böyle
+
+851
+00:29:29,399 --> 00:29:33,779
+bir ekransa açılıyor ardından buradaki
+
+852
+00:29:31,500 --> 00:29:35,279
+ses dosyama tıklıyorum buradan müziğe
+
+853
+00:29:33,779 --> 00:29:37,020
+tıklıyorum arkadaşlar Böyle bir ekran
+
+854
+00:29:35,279 --> 00:29:40,260
+çıktı karşıma Şuradaki duration
+
+855
+00:29:37,020 --> 00:29:41,640
+kısmındaki işaretliyorum bana şu an klip
+
+856
+00:29:40,260 --> 00:29:43,320
+analiz yapılıyor diyor klibi analiz
+
+857
+00:29:41,640 --> 00:29:45,539
+ediyor sesi analiz ediyor ve bana bir
+
+858
+00:29:43,320 --> 00:29:47,039
+şey çıkardı diyor ki bu müzik iki nokta
+
+859
+00:29:45,539 --> 00:29:48,419
+yirmi sekiz saniyeymiş sen bunu ne kadar
+
+860
+00:29:47,039 --> 00:29:50,820
+istiyorsun diyor ben bunu diyorum ki
+
+861
+00:29:48,419 --> 00:29:52,919
+kardeşim bana bir dakika 45 saniye
+
+862
+00:29:50,820 --> 00:29:54,960
+yapmamızı ile bir harmanla bir şeyler
+
+863
+00:29:52,919 --> 00:29:56,640
+yap bu şekilde yap ben bunu 1.45 yaptım
+
+864
+00:29:54,960 --> 00:29:58,799
+enter'a bastım arkadaşlar basıyorum
+
+865
+00:29:56,640 --> 00:30:00,840
+Şuradaki ses dosyasına dikkat edin
+
+866
+00:29:58,799 --> 00:30:03,240
+enter'a bastığımda bastım ve otomatik
+
+867
+00:30:00,840 --> 00:30:05,580
+olarak mixledi müziğimi Buna göre
+
+868
+00:30:03,240 --> 00:30:07,860
+ayarladı en can alıcı noktaları yapacak
+
+869
+00:30:05,580 --> 00:30:09,960
+şekilde müziğinde düzenlemeler Yaptı
+
+870
+00:30:07,860 --> 00:30:12,299
+mix'in Yaptı video sürem ne kadarsa
+
+871
+00:30:09,960 --> 00:30:14,399
+müzik süremi de o şekilde ayarladı
+
+872
+00:30:12,299 --> 00:30:16,340
+Premier Pro sağ olsun böyle güzeldir
+
+873
+00:30:14,399 --> 00:30:18,960
+özellikle var Özellikle bunları
+
+874
+00:30:16,340 --> 00:30:20,520
+bilmemizi istiyorum daha pek çok detaylı
+
+875
+00:30:18,960 --> 00:30:22,559
+özellik var Yani bunların hepsini
+
+876
+00:30:20,520 --> 00:30:24,480
+anlatsam video 5 saat sürer ama Eğer
+
+877
+00:30:22,559 --> 00:30:26,039
+isterseniz bununla alakalı farklı
+
+878
+00:30:24,480 --> 00:30:27,840
+içerikler farklı farklı videolarda
+
+879
+00:30:26,039 --> 00:30:29,100
+üretebilirim sizlere şimdi ses
+
+880
+00:30:27,840 --> 00:30:31,020
+ayarlarımızı da yaptık bunu nasıl
+
+881
+00:30:29,100 --> 00:30:33,240
+yapılacağını öğrendik Şimdi geldik
+
+882
+00:30:31,020 --> 00:30:34,799
+önemli noktalardan birine renk ayarları
+
+883
+00:30:33,240 --> 00:30:36,120
+Biz videomuzdaki renk ayarlarını nasıl
+
+884
+00:30:34,799 --> 00:30:38,460
+yapıyoruz bunları da hemen sizlere
+
+885
+00:30:36,120 --> 00:30:39,539
+göstereyim şöyle yine Time lime kısmını
+
+886
+00:30:38,460 --> 00:30:42,000
+önce biraz temizleyeceğim arkadaşlar
+
+887
+00:30:39,539 --> 00:30:44,340
+bazı detayları sil düzenleyeceğim şimdi
+
+888
+00:30:42,000 --> 00:30:46,620
+Şuradaki geçiş efektlerini vesaire bir
+
+889
+00:30:44,340 --> 00:30:48,720
+silmek istiyorum Aynen sildik biraz daha
+
+890
+00:30:46,620 --> 00:30:51,539
+kolay anlaşılabilir olması için burada
+
+891
+00:30:48,720 --> 00:30:53,700
+arkadaşlar nometrik Color kısmı var
+
+892
+00:30:51,539 --> 00:30:55,020
+şimdi yine aynı şekilde açık değilse
+
+893
+00:30:53,700 --> 00:30:57,299
+yine buradan window'a geliyorsunuz
+
+894
+00:30:55,020 --> 00:30:58,799
+şuradan nerede lumetrikalı açabiliyorsun
+
+895
+00:30:57,299 --> 00:31:01,020
+Mesela bak şöyle bir şey yapayım ben
+
+896
+00:30:58,799 --> 00:31:02,399
+Close panel dedim yanlışlıkla kapattım 1
+
+897
+00:31:01,020 --> 00:31:04,620
+metre kalır gitti Ne yapacağım abi
+
+898
+00:31:02,399 --> 00:31:06,419
+Geldim window'a geldim şuradan lumetrik
+
+899
+00:31:04,620 --> 00:31:08,880
+calara bastım hop geldi Açıldı bu kadar
+
+900
+00:31:06,419 --> 00:31:10,200
+basit Şimdi bunu metrik color'da renk
+
+901
+00:31:08,880 --> 00:31:11,940
+ayarları yapabilmemiz için buraya
+
+902
+00:31:10,200 --> 00:31:14,700
+herhangi bir video dosyama tıkladığımda
+
+903
+00:31:11,940 --> 00:31:16,380
+buradan ben şöyle Hatta burayı da
+
+904
+00:31:14,700 --> 00:31:17,399
+büyüteyim biraz şunu da aşağı doğru
+
+905
+00:31:16,380 --> 00:31:19,080
+alayım bu arada aşağıda orada
+
+906
+00:31:17,399 --> 00:31:21,779
+alabiliyorsunuz Mesela ben bu rengi
+
+907
+00:31:19,080 --> 00:31:24,000
+böyle istediğim gibi düzenleye bilirim
+
+908
+00:31:21,779 --> 00:31:25,860
+fakat bunu düzenlediğiniz sadece şu
+
+909
+00:31:24,000 --> 00:31:28,080
+seçtiğin videoda düzenleme yapıyor Ben
+
+910
+00:31:25,860 --> 00:31:30,059
+bütün videoyu bunu düzenleme yapılmasını
+
+911
+00:31:28,080 --> 00:31:33,360
+istiyorum o yüzden ne yapacağım buradaki
+
+912
+00:31:30,059 --> 00:31:35,399
+proje kısmını şöyle geldim açtım proje
+
+913
+00:31:33,360 --> 00:31:38,100
+kısmına geldim yine Şuradaki New item
+
+914
+00:31:35,399 --> 00:31:40,140
+kısmına geldim buradan admin layer
+
+915
+00:31:38,100 --> 00:31:42,360
+oluşturuyorum Arkadaşlar hep casperimi
+
+916
+00:31:40,140 --> 00:31:44,220
+oluşturdum okeye bastım şimdi ne işe
+
+917
+00:31:42,360 --> 00:31:46,380
+yaradığını göstereceğim bu adcast değeri
+
+918
+00:31:44,220 --> 00:31:48,120
+aldım buraya oluşturdum buraya getirdim
+
+919
+00:31:46,380 --> 00:31:50,159
+yani Time lime kısmına getirdim burayı
+
+920
+00:31:48,120 --> 00:31:52,260
+tekrardan Kapattım şimdi Time Line
+
+921
+00:31:50,159 --> 00:31:53,760
+kısmının üzerine getirdim bütün videomu
+
+922
+00:31:52,260 --> 00:31:57,000
+videomun bitimine kadar bunu uzattım
+
+923
+00:31:53,760 --> 00:31:58,740
+şimdi Player yapmamın sebebi Ben sadece
+
+924
+00:31:57,000 --> 00:32:00,899
+bir renk ayarlaması yapacağım bir renk
+
+925
+00:31:58,740 --> 00:32:03,799
+düzenlemesi yapacağım edeceğiz sayesinde
+
+926
+00:32:00,899 --> 00:32:06,659
+bütün videomun rengini düzenlemiş olacak
+
+927
+00:32:03,799 --> 00:32:09,120
+adc'ın amacı Bu arkadaşlar tek tek
+
+928
+00:32:06,659 --> 00:32:11,580
+videolardaki renkleri oynamak yerine tek
+
+929
+00:32:09,120 --> 00:32:14,039
+bir Edge oluşturarak bütün videomun
+
+930
+00:32:11,580 --> 00:32:16,500
+rengini değiştirebiliyorum Şimdi şöyle
+
+931
+00:32:14,039 --> 00:32:19,220
+bir görüntü açayım ben örnek veriyorum
+
+932
+00:32:16,500 --> 00:32:21,480
+şurada adcaz patlayer'e tıkladım
+
+933
+00:32:19,220 --> 00:32:23,279
+tıklayıp renk düzenlemesi yapmak çok
+
+934
+00:32:21,480 --> 00:32:24,960
+önemli kesinlikle Aşağıdaki videoyu
+
+935
+00:32:23,279 --> 00:32:26,700
+tıklamayın arkadaşlar yoksa videonun
+
+936
+00:32:24,960 --> 00:32:28,200
+tamamını bu rengi uygulaması şimdi ben
+
+937
+00:32:26,700 --> 00:32:29,880
+burada neler yapabilirim burada basit
+
+938
+00:32:28,200 --> 00:32:31,500
+koleksiyon var burada basit ayarları
+
+939
+00:32:29,880 --> 00:32:32,880
+yapabiliyorum Mesela ben biraz daha
+
+940
+00:32:31,500 --> 00:32:35,220
+böyle sarılık katmak istiyorum diyelim
+
+941
+00:32:32,880 --> 00:32:38,100
+biraz sarılık kattım biraz böyle
+
+942
+00:32:35,220 --> 00:32:41,960
+pembelik kattım Ondan sonra kontrastın
+
+943
+00:32:38,100 --> 00:32:41,960
+biraz arttırdım Shadow kısmını biraz
+
+944
+00:33:40,519 --> 00:33:45,000
+bütün renk ayarlarımı yapabiliyorum ama
+
+945
+00:33:43,140 --> 00:33:47,039
+genellikle siz ilk etapta yeni
+
+946
+00:33:45,000 --> 00:33:48,720
+başladığımız için Basic collection'daki
+
+947
+00:33:47,039 --> 00:33:50,580
+ayarları yapmanız yeterli olacaktır çok
+
+948
+00:33:48,720 --> 00:33:52,860
+da her tarafa bulaşmayın şimdi peki
+
+949
+00:33:50,580 --> 00:33:54,360
+Nasıl bir düzenleme yaptık renk ayarı
+
+950
+00:33:52,860 --> 00:33:57,299
+yaptık öncesini sonrasını görebiliyor
+
+951
+00:33:54,360 --> 00:34:00,299
+muyuz Evet şimdi burada var buradaki Ben
+
+952
+00:33:57,299 --> 00:34:03,059
+göz işaretini kapattığımda Bakın bu
+
+953
+00:34:00,299 --> 00:34:05,340
+videonun orijinal hali adcastlay evde
+
+954
+00:34:03,059 --> 00:34:06,899
+renk ayarları yaptıktan sonra ihalede bu
+
+955
+00:34:05,340 --> 00:34:09,240
+hali yani Ne yapmışız biraz daha
+
+956
+00:34:06,899 --> 00:34:11,580
+doygunluk vermişiz biraz daha kontrassın
+
+957
+00:34:09,240 --> 00:34:13,440
+arttırmışız böyle bir işlem yapmışız
+
+958
+00:34:11,580 --> 00:34:14,700
+arkadaşlar videolardaki renk
+
+959
+00:34:13,440 --> 00:34:16,500
+ayarlarımızı da bu şekilde
+
+960
+00:34:14,700 --> 00:34:18,720
+düzenleyebiliyorsunuz Şimdi arkadaşlar
+
+961
+00:34:16,500 --> 00:34:20,820
+bütün video düzenleme işlemlerimizi
+
+962
+00:34:18,720 --> 00:34:23,159
+yaptık videomuz bitti her şey buradan
+
+963
+00:34:20,820 --> 00:34:25,740
+Hallettik bu videoyu çıktı alırız nasıl
+
+964
+00:34:23,159 --> 00:34:28,200
+doğru bir şekilde videodan çıktı
+
+965
+00:34:25,740 --> 00:34:30,720
+alabiliriz onu da sizlere göstermek
+
+966
+00:34:28,200 --> 00:34:32,460
+istiyorum şimdi buradan yukarıdan fail
+
+967
+00:34:30,720 --> 00:34:34,619
+kısmına geldik buradan export kısmına
+
+968
+00:34:32,460 --> 00:34:36,960
+geliyoruz Medya diyoruz buna bastık
+
+969
+00:34:34,619 --> 00:34:39,960
+şimdi böyle bir ekran karşımızda çıktı
+
+970
+00:34:36,960 --> 00:34:41,940
+Şimdi arkadaşlar burada hazır priset
+
+971
+00:34:39,960 --> 00:34:44,099
+kısımları var hazır preset kısımlarında
+
+972
+00:34:41,940 --> 00:34:45,899
+bu şekilde ayarlar çıkıyor olabilir veya
+
+973
+00:34:44,099 --> 00:34:48,659
+Buradan daha fazlasını görmek isterseniz
+
+974
+00:34:45,899 --> 00:34:50,220
+de mor priset kısmından pek çok hazır
+
+975
+00:34:48,659 --> 00:34:52,139
+çıktı ayarlarını buradan
+
+976
+00:34:50,220 --> 00:34:54,119
+görebiliyorsunuz şimdi ben genellikle
+
+977
+00:34:52,139 --> 00:34:55,980
+buradan ya YouTube'a çıktı alıyorum
+
+978
+00:34:54,119 --> 00:34:57,599
+YouTube için çıktı alıyorum hem kendim
+
+979
+00:34:55,980 --> 00:34:59,280
+için hem farklı çalıştığımız youtuberlar
+
+980
+00:34:57,599 --> 00:35:00,780
+için veya alt bir kurumsal iş yaptığım
+
+981
+00:34:59,280 --> 00:35:03,060
+zaman kurumsal firmalar çıktı alıyorum
+
+982
+00:35:00,780 --> 00:35:05,580
+bu çıktıların değişiyor neden değişiyor
+
+983
+00:35:03,060 --> 00:35:07,080
+şöyle söyleyeyim sizlere
+
+984
+00:35:05,580 --> 00:35:08,880
+bu hazır priset ayarları var Mesela
+
+985
+00:35:07,080 --> 00:35:10,500
+YouTube 1080 full HD diyor şimdi
+
+986
+00:35:08,880 --> 00:35:12,420
+YouTube'da şöyle bir şey var arkadaşlar
+
+987
+00:35:10,500 --> 00:35:14,099
+mesela bunu tıklayalım tıkladığımda
+
+988
+00:35:12,420 --> 00:35:17,099
+şuradan video kısmına geldiğimde buradan
+
+989
+00:35:14,099 --> 00:35:19,020
+mor diyorum YouTube 16 bit Red de video
+
+990
+00:35:17,099 --> 00:35:22,140
+çıktısına izin veriyor Şimdi ben buradan
+
+991
+00:35:19,020 --> 00:35:23,760
+32 litre çıktı alsam dahi videoya buna
+
+992
+00:35:22,140 --> 00:35:25,680
+yüklediğimde YouTube'a video
+
+993
+00:35:23,760 --> 00:35:27,599
+yüklediğimde bunu 16 metrat olarak
+
+994
+00:35:25,680 --> 00:35:29,040
+alacak Dolayısıyla burada hazır ayar
+
+995
+00:35:27,599 --> 00:35:31,200
+varken ben hiçbir şey ellemiyorum
+
+996
+00:35:29,040 --> 00:35:33,060
+buradan YouTube 1080 full HD seçiyorum
+
+997
+00:35:31,200 --> 00:35:35,579
+aşağıya doğru geldiğimde arkadaşlar
+
+998
+00:35:33,060 --> 00:35:36,900
+şuradan video kısmını açıyorum video
+
+999
+00:35:35,579 --> 00:35:39,660
+kısmını Açtığımda da aşağıya doğru
+
+1000
+00:35:36,900 --> 00:35:41,940
+geliyorum buradan renderımı maksimum
+
+1001
+00:35:39,660 --> 00:35:44,040
+verimlilikte alsın diyorum ve maksimum
+
+1002
+00:35:41,940 --> 00:35:46,500
+render kalitesinde alsın diyorum bunu
+
+1003
+00:35:44,040 --> 00:35:49,260
+seçiyorum buradan location kısmından da
+
+1004
+00:35:46,500 --> 00:35:52,020
+videomu nereye çıktı almasını istediğimi
+
+1005
+00:35:49,260 --> 00:35:53,880
+Buradan yapıyorum şimdi masaüstüne alsın
+
+1006
+00:35:52,020 --> 00:35:56,099
+veya herhangi bir klasöre çıktığımı
+
+1007
+00:35:53,880 --> 00:35:57,720
+alabiliyorum videomu çıktısını Siz
+
+1008
+00:35:56,099 --> 00:35:58,859
+YouTube'a değil de normal bir kurumsal
+
+1009
+00:35:57,720 --> 00:36:01,079
+iş yapıyorsunuzdur farklı bir şey
+
+1010
+00:35:58,859 --> 00:36:02,640
+yapıyorsunuzdur buradan mesela White
+
+1011
+00:36:01,079 --> 00:36:04,380
+quareti 1080'i seçebilirsiniz O zaman
+
+1012
+00:36:02,640 --> 00:36:06,060
+biraz daha videonun boyutu yüksek
+
+1013
+00:36:04,380 --> 00:36:08,099
+olacaktır mesela şuradan bir örnek
+
+1014
+00:36:06,060 --> 00:36:09,900
+vereyim hak tuvaleti yaptığımda 271
+
+1015
+00:36:08,099 --> 00:36:11,820
+megabayt şu anda videomun boyutu ama
+
+1016
+00:36:09,900 --> 00:36:13,859
+YouTube yaptığımda kaç olacak YouTube
+
+1017
+00:36:11,820 --> 00:36:15,599
+yaptığımda 217'ye düşüyor gördüğünüz
+
+1018
+00:36:13,859 --> 00:36:17,040
+gibi buradan videomun boyutu düşüyor
+
+1019
+00:36:15,599 --> 00:36:19,200
+yani videonun boyutu düşmesi demek
+
+1020
+00:36:17,040 --> 00:36:21,599
+çözünürlükten de azıcık kayıp demek
+
+1021
+00:36:19,200 --> 00:36:23,339
+oluyor o yüzden yaptığınız işe göre
+
+1022
+00:36:21,599 --> 00:36:25,800
+yaptığınız video türüne göre buradan
+
+1023
+00:36:23,339 --> 00:36:27,720
+çıktı alabilirsiniz YouTube 1080
+
+1024
+00:36:25,800 --> 00:36:29,099
+çıktığımızı aldık buradan ne yapıyorduk
+
+1025
+00:36:27,720 --> 00:36:31,200
+format kısmında hiçbir şekilde
+
+1026
+00:36:29,099 --> 00:36:32,880
+değiştirmiyoruz h264 aşağıya
+
+1027
+00:36:31,200 --> 00:36:35,760
+geldiğimizde de Şuradaki video kısmından
+
+1028
+00:36:32,880 --> 00:36:38,700
+açıyoruz buradan Şuradaki tipleri
+
+1029
+00:36:35,760 --> 00:36:41,040
+işaretliyoruz ve ardından export'a
+
+1030
+00:36:38,700 --> 00:36:43,980
+basıyoruz arkadaşlar ve videomuzu export
+
+1031
+00:36:41,040 --> 00:36:46,440
+ediyor Yani çıktı alıyor 1 dakika 30
+
+1032
+00:36:43,980 --> 00:36:49,140
+saniye sonra videoma çıktısını alacak ve
+
+1033
+00:36:46,440 --> 00:36:51,540
+videomu izlemiş olacağım yapacağımız
+
+1034
+00:36:49,140 --> 00:36:53,579
+video montaj işlemleri temel düzeyde
+
+1035
+00:36:51,540 --> 00:36:55,980
+Premier pro'daki video montaj işlemleri
+
+1036
+00:36:53,579 --> 00:36:58,440
+bu şekilde oluyor Evet arkadaşlar
+
+1037
+00:36:55,980 --> 00:37:00,540
+Premier pro'nun başlangıç aşamasındaki
+
+1038
+00:36:58,440 --> 00:37:02,579
+tüm detaylarını sizlere göstermeye
+
+1039
+00:37:00,540 --> 00:37:04,619
+çalıştım göstermiş olduğum detaylarla
+
+1040
+00:37:02,579 --> 00:37:06,420
+daha önce hiçbir Bilginiz olmasa dahi
+
+1041
+00:37:04,619 --> 00:37:08,579
+artık video düzenlemeleri
+
+1042
+00:37:06,420 --> 00:37:10,380
+yapabilecekseniz Umarım faydalı bir
+
+1043
+00:37:08,579 --> 00:37:11,760
+içerik olmuştur Eğer Premier Pro ile
+
+1044
+00:37:10,380 --> 00:37:13,680
+ilgili daha fazla video gelmesini
+
+1045
+00:37:11,760 --> 00:37:15,420
+istiyorsanız da yorumlar kısmından
+
+1046
+00:37:13,680 --> 00:37:17,520
+fikirlerinizi paylaşabilirsiniz
+
+1047
+00:37:15,420 --> 00:37:19,760
+sonraki videolarda görüşmek üzere hoşça
+
+1048
+00:37:17,520 --> 00:37:19,760
+kalın
+

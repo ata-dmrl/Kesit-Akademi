@@ -1,0 +1,652 @@
+[
+ {
+  "id": "yy00-01",
+  "video_id": "yy00Xfpozpc",
+  "start": 132.0,
+  "end": 165.0,
+  "topic": "arayuz",
+  "title": "Arayüzü tanıma: hangi panel ne için?",
+  "caption": "Premiere Pro açıldığında hangi alanın hangi işi yaptığını, proje ve timeline mantığını hızlıca gösterir.",
+  "takeaway": "Proje panelinde medyayı topla, timeline'da düzenle; arayüzü kendine göre değiştirebilirsin.",
+  "terms": [
+   "Arayüz",
+   "Proje paneli",
+   "Kontrol paneli",
+   "Zaman çizgisi",
+   "Lumetri Color"
+  ],
+  "questions": [
+   "Premiere Pro açıldığında hangi panelde videoları aktarırım?",
+   "Proje, kontrol ve zaman çizgisi hangi alanlardır?",
+   "Arayüzü kendime göre değiştirebilir miyim?",
+   "Lumetri Color panelini neden tek başına bıraktım?",
+   "Proje paneline yeni bir dosya aktarmak için hangi menüyü kullanırsınız?",
+   "Timeline'da bir kliğin konumunu değiştirmek için ne yapabilirsiniz?"
+  ]
+ },
+ {
+  "id": "yy00-02",
+  "video_id": "yy00Xfpozpc",
+  "start": 200.0,
+  "end": 235.0,
+  "topic": "renk",
+  "title": "Lumetri Color ile renkleri değiştirme",
+  "caption": "Lumetri Color ile videonun renklerini canlandırmasını ya da siyah beyaz hale getirmesini nasıl yaptığını gösterir.",
+  "takeaway": "Lumetri Color, videonun renklerini ve tonlarını düzenlemek için kullanılan bir renk düzeltme panelidir.",
+  "terms": [
+   "Lumetri Color",
+   "Renk düzeltme",
+   "Canlı görünüm",
+   "Siyah beyaz",
+   "Renk"
+  ],
+  "questions": [
+   "Lumetri Color ne işe yarar?",
+   "Bir videoyu daha canlı göstermek için ne kullanabilirim?",
+   "Videoyu siyah beyaz yapmak için nereye bakmam gerekiyor?",
+   "Renkleri değiştirmek için hangi paneli kullanmalıyım?",
+   "Lumetri Color panelini ekranın hangi alanında açabilirsiniz?",
+   "Renkleri değiştirmek videonun atmosferini nasıl etkiler?"
+  ]
+ },
+ {
+  "id": "yy00-03",
+  "video_id": "yy00Xfpozpc",
+  "start": 268.0,
+  "end": 300.0,
+  "topic": "temel",
+  "title": "V ve A kanalları: video ve ses katmanları",
+  "caption": "Timeline'da V1, V2, A1, A2 gibi kanalların video ve sesleri nasıl temsil ettiğini ve üstteki görüntünün ön planda çıkmasını açıklar.",
+  "takeaway": "V kanalları görüntüyü, A kanalları sesi taşır; üstteki video katmanı altındakine karşı ön planda görünür.",
+  "terms": [
+   "V1",
+   "A1",
+   "Katman",
+   "Video kanalı",
+   "Ses kanalı"
+  ],
+  "questions": [
+   "V1, V2 ve A1, A2 ne anlatıyor?",
+   "Üstteki videonun ön planda görünmesinin sebebi nedir?",
+   "Video ve ses kanallarını nasıl ayırt ederim?",
+   "V3 neden V1'den önce görünür?",
+   "Katman sırasını değiştirdiğinizde üstteki klip ne olur?",
+   "A1 kanalına hangi dosyaları aktarabilirsiniz?"
+  ]
+ },
+ {
+  "id": "yy00-04",
+  "video_id": "yy00Xfpozpc",
+  "start": 392.0,
+  "end": 425.0,
+  "topic": "kesme",
+  "title": "V ve C tuşlarıyla kesme ve kırpma",
+  "caption": "Seçim aracının V tuşuyla nasıl açıldığını, C ile razer tool'un videoyu bölmesini ve parçaları silmeyi gösterir.",
+  "takeaway": "V ile seç, kırp ve taşı; C ile bir yere çentik atıp videoyu böl, istenmeyen kısmı sil.",
+  "terms": [
+   "Seçim aracı",
+   "V tuşu",
+   "C tuşu",
+   "Razer tool",
+   "Kesme"
+  ],
+  "questions": [
+   "V tuşu hangi aracı açar?",
+   "C tuşuyla videoyu nasıl keserim?",
+   "Seçim aracıyla kırpma ve taşıma yapabilir miyim?",
+   "Kesmeden sonra parçayı nasıl silebilirim?",
+   "Bir klibin başlangıç ve bitiş noktalarını nasıl belirlersiniz?",
+   "Seçim aracıyla kliğin boyutunu değiştirebilir misiniz?"
+  ]
+ },
+ {
+  "id": "yy00-05",
+  "video_id": "yy00Xfpozpc",
+  "start": 590.0,
+  "end": 625.0,
+  "topic": "kurgu",
+  "title": "Maskeleme, crop ve müzik katmanı",
+  "caption": "Opaklık altında maske, crop etkisi ve A2'de müzik katmanı ile ses dengesinin nasıl kurulduğunu gösterir.",
+  "takeaway": "Videonun sadece bir bölümünü göstermek için maske/crop kullanabilirsin; müziği ayrı bir ses kanalına koyup ses seviyelerini ayarlayabilirsin.",
+  "terms": [
+   "Maskeleme",
+   "Crop",
+   "Opaklık",
+   "A2",
+   "Ses ayarları"
+  ],
+  "questions": [
+   "Bir videonun sadece bir bölümünü nasıl gösterebilirim?",
+   "Crop etkisi ile videoyu nasıl kırpabilirim?",
+   "Müziği A2'ye koyduğumda sesler nasıl çalışır?",
+   "Audio Track Mixer'ı ne için kullanılır?",
+   "Opaklık ile maske arasındaki fark nedir?",
+   "Müzik kanalındaki ses seviyesini nasıl ayarlıyorsunuz?"
+  ]
+ },
+ {
+  "id": "np6-01",
+  "video_id": "NP6yCxfEICk",
+  "start": 120.0,
+  "end": 160.0,
+  "topic": "temel",
+  "title": "Yeni proje oluşturma: isim, konum ve create",
+  "caption": "New Project ekranında proje adını, kayıt konumunu ve create ile başlatmayı adım adım gösterir.",
+  "takeaway": "Proje adını ve kayıt konumunu belirleyip create'a basmak, çalışmaya başlamak için yeterlidir; projeyi kolay bulabileceğin bir klasör seç.",
+  "terms": [
+   "New Project",
+   "Proje adı",
+   "Konum",
+   "Create",
+   "Proje dosyası"
+  ],
+  "questions": [
+   "Yeni proje oluştururken neye dikkat etmeliyim?",
+   "Proje dosyasını nereye kaydetmeliyim?",
+   "Open Project ile mevcut projeyi nasıl açarım?",
+   "Create tuşu ne yaptır?",
+   "Yeni proje ekranında hangi alanları dolduruyorsunuz?",
+   "Proje oluşturmadan önce neyi düşünmelisiniz?"
+  ]
+ },
+ {
+  "id": "np6-02",
+  "video_id": "NP6yCxfEICk",
+  "start": 580.0,
+  "end": 630.0,
+  "topic": "kesme",
+  "title": "C tuşuyla kesme, Z ile geri alma",
+  "caption": "C ile kesme aracını açıp videoya çentik atar, parçayı seçip siler; Z ile son işlemi geri alır ve timeline zoomunu ayarlar.",
+  "takeaway": "C ile kes, V ile seç ve sil; Z ile hatayı geri alabilir, timeline'ı büyütüp küçültüp ince çalışabilirsin.",
+  "terms": [
+   "C tuşu",
+   "Kesme aracı",
+   "Z tuşu",
+   "Geri alma",
+   "Timeline zoom"
+  ],
+  "questions": [
+   "C tuşu hangi aracı açar?",
+   "Kesmeden sonra Z tuşu ne yapar?",
+   "Timeline'ı nasıl büyütüp küçültürüm?",
+   "Kesilmiş parçayı nasıl silerim?",
+   "Kesme aracıyla videoyu bölmeden önce neye bakmalısınız?",
+   "Kesme işleminin ardından parçaları nasıl birbirinden ayırıyorsunuz?"
+  ]
+ },
+ {
+  "id": "np6-03",
+  "video_id": "NP6yCxfEICk",
+  "start": 840.0,
+  "end": 880.0,
+  "topic": "ses",
+  "title": "Ses seviyesi kırmızıya çıktı: sesi düşürme",
+  "caption": "Ses seviyesi kırmızıya çıktığında sesin patlayabildiğini, ses dosyasını seçip ses seviyesini düşürmenin nasıl olduğunu gösterir.",
+  "takeaway": "Ses seviyesi kırmızıya çıkıyorsa ses patlar; dosyayı seçip ses seviyesini (gain) düşürerek güvenli bir seviyeye getir.",
+  "terms": [
+   "Ses seviyesi",
+   "Gain",
+   "Desibel",
+   "Kırmızı uyarı",
+   "Ses dosyası"
+  ],
+  "questions": [
+   "Ses seviyesi neden kırmızıya dönüyor?",
+   "Ses dosyasını nasıl kısaltırım?",
+   "Gain ile ses seviyesini nasıl değiştiririm?",
+   "Kırmızı ses seviyesi ne demek?",
+   "Ses seviyesini düşürdükten sonra nasıl kontrol edersiniz?",
+   "Desibel ses seviyesiyle nasıl ilişkilidir?"
+  ]
+ },
+ {
+  "id": "np6-04",
+  "video_id": "NP6yCxfEICk",
+  "start": 1245.0,
+  "end": 1290.0,
+  "topic": "kurgu",
+  "title": "Geçiş efekti ve video önizleme",
+  "caption": "İki video arasına geçiş efekti ekler, yerleştirir ve Space ile önizlemede nasıl göründüğünü gösterir.",
+  "takeaway": "İki klip arasına geçiş efekti yerleştirip Space ile başlatabilirsin; efekt hem görüntü hem ses için çalışabilir.",
+  "terms": [
+   "Geçiş efekti",
+   "Video klip",
+   "Ses efekti",
+   "Önizleme",
+   "Space"
+  ],
+  "questions": [
+   "İki video arasında nasıl geçiş efekti eklerim?",
+   "Geçiş efektini nasıl yerleştiririm?",
+   "Space tuşu ne yapar?",
+   "Geçiş efektinde ses de değişir mi?",
+   "Geçiş efektini ekledikten sonra süresini değiştirebilir misiniz?",
+   "Geçiş efektinin ses tarafını nasıl kontrol edersiniz?"
+  ]
+ },
+ {
+  "id": "sxn-01",
+  "video_id": "sXnl3P0mNwU",
+  "start": 130.0,
+  "end": 170.0,
+  "topic": "arayuz",
+  "title": "Medya aktarma ve proje paneli",
+  "caption": "Görüntü ve videoları proje paneline aktarır, proje ile timeline arasındaki farkı ve timeline'da gezinmeyi gösterir.",
+  "takeaway": "Medyayı proje paneline aktar, timeline'a al; proje panelinde ham görüntüler, timeline'da düzenleme yapılır.",
+  "terms": [
+   "İçe aktar",
+   "Proje paneli",
+   "Timeline",
+   "Medya",
+   "Arayüz"
+  ],
+  "questions": [
+   "Videoları nasıl projeye aktarırım?",
+   "Proje paneli ile timeline arasındaki fark nedir?",
+   "Timeline'da videoların üzerinde nasıl gezinirim?",
+   "Aktardığım dosyaları nerede bulurum?",
+   "Proje paneline medya aktarmak için hangi yöntemleri kullanırsınız?",
+   "Timeline'da bir kliğin üzerine tıklamak ne gösterir?"
+  ]
+ },
+ {
+  "id": "sxn-02",
+  "video_id": "sXnl3P0mNwU",
+  "start": 535.0,
+  "end": 585.0,
+  "topic": "kesme",
+  "title": "C ve V tuşlarıyla kesme ve parçalara bölme",
+  "caption": "C ile kesme aracını açıp videoya kesik atar, V ile seçim aracına dönüp parçaları taşır veya siler.",
+  "takeaway": "C ile videoyu böl, V ile seç; parçayı taşıyabilir, istenmeyen kısmı silebilirsin.",
+  "terms": [
+   "C tuşu",
+   "V tuşu",
+   "Kesme aracı",
+   "Seçim aracı",
+   "Parçalara bölme"
+  ],
+  "questions": [
+   "C tuşuyla kesme aracını nasıl açarım?",
+   "Kesmeden sonra V tuşuna geri basmak ne yapar?",
+   "Kesilmiş parçayı nasıl taşıyabilirim?",
+   "Kesilen parçayı nasıl silerim?",
+   "Kesmeden sonra parçaların sırasını değiştirebilir misiniz?",
+   "Bir parçayı başka bir zamanlamaya taşımak ne yapar?"
+  ]
+ },
+ {
+  "id": "sxn-03",
+  "video_id": "sXnl3P0mNwU",
+  "start": 702.0,
+  "end": 755.0,
+  "topic": "temel",
+  "title": "Timeline'da marka (marker) bırakma",
+  "caption": "Timeline'a marka bırakır, videoyu seçtiğinde veya seçmedikten farklı şekilde nasıl işaretlediğini ve markaya açıklama yazmayı gösterir.",
+  "takeaway": "M ile timeline'a marka bırakabilir, markaya çift tıklayarak açıklama ekleyebilirsin.",
+  "terms": [
+   "Marka",
+   "Marker",
+   "Timeline",
+   "Açıklama",
+   "Kısayol"
+  ],
+  "questions": [
+   "Timeline'a nasıl marka bırakırım?",
+   "Markaya tıklayıp açıklama nasıl yazılır?",
+   "Markayı çift tıklayınca ne olur?",
+   "M tuşu ne için kullanılır?",
+   "Markayı kullanmak videoyu düzenlerken ne avantaj sağlar?",
+   "Markaya yazdığınız açıklamayı nasıl görürsünüz?"
+  ]
+ },
+ {
+  "id": "sxn-04",
+  "video_id": "sXnl3P0mNwU",
+  "start": 800.0,
+  "end": 845.0,
+  "topic": "temel",
+  "title": "Kanalları kilitleyerek yanlış düzenlemeyi engelleme",
+  "caption": "Timeline'da bir kanalı kilitleyip görüntü ve ses düzenlemelerini engeller, yanlışlıkla değiştirmeyi önler.",
+  "takeaway": "Kilit işaretiyle kanalı kilitleyebilirsin; çalışırken düzenlenmesini istemediğin video ve ses kanallarını korursun.",
+  "terms": [
+   "Kilit",
+   "Kanallar",
+   "Video kanalı",
+   "Ses kanalı",
+   "Düzenleme"
+  ],
+  "questions": [
+   "Bir kanalı nasıl kilitlerim?",
+   "Kanalları kilitlemek neyi engeller?",
+   "Sesi ve görüntüyü ayrı ayrı kilitleyebilir miyim?",
+   "Kilit açmak için ne yapılır?",
+   "Kanalları kilitlemeden önce neyi kontrol etmelisiniz?",
+   "Kilitli bir kanala düzenleme yapmaya çalışırsanız ne olur?"
+  ]
+ },
+ {
+  "id": "bh-01",
+  "video_id": "bHYPeZNiTAs",
+  "start": 205.0,
+  "end": 245.0,
+  "topic": "arayuz",
+  "title": "Arayüz, yeni proje ve proje konumu",
+  "caption": "Premiere Pro açılış ekranında önceki projeler, Open Project ve New Project; proje adını ve kayıt konumunu seçmeyi gösterir.",
+  "takeaway": "Projeyi kolay bulabileceğin bir konuma kaydet ve ismini net ver; Open Project ile önceki çalışmana dönebilirsin.",
+  "terms": [
+   "Open Project",
+   "New Project",
+   "Proje adı",
+   "Lokasyon",
+   "Arayüz"
+  ],
+  "questions": [
+   "Yeni proje oluştururken isim ve konum neden önemli?",
+   "Open Project ile mevcut projeyi nasıl açarım?",
+   "Proje dosyasını hangi klasöre saklamalıyım?",
+   "Arayüzde önceki projeleri nerede görürsün?",
+   "Projeyi hangi klasöre kaydetmek sonradan bulmayı kolaylaştırır?",
+   "Açılış ekranında önceki projelere nasıl erişirsiniz?"
+  ]
+ },
+ {
+  "id": "bh-02",
+  "video_id": "bHYPeZNiTAs",
+  "start": 1265.0,
+  "end": 1340.0,
+  "topic": "temel",
+  "title": "V/A kanalları ve sadece ses ya da sadece video aktarma",
+  "caption": "V ve A kanallarını açıklar; bir dosyanın sadece sesini veya sadece görüntüsünü aktarma yöntemlerini gösterir.",
+  "takeaway": "Bir dosyanın hem sesi hem görüntüsü olabilir; V1'i kapatıp yalnızca sesi ya da A1'i kapatıp yalnızca görüntüyü aktarabilirsin.",
+  "terms": [
+   "V1",
+   "A1",
+   "Kanallar",
+   "Sadece ses",
+   "Sadece görüntü"
+  ],
+  "questions": [
+   "V1 ve A1 kanalları ne anlatıyor?",
+   "Bir dosyanın sadece sesini nasıl aktarırım?",
+   "Sadece görüntüsünü nasıl aktarırım?",
+   "Bir videoda hem ses hem video olmayabilir mi?",
+   "Sadece sesi aktarmak için hangi kanalı kapatırsınız?",
+   "Bir dosyanın hem sesi hem görüntüsü olmayabilir mi?"
+  ]
+ },
+ {
+  "id": "bh-03",
+  "video_id": "bHYPeZNiTAs",
+  "start": 1480.0,
+  "end": 1540.0,
+  "topic": "kesme",
+  "title": "C tuşuyla kırpma, silme ve ripple",
+  "caption": "C ile videoyu kırpar, Backspace ile parçaları siler; ripple ile boşluğu kapatıp kurguyu sürdürmeyi gösterir.",
+  "takeaway": "C ile böl, istenmeyen kısmı sil; ripple kullanırsan boşluk otomatik kapanır ve klip sürer.",
+  "terms": [
+   "C tuşu",
+   "Kırpma",
+   "Backspace",
+   "Ripple",
+   "Silme"
+  ],
+  "questions": [
+   "C tuşuyla videoyu nasıl kırpırsınız?",
+   "Kesilen parçayı nasıl silerim?",
+   "Ripple edit ne yapar?",
+   "Kırpma ile silme arasındaki fark nedir?",
+   "Ripple kullanmak için hangi düğmeyi seçersiniz?",
+   "Silinen kliğin bıraktığı boşlukta ne olur?"
+  ]
+ },
+ {
+  "id": "bh-04",
+  "video_id": "bHYPeZNiTAs",
+  "start": 3300.0,
+  "end": 3360.0,
+  "topic": "ihraç",
+  "title": "Export: çalışma aralığı ve 1080p/4K ayarları",
+  "caption": "Export'a geçer, istediği kısım için çalışma aralığını seçer, 1080p ve 4K için hazır ayarlara bakar.",
+  "takeaway": "Export'a girip istediğin aralığı seç, hazır kalite ayarından 1080p/4K'yı seç; dosya adını ve konumunu belirle.",
+  "terms": [
+   "Export",
+   "Çalışma aralığı",
+   "1080p",
+   "4K",
+   "Hazır ayar"
+  ],
+  "questions": [
+   "Export'a nasıl ulaşırsınız?",
+   "İstediğimiz kısımı nasıl seçeriz?",
+   "1080p için hangi hazır ayarı kullanmalıyız?",
+   "4K için hangi seçeneği seçebiliriz?",
+   "Export ayarlarında kaliteyi nasıl seçersiniz?",
+   "Çalışma aralığını belirlemek ne için kullanılır?"
+  ]
+ },
+ {
+  "id": "bsr-01",
+  "video_id": "BSrMu1WhWu0",
+  "start": 60.0,
+  "end": 120.0,
+  "topic": "temel",
+  "title": "Yeni proje: isim, konum, şablon ve create",
+  "caption": "Yeni proje ekranında ad, konum, şablon seçimi ve create ile projeyi oluşturmayı gösterir.",
+  "takeaway": "Proje adını ve kayıt konumunu belirle, şablon gerekmiyorsa create'a bas; projeyi örnek videolarla test edebilirsin.",
+  "terms": [
+   "New Project",
+   "Şablon",
+   "Konum",
+   "Create",
+   "Örnek video"
+  ],
+  "questions": [
+   "Yeni proje oluştururken ne yapıyorsunuz?",
+   "Şablon (template) nedir?",
+   "Proje dosyasını nereye kaydederiz?",
+   "Create'a bastıktan sonra ne olur?",
+   "Proje oluştururken şablon seçmek ne işe yarar?",
+   "Create'a bastıktan sonra projeyi nereye kaydedersiniz?"
+  ]
+ },
+ {
+  "id": "bsr-02",
+  "video_id": "BSrMu1WhWu0",
+  "start": 190.0,
+  "end": 250.0,
+  "topic": "arayuz",
+  "title": "Sıra ayarları, timeline ve projeye medya ekleme",
+  "caption": "Sıranın 1920x1080 ve 25 fps olduğunu gösterir, timeline'daki video ve ses kanallarını, projeye medya eklemeyi anlatır.",
+  "takeaway": "Sıra ayarlarını hedef çıktıya göre belirle; timeline'da video ve ses kanallarını kullanıp medyayı projeye ekle.",
+  "terms": [
+   "Sıra",
+   "1920x1080",
+   "25 fps",
+   "Timeline",
+   "Proje paneli"
+  ],
+  "questions": [
+   "Sıra boyutunu ve kare hızını nasıl ayarlarım?",
+   "Timeline'da video ve ses kanalları nasıl görünür?",
+   "Projeye videoyu nasıl eklerim?",
+   "Proje paneli ne için kullanılır?",
+   "Sıra ayarını belirlerken neye bakmalısınız?",
+   "Timeline'da ses kanallarını nasıl ayırıyorsunuz?"
+  ]
+ },
+ {
+  "id": "bsr-03",
+  "video_id": "BSrMu1WhWu0",
+  "start": 940.0,
+  "end": 1000.0,
+  "topic": "kesme",
+  "title": "Müzik fade-in, ses dalgası ve C ile kesme",
+  "caption": "Müziğin başındaki sessizliği keser, fade-in uygular, ses dalgasını gösterir; C ile videoyu kesip kullanılmayacak kısmı siler.",
+  "takeaway": "Müziği ses dalgasına göre yerleştir, başlangıç sessizliğini kes, fade-in ekle; C ile görüntüyü kesip kullanmayacağın kısmı sil.",
+  "terms": [
+   "Ses dalgası",
+   "Fade-in",
+   "C tuşu",
+   "Kesme",
+   "Müzik"
+  ],
+  "questions": [
+   "Müziğin başındaki sessizliği nasıl keseriz?",
+   "Fade-in nasıl uygulanır?",
+   "C tuşuyla videoyu kesip parçayı nasıl sileriz?",
+   "Ses dalgası neden önemli?",
+   "Fade-in'in işlevi nedir?",
+   "Müziği ses dalgasına göre yerleştirmek neden önemli?"
+  ]
+ },
+ {
+  "id": "bsr-04",
+  "video_id": "BSrMu1WhWu0",
+  "start": 1170.0,
+  "end": 1230.0,
+  "topic": "ihraç",
+  "title": "Export'a gitme: menü, Ctrl+M ve kayıt konumu",
+  "caption": "File > Export, Edit > Export ve Ctrl+M yollarıyla export ekranına geçer; dosya adı ve kayıt konumunu seçer.",
+  "takeaway": "Export'a menüden veya Ctrl+M ile ulaşabilirsin; dosya adı ve kayıt konumunu seçmeden önizlemeyi gözden geçir.",
+  "terms": [
+   "Export",
+   "Ctrl+M",
+   "Dosya adı",
+   "Konum",
+   "Render"
+  ],
+  "questions": [
+   "Export'a hangi yollardan ulaşabiliriz?",
+   "Ctrl+M ne yapar?",
+   "Export ekranında dosya adı ve konumu nasıl seçilir?",
+   "Export almadan önce neye bakmalıyız?",
+   "Export yapmadan önce neleri gözden geçirmelisiniz?",
+   "Export ekranındaki konumu değiştirmek neye yarar?"
+  ]
+ },
+ {
+  "id": "xx-01",
+  "video_id": "xxgp8PPknS4",
+  "start": 260.0,
+  "end": 300.0,
+  "topic": "temel",
+  "title": "New Project ve Open Project: İngilizce bilmemek sorun değil",
+  "caption": "New Project ve Open Project'in ne yaptığını, program için İngilizce bilmemenin bir sorun olmadığını ve proje kavramını basitçe açıklar.",
+  "takeaway": "New Project yeni bir proje oluşturur, Open Project mevcut bir projeyi açar; programdaki temel tuşları kullanman için İngilizce gerekmez.",
+  "terms": [
+   "New Project",
+   "Open Project",
+   "Proje",
+   "İngilizce",
+   "Arayüz"
+  ],
+  "questions": [
+   "New Project ve Open Project ne yapar?",
+   "Bu program için İngilizce bilmemek bir sorun mu?",
+   "Proje nedir?",
+   "Open Project ile neredeyiz?",
+   "Programı açtığınızda proje seçimi neden önemlidir?",
+   "Yeni bir proje oluşturmak için hangi adımları izlersiniz?"
+  ]
+ },
+ {
+  "id": "xx-02",
+  "video_id": "xxgp8PPknS4",
+  "start": 990.0,
+  "end": 1070.0,
+  "topic": "temel",
+  "title": "Proje ayarları: 1080, 4K, FPS ve dikey",
+  "caption": "Hazır şablonlardan custom ayarlara geçer; 1080x1920 30 FPS, 4K 3840x2160, 1080p 1920x1080 ve dikey oranları açıklar.",
+  "takeaway": "Proje ayarlarını hedef çıktıya göre belirle: yatay 1920x1080, dikey 1080x1920, 4K 3840x2160; kare hızını kaynağa ve yayına göre seç.",
+  "terms": [
+   "1080p",
+   "4K",
+   "FPS",
+   "Dikey",
+   "Proje ayarları"
+  ],
+  "questions": [
+   "Proje ayarlarında çözünürlük neden önemli?",
+   "1080p ve 4K arasındaki fark nedir?",
+   "Dikey reels için hangi oranı seçeriz?",
+   "FPS'i nasıl seçerim?",
+   "Proje ayarlarını kaynak video ile eşleştirmek neden önemlidir?",
+   "1080p ve 4K projeleri arasında hangi farkı duymak istersiniz?"
+  ]
+ },
+ {
+  "id": "xx-03",
+  "video_id": "xxgp8PPknS4",
+  "start": 1245.0,
+  "end": 1295.0,
+  "topic": "temel",
+  "title": "Kaynak (Source) panelinden projeye video alma",
+  "caption": "Source panelinde videoyu izler, IO tuşlarıyla bir bölümü keser, kaynağı projeye çeker ve katmanların nasıl göründüğünü gösterir.",
+  "takeaway": "Source panelinde bölümü kes (IO), projeye aktar; kaynağı televizyon rejisi gibi düşünüp sadece istediğin kısımları projeye al.",
+  "terms": [
+   "Source",
+   "IO tuşları",
+   "Kesme",
+   "Projeye aktar",
+   "Katman"
+  ],
+  "questions": [
+   "Source panelinin işlevi nedir?",
+   "IO tuşlarıyla videonun bir bölümünü nasıl keseriz?",
+   "Kaynağı projeye nasıl aktarırız?",
+   "Source ve projenin farkı nedir?",
+   "Kaynak panelindeki videoyu projeye aktarmanın avantajı nedir?",
+   "IO tuşlarıyla bölümü kesmek neden pratik bir yöntemdir?"
+  ]
+ },
+ {
+  "id": "xx-04",
+  "video_id": "xxgp8PPknS4",
+  "start": 1520.0,
+  "end": 1584.0,
+  "topic": "kesme",
+  "title": "Seçim aracı, V/A tuşları ve track select",
+  "caption": "Seçim aracını, V ve A tuşlarını, Shift ile toplu seçimi ve Track Select Forward'ı açıklar.",
+  "takeaway": "V ile seç, A ile ses katmanını düzenle; Shift ile çoklu seçim, Track Select Forward ile sonraki öğeleri tek seferde seç.",
+  "terms": [
+   "Seçim aracı",
+   "V tuşu",
+   "A tuşu",
+   "Shift",
+   "Track Select"
+  ],
+  "questions": [
+   "Seçim aracı ne işe yarar?",
+   "Shift tuşuyla birden fazla öğeyi nasıl seçeriz?",
+   "Track Select Forward ne yapar?",
+   "A tuşu hangi işi yapar?",
+   "Seçim aracıyla birden fazla kliğin sırasını değiştirebilir misiniz?",
+   "A tuşuyla hangi katmanları düzenleyebilirsiniz?"
+  ]
+ },
+ {
+  "id": "xx-05",
+  "video_id": "xxgp8PPknS4",
+  "start": 1610.0,
+  "end": 1690.0,
+  "topic": "kurgu",
+  "title": "Rate Stretch ile hızlandırma/yavaşlatma",
+  "caption": "Rate Stretch ile videoyu %44 yavaşlattığını, hızlandırma ve Razor Tool ile kesip silmeyi gösterir.",
+  "takeaway": "R ile Rate Stretch'i açıp videoyu yavaşlatabilir veya hızlandırabilirsin; Razor Tool ile kesip delete ile silersin.",
+  "terms": [
+   "Rate Stretch",
+   "Yavaşlatma",
+   "Hızlandırma",
+   "Razor Tool",
+   "Değişken hız"
+  ],
+  "questions": [
+   "Rate Stretch tool ne yapar?",
+   "Videoyu %44 yavaşlatmak için ne yaparız?",
+   "Razor Tool ile kesip silmek nasıl çalışır?",
+   "Hızlandırmak için ne yaparım?",
+   "Rate Stretch ile videoyu hızlandırmak nasıl çalışır?",
+   "Yavaşlatılan klibin sesi nasıl değişir?"
+  ]
+ }
+]

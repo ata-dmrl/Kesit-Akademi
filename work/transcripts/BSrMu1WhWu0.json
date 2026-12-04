@@ -1,0 +1,2662 @@
+[
+ {
+  "start": 0.08,
+  "end": 4.92,
+  "text": "Eğer 2025 yılında kurgu öğrenmek"
+ },
+ {
+  "start": 2.48,
+  "end": 7.6,
+  "text": "istiyorsan takip et Herkese merhabalar"
+ },
+ {
+  "start": 4.92,
+  "end": 10.08,
+  "text": "2025 yılı için yepyeni bir eğitim"
+ },
+ {
+  "start": 7.6,
+  "end": 12.559,
+  "text": "serisine başlıyoruz Premiere Pro After"
+ },
+ {
+  "start": 10.08,
+  "end": 14.839,
+  "text": "Effects gibi Adobe programları başta"
+ },
+ {
+  "start": 12.559,
+  "end": 17.24,
+  "text": "olmak üzere kurgu video çekim"
+ },
+ {
+  "start": 14.839,
+  "end": 19.84,
+  "text": "konularında eğitim ve bilgi videoları"
+ },
+ {
+  "start": 17.24,
+  "end": 22.16,
+  "text": "gelecek bugün Premier Pro ile ilgili"
+ },
+ {
+  "start": 19.84,
+  "end": 24.72,
+  "text": "giriş seviyesindeki dersimize geçelim"
+ },
+ {
+  "start": 22.16,
+  "end": 27.599,
+  "text": "Öncelikle Premiere Pro nedir bir kurgu"
+ },
+ {
+  "start": 24.72,
+  "end": 30.119,
+  "text": "programıdır niçin kullanılır profesyonel"
+ },
+ {
+  "start": 27.599,
+  "end": 32.48,
+  "text": "anlamda medyada en çok kullanılan"
+ },
+ {
+  "start": 30.119,
+  "end": 34.92,
+  "text": "yazılımlardan bir tanesidir videoları"
+ },
+ {
+  "start": 32.48,
+  "end": 37.32,
+  "text": "editlemek kurgulamak yayına hazırlamak"
+ },
+ {
+  "start": 34.92,
+  "end": 39.48,
+  "text": "için kullandığımız bir edit programıdır"
+ },
+ {
+  "start": 37.32,
+  "end": 41.68,
+  "text": "hızlıca uygulamaya geçelim uygulama"
+ },
+ {
+  "start": 39.48,
+  "end": 43.84,
+  "text": "esnasında bazı şeyleri öğrenelim Çünkü"
+ },
+ {
+  "start": 41.68,
+  "end": 47.0,
+  "text": "uygulama çok daha kalıcı oluyor Evet"
+ },
+ {
+  "start": 43.84,
+  "end": 49.879,
+  "text": "Premier imizi açalım Evet arkadaşlar ilk"
+ },
+ {
+  "start": 47.0,
+  "end": 52.28,
+  "text": "açılışta bizi böyle bir ekran karşılıyor"
+ },
+ {
+  "start": 49.879,
+  "end": 54.64,
+  "text": "bu ekranda daha önceki oluşturduğumuz"
+ },
+ {
+  "start": 52.28,
+  "end": 56.8,
+  "text": "projeler gözüküyor buradan yeni proje"
+ },
+ {
+  "start": 54.64,
+  "end": 58.8,
+  "text": "oluştur diyebiliyoruz veya daha önceki"
+ },
+ {
+  "start": 56.8,
+  "end": 61.12,
+  "text": "bir proje varsa buradan Open Project"
+ },
+ {
+  "start": 58.8,
+  "end": 64.239,
+  "text": "dediğimizde bize daha önceki projeleri"
+ },
+ {
+  "start": 61.12,
+  "end": 66.56,
+  "text": "açmamızı sağlıyor Öncelikle New Project"
+ },
+ {
+  "start": 64.239,
+  "end": 69.28,
+  "text": "diyelim ve yeni bir proje oluşturmasını"
+ },
+ {
+  "start": 66.56,
+  "end": 71.32,
+  "text": "söyleyelim bizi yeni bir proje açmak"
+ },
+ {
+  "start": 69.28,
+  "end": 73.759,
+  "text": "için böyle bir ekran karşıladı burada"
+ },
+ {
+  "start": 71.32,
+  "end": 78.56,
+  "text": "projemizin ismini"
+ },
+ {
+  "start": 73.759,
+  "end": 81.36,
+  "text": "girebiliriz buraya hemen Premier ders 1"
+ },
+ {
+  "start": 78.56,
+  "end": 84.079,
+  "text": "diyelim Ondan sonra burada lokasyon"
+ },
+ {
+  "start": 81.36,
+  "end": 86.24,
+  "text": "bölümü var burada projemizi nereye kayt"
+ },
+ {
+  "start": 84.079,
+  "end": 87.88,
+  "text": "edeceğimizi seçmemizi istiyor seçme"
+ },
+ {
+  "start": 86.24,
+  "end": 89.92,
+  "text": "edebilirsiniz Şimdi hızlı hızlı"
+ },
+ {
+  "start": 87.88,
+  "end": 92.52,
+  "text": "geçeceğim Çok fazla detaya girmeye"
+ },
+ {
+  "start": 89.92,
+  "end": 95.0,
+  "text": "diyeceğim amacımız burada ilk etapta bir"
+ },
+ {
+  "start": 92.52,
+  "end": 97.399,
+  "text": "arayüzü görmek kısa bir kat işlemi"
+ },
+ {
+  "start": 95.0,
+  "end": 99.439,
+  "text": "yapmak ve render almak işimizi görmek"
+ },
+ {
+  "start": 97.399,
+  "end": 101.56,
+  "text": "hızlı bir şekilde bir görmüş olalım"
+ },
+ {
+  "start": 99.439,
+  "end": 103.92,
+  "text": "burada projemizin adını girdik burada"
+ },
+ {
+  "start": 101.56,
+  "end": 106.64,
+  "text": "nereye kaydedeceğim seçebiliriz Burada"
+ },
+ {
+  "start": 103.92,
+  "end": 109.759,
+  "text": "da template denilen kısımda da hazır"
+ },
+ {
+  "start": 106.64,
+  "end": 112.159,
+  "text": "şablonlar seçebiliriz ama biz create"
+ },
+ {
+  "start": 109.759,
+  "end": 114.64,
+  "text": "diyelim seçmeyin bir template create"
+ },
+ {
+  "start": 112.159,
+  "end": 117.079,
+  "text": "diyelim ve projemizi oluşturalım şu an"
+ },
+ {
+  "start": 114.64,
+  "end": 119.119,
+  "text": "projemiz oluşuyor Burada da örnek"
+ },
+ {
+  "start": 117.079,
+  "end": 121.0,
+  "text": "videolar bizi karşıladı deneme yapmak"
+ },
+ {
+  "start": 119.119,
+  "end": 123.52,
+  "text": "istiyorsanız bu buradaki örnek videoları"
+ },
+ {
+  "start": 121.0,
+  "end": 125.799,
+  "text": "tıklayıp import dediğinizde projeniz bu"
+ },
+ {
+  "start": 123.52,
+  "end": 128.319,
+  "text": "videolarla beraber oluşacaktır buraya"
+ },
+ {
+  "start": 125.799,
+  "end": 130.56,
+  "text": "geldiğimizde import ayarlarını görüyoruz"
+ },
+ {
+  "start": 128.319,
+  "end": 133.04,
+  "text": "bunları Şimdilik geçelim ilerleyen"
+ },
+ {
+  "start": 130.56,
+  "end": 136.2,
+  "text": "videolarda daha detaylı olarak inceleriz"
+ },
+ {
+  "start": 133.04,
+  "end": 139.239,
+  "text": "Şimdi biz bu bölümü komple geç diyoruz"
+ },
+ {
+  "start": 136.2,
+  "end": 141.68,
+  "text": "ve bizi böyle bomboş bir sayfa karşıladı"
+ },
+ {
+  "start": 139.239,
+  "end": 143.879,
+  "text": "Şimdi biz burada bir sekans oluşturmamız"
+ },
+ {
+  "start": 141.68,
+  "end": 146.08,
+  "text": "gerekiyor Öncelikle file menüsüne"
+ },
+ {
+  "start": 143.879,
+  "end": 147.92,
+  "text": "geliyoruz New diyoruz ve sekans"
+ },
+ {
+  "start": 146.08,
+  "end": 149.959,
+  "text": "sekmesine tıklıyoruz gördüğünüz gibi"
+ },
+ {
+  "start": 147.92,
+  "end": 151.879,
+  "text": "burada kısa yolu da gözüküyor yanında"
+ },
+ {
+  "start": 149.959,
+  "end": 153.879,
+  "text": "bunu İsterseniz bu şekilde file'"
+ },
+ {
+  "start": 151.879,
+  "end": 156.56,
+  "text": "tıklayıp New deyip buradan sekansa"
+ },
+ {
+  "start": 153.879,
+  "end": 158.08,
+  "text": "tıklayabilirsiniz isterseniz kısa yolunu"
+ },
+ {
+  "start": 156.56,
+  "end": 160.72,
+  "text": "tıklayarak Ben şu an kısa yola"
+ },
+ {
+  "start": 158.08,
+  "end": 162.8,
+  "text": "tıklıyorum yeni bir sekans oluşturuyoruz"
+ },
+ {
+  "start": 160.72,
+  "end": 165.04,
+  "text": "evet bizi burada sekans özellikleri"
+ },
+ {
+  "start": 162.8,
+  "end": 168.519,
+  "text": "burada hazır şablonlar geldi hemen hazır"
+ },
+ {
+  "start": 165.04,
+  "end": 170.64,
+  "text": "presetler geldi Biz bu presetler dışında"
+ },
+ {
+  "start": 168.519,
+  "end": 172.64,
+  "text": "özel bir ayar oluşturmak istiyoruz o"
+ },
+ {
+  "start": 170.64,
+  "end": 174.76,
+  "text": "yüzden settings kısmına geliyorum"
+ },
+ {
+  "start": 172.64,
+  "end": 177.4,
+  "text": "buradan videomuzun frame size'"
+ },
+ {
+  "start": 174.76,
+  "end": 180.76,
+  "text": "ayarlayabiliriz mesela 1920'ye 1080"
+ },
+ {
+  "start": 177.4,
+  "end": 183.36,
+  "text": "seçili Ben de bu şekilde olsun istiyorum"
+ },
+ {
+  "start": 180.76,
+  "end": 185.84,
+  "text": "burada kare sayımız var Biz Time Base"
+ },
+ {
+  "start": 183.36,
+  "end": 188.56,
+  "text": "imizi 25 kare olarak ayarlayalım"
+ },
+ {
+  "start": 185.84,
+  "end": 191.04,
+  "text": "Sonrasında da burada sesle ilgili bir"
+ },
+ {
+  "start": 188.56,
+  "end": 193.519,
+  "text": "bölüm var bunu geçelim dokunmuyoruz"
+ },
+ {
+  "start": 191.04,
+  "end": 197.239,
+  "text": "dokunmuyoruz şuradan sekans mıza isim de"
+ },
+ {
+  "start": 193.519,
+  "end": 200.04,
+  "text": "verebiliriz Ben Premier ders 1 olarak"
+ },
+ {
+  "start": 197.239,
+  "end": 202.4,
+  "text": "sekans mıza bir isim vereyim ve Okey"
+ },
+ {
+  "start": 200.04,
+  "end": 204.959,
+  "text": "dediğimde bize istenilen özelliklerde"
+ },
+ {
+  "start": 202.4,
+  "end": 207.4,
+  "text": "sekans mızı oluşturdu Şimdi şöyle kısaca"
+ },
+ {
+  "start": 204.959,
+  "end": 209.239,
+  "text": "bir göz atarsak burada bizi bir timeline"
+ },
+ {
+  "start": 207.4,
+  "end": 212.239,
+  "text": "bölümü karşılıyor burada bir video"
+ },
+ {
+  "start": 209.239,
+  "end": 214.84,
+  "text": "kanalı video 1 video 2 video 3 kanalı"
+ },
+ {
+  "start": 212.239,
+  "end": 217.2,
+  "text": "burada audio ses kanalları audio 1 audio"
+ },
+ {
+  "start": 214.84,
+  "end": 219.319,
+  "text": "2 audio 3 gidiyor Burada bir Project"
+ },
+ {
+  "start": 217.2,
+  "end": 221.36,
+  "text": "kısmı var burada video editie"
+ },
+ {
+  "start": 219.319,
+  "end": 223.72,
+  "text": "kullanacağımız görselleri buraya"
+ },
+ {
+  "start": 221.36,
+  "end": 226.239,
+  "text": "aktaracağız hemen projemize biz"
+ },
+ {
+  "start": 223.72,
+  "end": 228.48,
+  "text": "videomuzu ekleyelim yani böyle tek tek"
+ },
+ {
+  "start": 226.239,
+  "end": 230.56,
+  "text": "size şurada şu var burada bu var işte"
+ },
+ {
+  "start": 228.48,
+  "end": 233.04,
+  "text": "buraya faya tıklayınca şuraya gelirsiniz"
+ },
+ {
+  "start": 230.56,
+  "end": 235.959,
+  "text": "edit şunu yapabilirsiniz sekansta şunu"
+ },
+ {
+  "start": 233.04,
+  "end": 238.12,
+  "text": "böyle tek tek anlatmam bir manası yok"
+ },
+ {
+  "start": 235.959,
+  "end": 240.04,
+  "text": "aklınızda da kalmaz en güzel yol"
+ },
+ {
+  "start": 238.12,
+  "end": 242.72,
+  "text": "uygulayarak deneyerek"
+ },
+ {
+  "start": 240.04,
+  "end": 244.799,
+  "text": "görmek en öğretici yol budur Biz direkt"
+ },
+ {
+  "start": 242.72,
+  "end": 246.76,
+  "text": "işimize geçelim yapmak istediğimiz şey"
+ },
+ {
+  "start": 244.799,
+  "end": 249.28,
+  "text": "şu elimizde videolar var biz bu"
+ },
+ {
+  "start": 246.76,
+  "end": 251.319,
+  "text": "videoları uygun yerlerinden kesip art"
+ },
+ {
+  "start": 249.28,
+  "end": 253.519,
+  "text": "arda koyup altına da bir tane müzik"
+ },
+ {
+  "start": 251.319,
+  "end": 255.2,
+  "text": "koyup renderleme istiyoruz yani export"
+ },
+ {
+  "start": 253.519,
+  "end": 256.919,
+  "text": "almak istiyoruz ve hemen işimize"
+ },
+ {
+  "start": 255.2,
+  "end": 259.56,
+  "text": "başlayalım ne yapmamız gerekiyor"
+ },
+ {
+  "start": 256.919,
+  "end": 261.639,
+  "text": "Öncelikle videoları Premiere aktarmamız"
+ },
+ {
+  "start": 259.56,
+  "end": 264.08,
+  "text": "gerekiyor nasıl yapabiliriz arkadaşlar"
+ },
+ {
+  "start": 261.639,
+  "end": 266.0,
+  "text": "şunu unutmayın her zaman Adobe Premier"
+ },
+ {
+  "start": 264.08,
+  "end": 268.56,
+  "text": "pro'da After effects'te ya adobe'nin"
+ },
+ {
+  "start": 266.0,
+  "end": 270.88,
+  "text": "bütün programlarında bir değil birden"
+ },
+ {
+  "start": 268.56,
+  "end": 272.56,
+  "text": "fazla yol vard yani aynı işi Birinci"
+ },
+ {
+  "start": 270.88,
+  "end": 274.12,
+  "text": "yöntemi tercih ederek de yapabilirsiniz"
+ },
+ {
+  "start": 272.56,
+  "end": 276.08,
+  "text": "ikinci yöntemi tercih ederek de"
+ },
+ {
+  "start": 274.12,
+  "end": 278.24,
+  "text": "yapabilirsiniz bir iş yapmanın tek bir"
+ },
+ {
+  "start": 276.08,
+  "end": 280.68,
+  "text": "yolu yoktur Her zaman birden fazla yolu"
+ },
+ {
+  "start": 278.24,
+  "end": 282.68,
+  "text": "vardır Siz hangisi işinize geliyorsa"
+ },
+ {
+  "start": 280.68,
+  "end": 285.0,
+  "text": "hangisi kolayınıza geliyorsa onu"
+ },
+ {
+  "start": 282.68,
+  "end": 287.16,
+  "text": "seçmelisiniz mesela videoları import"
+ },
+ {
+  "start": 285.0,
+  "end": 289.88,
+  "text": "ederken birinci yöntem sürükleyerek"
+ },
+ {
+  "start": 287.16,
+  "end": 292.919,
+  "text": "bırakmaktır Örnek vermek gerekirse bir"
+ },
+ {
+  "start": 289.88,
+  "end": 295.24,
+  "text": "tane videoyu aldım ve timeline"
+ },
+ {
+  "start": 292.919,
+  "end": 298.16,
+  "text": "sürükleyip bıraktım Tabii burada bir"
+ },
+ {
+  "start": 295.24,
+  "end": 300.639,
+  "text": "uyarı çıktı karşımıza diyor ki bu klip"
+ },
+ {
+  "start": 298.16,
+  "end": 303.8,
+  "text": "oluşturduğun sekansı ayarlarıyla"
+ },
+ {
+  "start": 300.639,
+  "end": 305.84,
+  "text": "eşleşmiyor sekans ayarlarınızı klibin"
+ },
+ {
+  "start": 303.8,
+  "end": 308.199,
+  "text": "ile değiştirmek ister misiniz diyor"
+ },
+ {
+  "start": 305.84,
+  "end": 311.32,
+  "text": "şimdi bakın Burası Önemli bir detay bunu"
+ },
+ {
+  "start": 308.199,
+  "end": 314.16,
+  "text": "öğrenmemiz lazım eğer biz change sekans"
+ },
+ {
+  "start": 311.32,
+  "end": 316.56,
+  "text": "settings dersek hatırlayın şimdi az önce"
+ },
+ {
+  "start": 314.16,
+  "end": 320.199,
+  "text": "sekans oluştururken ayarlarımızı nasıl"
+ },
+ {
+  "start": 316.56,
+  "end": 322.039,
+  "text": "yapmıştık 25 kare 1920 1080 full HD"
+ },
+ {
+  "start": 320.199,
+  "end": 324.8,
+  "text": "çözünürlükte olacak şekilde bir sekans"
+ },
+ {
+  "start": 322.039,
+  "end": 327.039,
+  "text": "oluşturmuştur biz Keep settings dersek"
+ },
+ {
+  "start": 324.8,
+  "end": 330.0,
+  "text": "ayarlarımızı Koru sekans ayarlarımızı"
+ },
+ {
+  "start": 327.039,
+  "end": 332.36,
+  "text": "Koru değiştirme demiş oluruz ama change"
+ },
+ {
+  "start": 330.0,
+  "end": 334.88,
+  "text": "sekans settings dersek sekans"
+ },
+ {
+  "start": 332.36,
+  "end": 337.039,
+  "text": "ayarlarımızı klibin özelliklerine göre"
+ },
+ {
+  "start": 334.88,
+  "end": 339.28,
+  "text": "değiştir demek olur yani Örnek vermek"
+ },
+ {
+  "start": 337.039,
+  "end": 342.199,
+  "text": "gerekirse hemen bilgi ver diyelim Bu Az"
+ },
+ {
+  "start": 339.28,
+  "end": 347.08,
+  "text": "önce attığım klibin bu klibin bakın"
+ },
+ {
+  "start": 342.199,
+  "end": 350.16,
+  "text": "nerede boyutlar Heh 3840 x 2160 Yani bu"
+ },
+ {
+  "start": 347.08,
+  "end": 353.039,
+  "text": "4K bir video arkadaşlar yani buna change"
+ },
+ {
+  "start": 350.16,
+  "end": 354.919,
+  "text": "seans settings dediğimizde videomuz 4K"
+ },
+ {
+  "start": 353.039,
+  "end": 358.12,
+  "text": "olduğu için otomatik olarak bizim"
+ },
+ {
+  "start": 354.919,
+  "end": 360.44,
+  "text": "sekansı da 4K ya çevirecek hemen"
+ },
+ {
+  "start": 358.12,
+  "end": 363.919,
+  "text": "uygulamalı olarak görelim dedik ve"
+ },
+ {
+  "start": 360.44,
+  "end": 367.199,
+  "text": "sekans Setting tıkladığımızda bakın"
+ },
+ {
+  "start": 363.919,
+  "end": 369.68,
+  "text": "frame size' mız 3840 2160 olarak"
+ },
+ {
+  "start": 367.199,
+  "end": 372.56,
+  "text": "değişmiş FPS değişmemiş Çünkü videomuzun"
+ },
+ {
+  "start": 369.68,
+  "end": 375.16,
+  "text": "fpsi de 25 kare ama diyelim ki 4K"
+ },
+ {
+  "start": 372.56,
+  "end": 377.12,
+  "text": "olmasını istemiyoruz 1920 1080 full HD"
+ },
+ {
+  "start": 375.16,
+  "end": 379.319,
+  "text": "çözünürlük bizim için yeterli şimdi"
+ },
+ {
+  "start": 377.12,
+  "end": 382.36,
+  "text": "videoyu tekrar atacağım videomuzu"
+ },
+ {
+  "start": 379.319,
+  "end": 384.599,
+  "text": "sürükledim tekrar bıraktım timeline ve"
+ },
+ {
+  "start": 382.36,
+  "end": 387.08,
+  "text": "aynı uyarı çıktı ve ben bu sefer"
+ },
+ {
+  "start": 384.599,
+  "end": 389.84,
+  "text": "ayarlarım değişmesini istemediğim için"
+ },
+ {
+  "start": 387.08,
+  "end": 391.84,
+  "text": "Keep extinct settings diyorum ve"
+ },
+ {
+  "start": 389.84,
+  "end": 393.479,
+  "text": "ayarlarım sabit kaldı Hemen kontrol"
+ },
+ {
+  "start": 391.84,
+  "end": 396.039,
+  "text": "edelim Evet bu arada değiştirmek"
+ },
+ {
+  "start": 393.479,
+  "end": 398.56,
+  "text": "isterseniz her zaman şuradan sekansa"
+ },
+ {
+  "start": 396.039,
+  "end": 400.68,
+  "text": "tıklayıp sekans ayarlarına gelip video"
+ },
+ {
+  "start": 398.56,
+  "end": 402.8,
+  "text": "frame size' istediğiniz ölçüye"
+ },
+ {
+  "start": 400.68,
+  "end": 404.639,
+  "text": "girebilirsiniz şimdilik bunu kapatalım"
+ },
+ {
+  "start": 402.8,
+  "end": 406.88,
+  "text": "fark ettiniz mi Şu an videoya biraz"
+ },
+ {
+  "start": 404.639,
+  "end": 408.96,
+  "text": "yakınlaşmış duruyor Normalde bu kadar"
+ },
+ {
+  "start": 406.88,
+  "end": 411.4,
+  "text": "yakın orijinal videoyu açalım mesela"
+ },
+ {
+  "start": 408.96,
+  "end": 413.639,
+  "text": "orijinal videomuz böyle şu an benim"
+ },
+ {
+  "start": 411.4,
+  "end": 417.0,
+  "text": "buraya bıraktığım video bu arada buradan"
+ },
+ {
+  "start": 413.639,
+  "end": 420.0,
+  "text": "E yakınlaşabilirim daha iyi görmek için"
+ },
+ {
+  "start": 417.0,
+  "end": 424.08,
+  "text": "daha yakın gözüküyor Niye Çünkü şöyle"
+ },
+ {
+  "start": 420.0,
+  "end": 426.639,
+  "text": "izah edeyim bizim projemiz 1920'ye 1080"
+ },
+ {
+  "start": 424.08,
+  "end": 429.4,
+  "text": "ama import ettiğimiz video 4K"
+ },
+ {
+  "start": 426.639,
+  "end": 431.879,
+  "text": "çözünürlükte Dolayısıyla bizim o 4K"
+ },
+ {
+  "start": 429.4,
+  "end": 434.039,
+  "text": "videoyu biraz böyle küçültüp ekranın"
+ },
+ {
+  "start": 431.879,
+  "end": 436.52,
+  "text": "içine sığdırmış gerekiyor hemen yeri"
+ },
+ {
+  "start": 434.039,
+  "end": 439.4,
+  "text": "gelmişken bunu da göstereyim burada e"
+ },
+ {
+  "start": 436.52,
+  "end": 442.639,
+  "text": "kontrol sekmesine gelip şu scale"
+ },
+ {
+  "start": 439.4,
+  "end": 445.12,
+  "text": "kısmından tutup videomuzu bakın şöyle"
+ },
+ {
+  "start": 442.639,
+  "end": 447.639,
+  "text": "tam çerçevenin içine oturacak şekilde"
+ },
+ {
+  "start": 445.12,
+  "end": 449.56,
+  "text": "küçültebiliriz şu an oturmuş oldu Az"
+ },
+ {
+  "start": 447.639,
+  "end": 451.84,
+  "text": "önce dediğim şeyi tekrar hatırlatmak is"
+ },
+ {
+  "start": 449.56,
+  "end": 454.08,
+  "text": "istiyorum Arkadaşlar her zaman bir değil"
+ },
+ {
+  "start": 451.84,
+  "end": 457.639,
+  "text": "birden fazla yol vardır bu yollardan bir"
+ },
+ {
+  "start": 454.08,
+  "end": 460.24,
+  "text": "tanesiydi veya hiç böyle uğraşmayı şöyle"
+ },
+ {
+  "start": 457.639,
+  "end": 462.639,
+  "text": "ctz ile yaptığım işi geri aldım klibimiz"
+ },
+ {
+  "start": 460.24,
+  "end": 465.759,
+  "text": "üzerine tıklayıp sağ tıklayıp şurada"
+ },
+ {
+  "start": 462.639,
+  "end": 467.919,
+  "text": "aşağıda fit the frame diye bir sekme var"
+ },
+ {
+  "start": 465.759,
+  "end": 470.599,
+  "text": "Ona tıkladığımızda da otomatik olarak"
+ },
+ {
+  "start": 467.919,
+  "end": 473.0,
+  "text": "bakın scale kısmı otomatik olarak en"
+ },
+ {
+  "start": 470.599,
+  "end": 474.96,
+  "text": "uygun pozisyona Döndü Bu da daha hızlı"
+ },
+ {
+  "start": 473.0,
+  "end": 477.4,
+  "text": "bir seçenek olarak aklınızda bulunsun"
+ },
+ {
+  "start": 474.96,
+  "end": 479.84,
+  "text": "şimdi videoyu import etme kısmına geri"
+ },
+ {
+  "start": 477.4,
+  "end": 482.199,
+  "text": "dönersek ilk başta sürükleyerek bırak"
+ },
+ {
+  "start": 479.84,
+  "end": 484.84,
+  "text": "ikinci seçeceğimiz klibi de farklı bir"
+ },
+ {
+  "start": 482.199,
+  "end": 487.08,
+  "text": "yöntemle import edelim burada Project"
+ },
+ {
+  "start": 484.84,
+  "end": 489.879,
+  "text": "kısmımız görüyoruz Project kısmımız da"
+ },
+ {
+  "start": 487.08,
+  "end": 492.12,
+  "text": "şu an oluşturduğumuz sekans Premier ders"
+ },
+ {
+  "start": 489.879,
+  "end": 494.96,
+  "text": "bir ve attığımız video Burada gözüküyor"
+ },
+ {
+  "start": 492.12,
+  "end": 498.0,
+  "text": "Project kısmının içerisine sağ tıklayıp"
+ },
+ {
+  "start": 494.96,
+  "end": 500.319,
+  "text": "import dediğimizde bize gözat penceresi"
+ },
+ {
+  "start": 498.0,
+  "end": 502.96,
+  "text": "açılacak ve biz buradan istediğimiz"
+ },
+ {
+  "start": 500.319,
+  "end": 506.039,
+  "text": "klasörü seçip istediğimiz görüntüyü"
+ },
+ {
+  "start": 502.96,
+  "end": 508.36,
+  "text": "buraya ekleyebileceğim E tabii bu buraya"
+ },
+ {
+  "start": 506.039,
+  "end": 511.28,
+  "text": "geldi bu arada timeline gelmedi biz bunu"
+ },
+ {
+  "start": 508.36,
+  "end": 514.279,
+  "text": "sonradan tekrar alıp timeline böyle"
+ },
+ {
+  "start": 511.28,
+  "end": 517.56,
+  "text": "atacağız E tabii Bakın bu da 4K olduğu"
+ },
+ {
+  "start": 514.279,
+  "end": 520.399,
+  "text": "için bunu da sağ tıklayıp hemen fit to"
+ },
+ {
+  "start": 517.56,
+  "end": 523.76,
+  "text": "frame yaparak ekrana sığdır tım bir"
+ },
+ {
+  "start": 520.399,
+  "end": 526.56,
+  "text": "başka video ekleme yöntemimiz de file"
+ },
+ {
+  "start": 523.76,
+  "end": 529.0,
+  "text": "buradan importa tıklamak ki bu da bize"
+ },
+ {
+  "start": 526.56,
+  "end": 530.959,
+  "text": "Yine aynı pencereyi açtı ya da en tercih"
+ },
+ {
+  "start": 529.0,
+  "end": 532.72,
+  "text": "edilen size önereceğim kısa yol"
+ },
+ {
+  "start": 530.959,
+  "end": 534.92,
+  "text": "kullanmak bu programda kısa yolları"
+ },
+ {
+  "start": 532.72,
+  "end": 536.92,
+  "text": "kullanmak size oldukça hızlandırır O"
+ },
+ {
+  "start": 534.92,
+  "end": 539.079,
+  "text": "yüzden kısa yolları öğrenmeye bakın"
+ },
+ {
+  "start": 536.92,
+  "end": 541.24,
+  "text": "derim Mesela biz burada da kısa yolumuzu"
+ },
+ {
+  "start": 539.079,
+  "end": 543.279,
+  "text": "hemen kullanalım neymiş kısa yolu bakın"
+ },
+ {
+  "start": 541.24,
+  "end": 547.24,
+  "text": "Şuraya tıkladığımızda da gözüküyordu"
+ },
+ {
+  "start": 543.279,
+  "end": 549.56,
+  "text": "importune burada comand ve i tuşu"
+ },
+ {
+  "start": 547.24,
+  "end": 553.079,
+  "text": "gözüküyor aynı şekilde bu windows'da da"
+ },
+ {
+  "start": 549.56,
+  "end": 556.68,
+  "text": "ctl ı biz Command ıya"
+ },
+ {
+  "start": 553.079,
+  "end": 559.839,
+  "text": "tıkladıkça Biz buradan bütün videoları"
+ },
+ {
+  "start": 556.68,
+  "end": 562.16,
+  "text": "seçip hepsini bir import edelim Evet bu"
+ },
+ {
+  "start": 559.839,
+  "end": 563.959,
+  "text": "videoların Hepsi buraya geldi çok uzun"
+ },
+ {
+  "start": 562.16,
+  "end": 565.839,
+  "text": "bir video da olsun istemiyorum ama"
+ },
+ {
+  "start": 563.959,
+  "end": 567.72,
+  "text": "uygulama esnasında bakın Ne kadar çok"
+ },
+ {
+  "start": 565.839,
+  "end": 570.2,
+  "text": "şey karşımıza çıktı Bunların hepsini"
+ },
+ {
+  "start": 567.72,
+  "end": 572.44,
+  "text": "öğrenmemiz bizim için Fayda çok fazla"
+ },
+ {
+  "start": 570.2,
+  "end": 574.68,
+  "text": "detaya boğmadan Ben hızlı hızlı"
+ },
+ {
+  "start": 572.44,
+  "end": 576.279,
+  "text": "videolarımızı kurgulamak istiyorum Evet"
+ },
+ {
+  "start": 574.68,
+  "end": 578.519,
+  "text": "niyetimiz neydi tekrar hatırlayalım"
+ },
+ {
+  "start": 576.279,
+  "end": 580.72,
+  "text": "elimizde videolar var biz bu videoları"
+ },
+ {
+  "start": 578.519,
+  "end": 582.88,
+  "text": "uygun şekilde kesip art arda koyup"
+ },
+ {
+  "start": 580.72,
+  "end": 585.36,
+  "text": "altına bir tane müzik koyup çıktı almak"
+ },
+ {
+  "start": 582.88,
+  "end": 586.88,
+  "text": "render almak Bu arada bu pencereler Eğer"
+ },
+ {
+  "start": 585.36,
+  "end": 588.36,
+  "text": "size küçük geliyorsa bunları böyle"
+ },
+ {
+  "start": 586.88,
+  "end": 590.0,
+  "text": "istediğiniz gibi büyütüp"
+ },
+ {
+  "start": 588.36,
+  "end": 591.44,
+  "text": "küçültebilirsiniz yer"
+ },
+ {
+  "start": 590.0,
+  "end": 592.88,
+  "text": "değiştirebilirsiniz buraları"
+ },
+ {
+  "start": 591.44,
+  "end": 595.44,
+  "text": "açabilirsiniz pencereleri"
+ },
+ {
+  "start": 592.88,
+  "end": 597.8,
+  "text": "düzenleyebilirsiniz veya atıyorum"
+ },
+ {
+  "start": 595.44,
+  "end": 599.68,
+  "text": "işinize yaramayacağını düşündüğünüz bir"
+ },
+ {
+  "start": 597.8,
+  "end": 602.079,
+  "text": "mesela medy data ben bunu burada"
+ },
+ {
+  "start": 599.68,
+  "end": 605.0,
+  "text": "kullanmıyorum sağ tıklayıp Close panel"
+ },
+ {
+  "start": 602.079,
+  "end": 608.32,
+  "text": "deyip bunu kapatabilirsiniz sonra açmak"
+ },
+ {
+  "start": 605.0,
+  "end": 610.32,
+  "text": "istediğinizde de Windows'a Gelip buradan"
+ },
+ {
+  "start": 608.32,
+  "end": 612.6,
+  "text": "açabilirsiniz nerede bakın Burada hemen"
+ },
+ {
+  "start": 610.32,
+  "end": 614.839,
+  "text": "geri geldi Şimdi arkadaşlar elimizde"
+ },
+ {
+  "start": 612.6,
+  "end": 617.2,
+  "text": "burada videolar var Ben şimdi buradaki"
+ },
+ {
+  "start": 614.839,
+  "end": 619.12,
+  "text": "videolardan bir seçim yapacağım Mesela"
+ },
+ {
+  "start": 617.2,
+  "end": 621.079,
+  "text": "şöyle güzel bir video var Bakın bu"
+ },
+ {
+  "start": 619.12,
+  "end": 623.12,
+  "text": "tıkladığımız videonun ön izlemesi buraya"
+ },
+ {
+  "start": 621.079,
+  "end": 625.32,
+  "text": "açıldı ama ben bunu sürükleyip buraya"
+ },
+ {
+  "start": 623.12,
+  "end": 627.92,
+  "text": "attığımda bakın Burası bizim artık"
+ },
+ {
+  "start": 625.32,
+  "end": 629.56,
+  "text": "timeline yani esas ana kısım Burası"
+ },
+ {
+  "start": 627.92,
+  "end": 631.519,
+  "text": "Şimdi biz birinci etapta da"
+ },
+ {
+  "start": 629.56,
+  "end": 633.72,
+  "text": "videolarımızı seçip arka arkaya"
+ },
+ {
+  "start": 631.519,
+  "end": 635.76,
+  "text": "koyacağız biz bu videoları seçme işini"
+ },
+ {
+  "start": 633.72,
+  "end": 639.04,
+  "text": "bu Project kısmından tek tek tıklayıp"
+ },
+ {
+  "start": 635.76,
+  "end": 641.2,
+  "text": "Hım bunu mu seçsem Hım bunu mu seçsem"
+ },
+ {
+  "start": 639.04,
+  "end": 643.839,
+  "text": "Yoksa bunu mu seçsem diyerek a bunu"
+ },
+ {
+  "start": 641.2,
+  "end": 645.88,
+  "text": "seçeyim bunu atayım Ondan sonra bakayım"
+ },
+ {
+  "start": 643.839,
+  "end": 647.76,
+  "text": "Başka ne varmış Hım Bu da güzel Bunu da"
+ },
+ {
+  "start": 645.88,
+  "end": 650.68,
+  "text": "alayım bunu da atayım diyerek de"
+ },
+ {
+  "start": 647.76,
+  "end": 652.6,
+  "text": "yapabiliriz veya ben bunların ctl ile"
+ },
+ {
+  "start": 650.68,
+  "end": 654.8,
+  "text": "hepsini seçtim sürükledim hepsini"
+ },
+ {
+  "start": 652.6,
+  "end": 657.16,
+  "text": "timeline bıraktım Şimdi ben bunları"
+ },
+ {
+  "start": 654.8,
+  "end": 659.48,
+  "text": "Buradan da tek tek izleyip Mesela bu"
+ },
+ {
+  "start": 657.16,
+  "end": 661.519,
+  "text": "görüntüyü sevmedim Bunu buradan sil"
+ },
+ {
+  "start": 659.48,
+  "end": 662.959,
+  "text": "Burada da bu ayıklama Hani kullanacağım"
+ },
+ {
+  "start": 661.519,
+  "end": 664.72,
+  "text": "ve kullanmayacağım görüntülerin"
+ },
+ {
+  "start": 662.959,
+  "end": 666.32,
+  "text": "ayıklamasını Burada da yapabilirim O"
+ },
+ {
+  "start": 664.72,
+  "end": 669.48,
+  "text": "artık size kalmış her yiğin yoğurt"
+ },
+ {
+  "start": 666.32,
+  "end": 671.639,
+  "text": "yiyişi farklı Şimdi biz hızlıca şuradan"
+ },
+ {
+  "start": 669.48,
+  "end": 673.079,
+  "text": "videolara bakalım bu video güzel bunu"
+ },
+ {
+  "start": 671.639,
+  "end": 675.12,
+  "text": "buradan videoyu sürükle bırak"
+ },
+ {
+  "start": 673.079,
+  "end": 676.839,
+  "text": "dediğimizde de bu şekilde de atabilirsin"
+ },
+ {
+  "start": 675.12,
+  "end": 678.72,
+  "text": "sıradaki videoya bakalım bu da güzel"
+ },
+ {
+  "start": 676.839,
+  "end": 680.68,
+  "text": "böyle koşan bir adam bunu da böyle"
+ },
+ {
+  "start": 678.72,
+  "end": 682.76,
+  "text": "sürükleyip atalım bakın buradan tutup"
+ },
+ {
+  "start": 680.68,
+  "end": 684.839,
+  "text": "sürükleyip atabiliyorum gördüğünüz gibi"
+ },
+ {
+  "start": 682.76,
+  "end": 687.279,
+  "text": "böyle de bir video var ve uzun bir video"
+ },
+ {
+  "start": 684.839,
+  "end": 689.279,
+  "text": "tamamını almak istemiyorum O yüzden bu"
+ },
+ {
+  "start": 687.279,
+  "end": 692.16,
+  "text": "aşamada şöyle bir şey yapabilirim bu"
+ },
+ {
+  "start": 689.279,
+  "end": 694.399,
+  "text": "buradan şuna tıklarım ve gözükmesini"
+ },
+ {
+  "start": 692.16,
+  "end": 696.32,
+  "text": "istediğim yer buna tıklarım ben sadece"
+ },
+ {
+  "start": 694.399,
+  "end": 699.36,
+  "text": "videonun bu kısmını almak istiyorum ve"
+ },
+ {
+  "start": 696.32,
+  "end": 699.36,
+  "text": "buradan videoyu"
+ },
+ {
+  "start": 700.56,
+  "end": 706.24,
+  "text": "sürüklediğini de isterseniz bunu"
+ },
+ {
+  "start": 703.6,
+  "end": 708.959,
+  "text": "kullanabilirsiniz veya alta basılıyken"
+ },
+ {
+  "start": 706.24,
+  "end": 711.399,
+  "text": "Mouse tekerleği ile ileri geri yaparak"
+ },
+ {
+  "start": 708.959,
+  "end": 713.56,
+  "text": "yakınlaşıp uzaklaşabilir bakın buraya"
+ },
+ {
+  "start": 711.399,
+  "end": 715.8,
+  "text": "geldi videom Evet bu bir seçenek"
+ },
+ {
+  "start": 713.56,
+  "end": 717.839,
+  "text": "videolarımıza hızlıca bir Bakalım burada"
+ },
+ {
+  "start": 715.8,
+  "end": 720.68,
+  "text": "da bir video var Bu da güzel Bunu da"
+ },
+ {
+  "start": 717.839,
+  "end": 723.279,
+  "text": "mesela alayım ondan sonra bu güzel bunu"
+ },
+ {
+  "start": 720.68,
+  "end": 725.839,
+  "text": "komple alayım bunu alayım mesela bunu"
+ },
+ {
+  "start": 723.279,
+  "end": 727.639,
+  "text": "alayım koş Bunu almayayım mesela bakın"
+ },
+ {
+  "start": 725.839,
+  "end": 729.399,
+  "text": "böyle böyle koyuyorum şu an alıyorum"
+ },
+ {
+  "start": 727.639,
+  "end": 732.92,
+  "text": "koyuyorum bunu"
+ },
+ {
+  "start": 729.399,
+  "end": 735.279,
+  "text": "alayım mesela böyle bir koşma videosu"
+ },
+ {
+  "start": 732.92,
+  "end": 738.04,
+  "text": "var Hadi bunu almayayım şu neymiş ha bir"
+ },
+ {
+  "start": 735.279,
+  "end": 740.519,
+  "text": "tane de bu Bunu da alayım e"
+ },
+ {
+  "start": 738.04,
+  "end": 743.16,
+  "text": "videolarımızı seçtik şimdi bunları"
+ },
+ {
+  "start": 740.519,
+  "end": 745.92,
+  "text": "bazıları 4K olduğu için bakın yakın"
+ },
+ {
+  "start": 743.16,
+  "end": 747.88,
+  "text": "oluyorlar e yakın olup olmadığını şöyle"
+ },
+ {
+  "start": 745.92,
+  "end": 750.76,
+  "text": "anlayabiliriz efekt kontrole Gelip"
+ },
+ {
+  "start": 747.88,
+  "end": 752.48,
+  "text": "buradan scale le oynadığımızda 4K olup"
+ },
+ {
+  "start": 750.76,
+  "end": 754.24,
+  "text": "olmadığını şimdi ben bu videonun"
+ },
+ {
+  "start": 752.48,
+  "end": 755.959,
+  "text": "orijinalini bildiğim için burada"
+ },
+ {
+  "start": 754.24,
+  "end": 758.44,
+  "text": "yakınlaştırılmış bir şekilde görüyorum"
+ },
+ {
+  "start": 755.959,
+  "end": 760.36,
+  "text": "videoyu Bu arada şu properties kısmını"
+ },
+ {
+  "start": 758.44,
+  "end": 763.16,
+  "text": "kapatmak istiyorum şu ekranı biraz daha"
+ },
+ {
+  "start": 760.36,
+  "end": 766.24,
+  "text": "geniş görmek istiyorum şöyle kendimce"
+ },
+ {
+  "start": 763.16,
+  "end": 768.8,
+  "text": "bir ayarlama"
+ },
+ {
+  "start": 766.24,
+  "end": 770.399,
+  "text": "gerçekleştireceğim Hatta aynı şekilde"
+ },
+ {
+  "start": 768.8,
+  "end": 772.639,
+  "text": "şimdi bu videonun orijinalini bildiğim"
+ },
+ {
+  "start": 770.399,
+  "end": 775.32,
+  "text": "için şu an daha da yakın gözüküyor çünkü"
+ },
+ {
+  "start": 772.639,
+  "end": 777.32,
+  "text": "bu video 4K Bu arada emin değilseniz ve"
+ },
+ {
+  "start": 775.32,
+  "end": 779.44,
+  "text": "videonun özelliklerini ya dönüp de"
+ },
+ {
+  "start": 777.32,
+  "end": 782.12,
+  "text": "şuradan bakmak istemiyorsanız direkt"
+ },
+ {
+  "start": 779.44,
+  "end": 783.959,
+  "text": "Premier içerisinden de şurada info diye"
+ },
+ {
+  "start": 782.12,
+  "end": 786.36,
+  "text": "bir kısım var tıkladığınızda klibin"
+ },
+ {
+  "start": 783.959,
+  "end": 789.279,
+  "text": "özellikleri burada gözüküyor Bakın bu 4K"
+ },
+ {
+  "start": 786.36,
+  "end": 791.639,
+  "text": "bir video 25 kare 4K başka bir klibe"
+ },
+ {
+  "start": 789.279,
+  "end": 794.199,
+  "text": "tıklayalım Evet o da 4K bu videoların"
+ },
+ {
+  "start": 791.639,
+  "end": 797.32,
+  "text": "hepsi 4K ymış Arkadaşlar bu bu mesela bu"
+ },
+ {
+  "start": 794.199,
+  "end": 799.8,
+  "text": "klip 1920e 1080p full HD çözünürlükte"
+ },
+ {
+  "start": 797.32,
+  "end": 802.68,
+  "text": "gözüküyor şimdi bu 4K videoları karışık"
+ },
+ {
+  "start": 799.8,
+  "end": 805.24,
+  "text": "gördüğünüz gibi 1080 de var 4K da var"
+ },
+ {
+  "start": 802.68,
+  "end": 807.959,
+  "text": "mesela Toplamda 10 tane videomuz var"
+ },
+ {
+  "start": 805.24,
+  "end": 810.079,
+  "text": "burada ama Ben bunların hepsini 1080"
+ },
+ {
+  "start": 807.959,
+  "end": 812.0,
+  "text": "projemin içerisine Entegre olmasını"
+ },
+ {
+  "start": 810.079,
+  "end": 814.24,
+  "text": "istiyorum ekranı tam bir şekilde"
+ },
+ {
+  "start": 812.0,
+  "end": 817.079,
+  "text": "doldurmasını istiyorum Bunun için yapmam"
+ },
+ {
+  "start": 814.24,
+  "end": 819.8,
+  "text": "gereken hepsi seçilirken sağ tıklayıp Az"
+ },
+ {
+  "start": 817.079,
+  "end": 822.399,
+  "text": "önce gösterdiğim gibi fit to frame demek"
+ },
+ {
+  "start": 819.8,
+  "end": 824.32,
+  "text": "Böylece bütün 4K videolarım ekranı"
+ },
+ {
+  "start": 822.399,
+  "end": 826.8,
+  "text": "dolduracak şekilde kendi kendine"
+ },
+ {
+  "start": 824.32,
+  "end": 829.76,
+  "text": "otomatik olarak küçüldü mesela 1080p"
+ },
+ {
+  "start": 826.8,
+  "end": 831.839,
+  "text": "olan % 10000 kaldı boyutu ama 4K olan"
+ },
+ {
+  "start": 829.76,
+  "end": 834.04,
+  "text": "videomuz 50'ye düştü otomatik olarak"
+ },
+ {
+  "start": 831.839,
+  "end": 836.32,
+  "text": "bunu bizim için ayarladı Evet şimdi"
+ },
+ {
+  "start": 834.04,
+  "end": 838.48,
+  "text": "biraz video uzadı git gide Bunun"
+ },
+ {
+  "start": 836.32,
+  "end": 840.48,
+  "text": "farkındayım ama bir video içerisinde"
+ },
+ {
+  "start": 838.48,
+  "end": 843.16,
+  "text": "temel ol olarak çoğu şeyi görmüş"
+ },
+ {
+  "start": 840.48,
+  "end": 845.48,
+  "text": "oluyoruz eğer anlamadığınız takıldığınız"
+ },
+ {
+  "start": 843.16,
+  "end": 848.16,
+  "text": "yer varsa videoyu geri sarıp baştan"
+ },
+ {
+  "start": 845.48,
+  "end": 850.0,
+  "text": "baştan izleyip pekiştirebilirsiniz aynı"
+ },
+ {
+  "start": 848.16,
+  "end": 851.88,
+  "text": "şekilde siz de kendi çektiğiniz"
+ },
+ {
+  "start": 850.0,
+  "end": 854.48,
+  "text": "videoları Bu şekilde editleyerek bir"
+ },
+ {
+  "start": 851.88,
+  "end": 857.12,
+  "text": "pratik kazanabilirsiniz şimdi aynı"
+ },
+ {
+  "start": 854.48,
+  "end": 859.24,
+  "text": "şekilde bir müzik ekleyelim müziğimizi"
+ },
+ {
+  "start": 857.12,
+  "end": 861.959,
+  "text": "de yine kısa yol kullanıyorum artık"
+ },
+ {
+  "start": 859.24,
+  "end": 865.12,
+  "text": "import ekranını açtık buradan müziğimizi"
+ },
+ {
+  "start": 861.959,
+  "end": 865.12,
+  "text": "seçtik importa"
+ },
+ {
+  "start": 869.079,
+  "end": 873.12,
+  "text": "bakıyoruz şimdi burayı biraz ben artık"
+ },
+ {
+  "start": 871.279,
+  "end": 875.48,
+  "text": "yakın görmek istiyorum şöyle"
+ },
+ {
+  "start": 873.12,
+  "end": 877.56,
+  "text": "yakınlaşıyor Buradan da şu şekilde"
+ },
+ {
+  "start": 875.48,
+  "end": 879.36,
+  "text": "büyütüp küçültebilirsiniz aynı şekilde"
+ },
+ {
+  "start": 877.56,
+  "end": 881.88,
+  "text": "Buradan da bunun boyutunu büyütüp"
+ },
+ {
+  "start": 879.36,
+  "end": 884.199,
+  "text": "küçültebilirsiniz şimdi ilk etapta bir"
+ },
+ {
+  "start": 881.88,
+  "end": 885.92,
+  "text": "müziğimizi bir dinleyelim biz bu ritmin"
+ },
+ {
+  "start": 884.199,
+  "end": 888.279,
+  "text": "vurduğu yerlerde görüntülerimiz"
+ },
+ {
+  "start": 885.92,
+  "end": 890.279,
+  "text": "değiştireceğiz o şekilde yapacağız yani"
+ },
+ {
+  "start": 888.279,
+  "end": 892.279,
+  "text": "evet şimdi öncelikle başında bir"
+ },
+ {
+  "start": 890.279,
+  "end": 894.24,
+  "text": "sessizlik var Onu bir keselim müziği"
+ },
+ {
+  "start": 892.279,
+  "end": 896.24,
+  "text": "şöyle bir koyalım şöyle de bir"
+ },
+ {
+  "start": 894.24,
+  "end": 898.399,
+  "text": "müziğimizin başına bir Fate verelim"
+ },
+ {
+  "start": 896.24,
+  "end": 900.759,
+  "text": "biraz yumuşak girsin Evet dinleye"
+ },
+ {
+  "start": 898.399,
+  "end": 902.92,
+  "text": "dinleye bak kabaka yerleştirerek gidelim"
+ },
+ {
+  "start": 900.759,
+  "end": 904.72,
+  "text": "Şimdi yerleştirirken neye göre"
+ },
+ {
+  "start": 902.92,
+  "end": 906.68,
+  "text": "yerleştirdiğim bakın altta Ses"
+ },
+ {
+  "start": 904.72,
+  "end": 908.839,
+  "text": "dalgalarını görüyorsunuz burada bu"
+ },
+ {
+  "start": 906.68,
+  "end": 911.04,
+  "text": "ritmin değiştiği her yerde görüntümü"
+ },
+ {
+  "start": 908.839,
+  "end": 912.519,
+  "text": "değiştiriyorum kısaca Evet ben mesela"
+ },
+ {
+  "start": 911.04,
+  "end": 914.56,
+  "text": "görüntünün buradan sonrasını"
+ },
+ {
+  "start": 912.519,
+  "end": 916.72,
+  "text": "kullanmayacağım Dolayısıyla buradan"
+ },
+ {
+  "start": 914.56,
+  "end": 918.88,
+  "text": "sonrasını silmek için şöyle Gelip"
+ },
+ {
+  "start": 916.72,
+  "end": 921.56,
+  "text": "buradan tutup videoyu buraya kadar"
+ },
+ {
+  "start": 918.88,
+  "end": 924.519,
+  "text": "kapatabilirim şuraya kadar kapatabilirim"
+ },
+ {
+  "start": 921.56,
+  "end": 927.519,
+  "text": "veya böyle yapmak yerine gelip buradan e"
+ },
+ {
+  "start": 924.519,
+  "end": 929.959,
+  "text": "razer toolu alıp eşlere benziyor Zaten"
+ },
+ {
+  "start": 927.519,
+  "end": 932.56,
+  "text": "tip olarak buradan iste değim bölgeden"
+ },
+ {
+  "start": 929.959,
+  "end": 934.88,
+  "text": "gelip kesebilirim videoyu bölebilirim ve"
+ },
+ {
+  "start": 932.56,
+  "end": 937.759,
+  "text": "son böldüğüm ve kullanmayacağım diğer"
+ },
+ {
+  "start": 934.88,
+  "end": 940.279,
+  "text": "parçayı da silip Yoluma devam edebilirim"
+ },
+ {
+  "start": 937.759,
+  "end": 942.36,
+  "text": "veya hiç bunlarla uğraşmayı bundan sonra"
+ },
+ {
+  "start": 940.279,
+  "end": 944.8,
+  "text": "razer tool un şurada görmüş olduğunuz"
+ },
+ {
+  "start": 942.36,
+  "end": 947.36,
+  "text": "gibi kısa yolu var c harfi c harfini"
+ },
+ {
+  "start": 944.8,
+  "end": 949.12,
+  "text": "kullanarak Yani daha seri bir şekilde de"
+ },
+ {
+  "start": 947.36,
+  "end": 951.079,
+  "text": "işlerimi görebilirim Bu arada burada"
+ },
+ {
+  "start": 949.12,
+  "end": 953.319,
+  "text": "böyle bir yakın ayak görüntüsü var zaten"
+ },
+ {
+  "start": 951.079,
+  "end": 955.0,
+  "text": "ben tekrar yakın bir görüntüden ziyade"
+ },
+ {
+  "start": 953.319,
+  "end": 957.0,
+  "text": "bir genel görüntü görmek istiyorum o"
+ },
+ {
+  "start": 955.0,
+  "end": 959.0,
+  "text": "yüzden şunu böyle çektim hemen seçmiş"
+ },
+ {
+  "start": 957.0,
+  "end": 960.88,
+  "text": "olduğum görüntülerde daha genel ne var"
+ },
+ {
+  "start": 959.0,
+  "end": 963.399,
+  "text": "vardı bir bakıyorum Hah şu vardı mesela"
+ },
+ {
+  "start": 960.88,
+  "end": 965.36,
+  "text": "bunu alalım buraya yerleştirelim Burada"
+ },
+ {
+  "start": 963.399,
+  "end": 967.44,
+  "text": "mesela sadece şu koşma sahnesini"
+ },
+ {
+  "start": 965.36,
+  "end": 970.199,
+  "text": "alacağım bunu buradan kapattım şöyle bu"
+ },
+ {
+  "start": 967.44,
+  "end": 972.6,
+  "text": "kadar koşması yeter şimdi buraya attım"
+ },
+ {
+  "start": 970.199,
+  "end": 974.959,
+  "text": "burada Mesela şuraya kadar koyalım ritim"
+ },
+ {
+  "start": 972.6,
+  "end": 977.56,
+  "text": "burada değişiyor Şuradaki Ya bunu tabii"
+ },
+ {
+  "start": 974.959,
+  "end": 979.56,
+  "text": "Zamanla daha iyi okur hale geleceksiniz"
+ },
+ {
+  "start": 977.56,
+  "end": 982.16,
+  "text": "takıldığınız bir yer olursa tekrar"
+ },
+ {
+  "start": 979.56,
+  "end": 983.839,
+  "text": "tekrar videoyu başa sararak sonrasında"
+ },
+ {
+  "start": 982.16,
+  "end": 986.199,
+  "text": "aynı adımları uygulayarak"
+ },
+ {
+  "start": 983.839,
+  "end": 988.36,
+  "text": "deneyebilirsiniz Burada yine razer tool"
+ },
+ {
+  "start": 986.199,
+  "end": 990.72,
+  "text": "un kısa yolunu kullandım Ve bir sonraki"
+ },
+ {
+  "start": 988.36,
+  "end": 992.56,
+  "text": "klibi de kullanmayacağım kısmı kestim"
+ },
+ {
+  "start": 990.72,
+  "end": 994.639,
+  "text": "Mesela şunu kullanmayacağım sildim"
+ },
+ {
+  "start": 992.56,
+  "end": 996.36,
+  "text": "direkt şöyle bir izleyelim ne yaptık ya"
+ },
+ {
+  "start": 994.639,
+  "end": 998.639,
+  "text": "Nasıl bir şey oldu Bir bakalım bir"
+ },
+ {
+  "start": 996.36,
+  "end": 1000.56,
+  "text": "mesela burada da şu görüntüyü kullanalım"
+ },
+ {
+  "start": 998.639,
+  "end": 1002.92,
+  "text": "bakın burada müzik değişecekti otomatik"
+ },
+ {
+  "start": 1000.56,
+  "end": 1005.8,
+  "text": "olarak ben hemen orayı sildim Şimdi"
+ },
+ {
+  "start": 1002.92,
+  "end": 1007.72,
+  "text": "burada da hemen bu görüntümüzü alalım"
+ },
+ {
+  "start": 1005.8,
+  "end": 1009.92,
+  "text": "Hatta size şunu da göstereyim Bakın"
+ },
+ {
+  "start": 1007.72,
+  "end": 1011.44,
+  "text": "şimdi burada bu videonun Ben bir sonraki"
+ },
+ {
+  "start": 1009.92,
+  "end": 1013.199,
+  "text": "videonun Hemen peşine gelmesini"
+ },
+ {
+  "start": 1011.44,
+  "end": 1015.36,
+  "text": "istiyorum bunu böyle sürükleyip tam"
+ },
+ {
+  "start": 1013.199,
+  "end": 1016.959,
+  "text": "buraya bırakmak yerine şöyle bir kısa"
+ },
+ {
+  "start": 1015.36,
+  "end": 1019.199,
+  "text": "da tercih edebilirim buradaki"
+ },
+ {
+  "start": 1016.959,
+  "end": 1021.519,
+  "text": "boşluğu tıklarım Sağ tıklarım ripple"
+ },
+ {
+  "start": 1019.199,
+  "end": 1024.48,
+  "text": "Delete dediğimde otomatik olarak bu"
+ },
+ {
+  "start": 1021.519,
+  "end": 1027.0,
+  "text": "buraya yapışır Mesela bu çok uzadı Ben"
+ },
+ {
+  "start": 1024.48,
+  "end": 1029.72,
+  "text": "aslında bunun şurası tam şuradan"
+ },
+ {
+  "start": 1027.0,
+  "end": 1032.24,
+  "text": "itibaren olsun istiyorum o yüzden hemen"
+ },
+ {
+  "start": 1029.72,
+  "end": 1035.319,
+  "text": "geldim şöyle bu şekilde bıraktım Buradan"
+ },
+ {
+  "start": 1032.24,
+  "end": 1038.439,
+  "text": "itibaren de silelim Ve artık şu son"
+ },
+ {
+  "start": 1035.319,
+  "end": 1041.16,
+  "text": "görüntümüz Şuradaki bunu da böyle gelsin"
+ },
+ {
+  "start": 1038.439,
+  "end": 1043.12,
+  "text": "ve burada da müziğimizi de keselim"
+ },
+ {
+  "start": 1041.16,
+  "end": 1046.839,
+  "text": "Burada da bitirelim şimdi bir bakalım"
+ },
+ {
+  "start": 1043.12,
+  "end": 1046.839,
+  "text": "genel olarak ne yaptık"
+ },
+ {
+  "start": 1058.52,
+  "end": 1063.28,
+  "text": "Evet videomuz bu kadar şimdi videomuzu"
+ },
+ {
+  "start": 1060.6,
+  "end": 1065.96,
+  "text": "bitirirken istiyorum ki son görüntü"
+ },
+ {
+  "start": 1063.28,
+  "end": 1069.32,
+  "text": "siyahlaşır kapansın Bunun için de burada"
+ },
+ {
+  "start": 1065.96,
+  "end": 1072.12,
+  "text": "bizim E şu sekmelerin arasında efekt"
+ },
+ {
+  "start": 1069.32,
+  "end": 1073.64,
+  "text": "efektler kısmı var Hemen onu bulalım Bu"
+ },
+ {
+  "start": 1072.12,
+  "end": 1075.64,
+  "text": "arada böyle çok karışık yeri"
+ },
+ {
+  "start": 1073.64,
+  "end": 1077.52,
+  "text": "bulamıyorsanız bakın şurada ok var Oka"
+ },
+ {
+  "start": 1075.64,
+  "end": 1079.6,
+  "text": "geldiğinizde Burada da gözüküyor Eğer"
+ },
+ {
+  "start": 1077.52,
+  "end": 1082.48,
+  "text": "mesela burada açık değilse ve kapalıysa"
+ },
+ {
+  "start": 1079.6,
+  "end": 1083.919,
+  "text": "burada Windows'a Gelip buradan ilgili"
+ },
+ {
+  "start": 1082.48,
+  "end": 1086.039,
+  "text": "Yeri bulup açabilirsiniz"
+ },
+ {
+  "start": 1083.919,
+  "end": 1088.28,
+  "text": "kapatabilirsiniz buradan efekt kısmına"
+ },
+ {
+  "start": 1086.039,
+  "end": 1090.799,
+  "text": "geldiğimizde şuradan hemen video"
+ },
+ {
+  "start": 1088.28,
+  "end": 1092.96,
+  "text": "transition geliyorum dissolve kısmına"
+ },
+ {
+  "start": 1090.799,
+  "end": 1096.0,
+  "text": "geliyorum ve dissolve sekmesinin altında"
+ },
+ {
+  "start": 1092.96,
+  "end": 1098.32,
+  "text": "Deep To Black kısmını alıp videonun"
+ },
+ {
+  "start": 1096.0,
+  "end": 1101.64,
+  "text": "bakın sonuna doğru bırakıyorum Burada"
+ },
+ {
+  "start": 1098.32,
+  "end": 1104.44,
+  "text": "hemen geldi izleyelim Nasıl oldu bu"
+ },
+ {
+  "start": 1101.64,
+  "end": 1106.159,
+  "text": "arada Burada bir sürü video geçiş efekti"
+ },
+ {
+  "start": 1104.44,
+  "end": 1109.36,
+  "text": "var Farklı farklı bunları deneyip"
+ },
+ {
+  "start": 1106.159,
+  "end": 1111.48,
+  "text": "deneyip bulabilirsiniz mesela"
+ },
+ {
+  "start": 1109.36,
+  "end": 1114.4,
+  "text": "çok hızlı kapandı ben bunu Biraz daha"
+ },
+ {
+  "start": 1111.48,
+  "end": 1116.96,
+  "text": "yavaş yavaş siyahlaşması istiyorum tutup"
+ },
+ {
+  "start": 1114.4,
+  "end": 1119.919,
+  "text": "çektiğimde artık Biraz daha yavaş bir"
+ },
+ {
+  "start": 1116.96,
+  "end": 1121.48,
+  "text": "şekilde kararacak"
+ },
+ {
+  "start": 1119.919,
+  "end": 1124.44,
+  "text": "ekran"
+ },
+ {
+  "start": 1121.48,
+  "end": 1127.72,
+  "text": "güzel fakat şu an görüntü yavaş yavaş"
+ },
+ {
+  "start": 1124.44,
+  "end": 1129.48,
+  "text": "kararıyor ama müzik birden kesiliyor Ben"
+ },
+ {
+  "start": 1127.72,
+  "end": 1131.2,
+  "text": "müziğin de yavaş yavaş azalmasını"
+ },
+ {
+  "start": 1129.48,
+  "end": 1134.24,
+  "text": "istiyorum bunu da aynı şekilde buradan"
+ },
+ {
+  "start": 1131.2,
+  "end": 1137.559,
+  "text": "gelip efektler kısmından bu sefer audio"
+ },
+ {
+  "start": 1134.24,
+  "end": 1139.28,
+  "text": "transition gelip bir Fate ile videomuzu"
+ },
+ {
+  "start": 1137.559,
+  "end": 1141.24,
+  "text": "bitirebiliriz"
+ },
+ {
+  "start": 1139.28,
+  "end": 1144.6,
+  "text": "ama hemen hızlıca şunu da göstereyim"
+ },
+ {
+  "start": 1141.24,
+  "end": 1146.159,
+  "text": "geri aldım klimi gelip şu sonuna"
+ },
+ {
+  "start": 1144.6,
+  "end": 1148.2,
+  "text": "dikkatlice baktığınızda bir kare"
+ },
+ {
+  "start": 1146.159,
+  "end": 1151.679,
+  "text": "göreceksiniz bu kare az önce de"
+ },
+ {
+  "start": 1148.2,
+  "end": 1154.4,
+  "text": "göstermiştim sol tıkla tutup Mouse'un"
+ },
+ {
+  "start": 1151.679,
+  "end": 1158.76,
+  "text": "çektiğinizde bakın bize böyle bir Fate"
+ },
+ {
+  "start": 1154.4,
+  "end": 1161.0,
+  "text": "imkanı veriyor böyle uygun bir Fade out"
+ },
+ {
+  "start": 1158.76,
+  "end": 1163.88,
+  "text": "yapabilirsiniz ben hemen Deep to blin"
+ },
+ {
+  "start": 1161.0,
+  "end": 1163.88,
+  "text": "aynı hizasına"
+ },
+ {
+  "start": 1164.24,
+  "end": 1170.919,
+  "text": "çekeyim ve senkronize bir şekilde ekran"
+ },
+ {
+  "start": 1167.72,
+  "end": 1173.159,
+  "text": "karken müziğimiz de azalarak bitsin"
+ },
+ {
+  "start": 1170.919,
+  "end": 1176.72,
+  "text": "hemen"
+ },
+ {
+  "start": 1173.159,
+  "end": 1179.88,
+  "text": "bakalım Evet şimdi videomuz genel"
+ },
+ {
+  "start": 1176.72,
+  "end": 1181.919,
+  "text": "hatlarıyla bitmiş oldu ve biz export"
+ },
+ {
+  "start": 1179.88,
+  "end": 1184.799,
+  "text": "alacağız render aşamasına geldik"
+ },
+ {
+  "start": 1181.919,
+  "end": 1187.52,
+  "text": "yapmamız gereken basitçe şu file kısmına"
+ },
+ {
+  "start": 1184.799,
+  "end": 1189.48,
+  "text": "gelip exporta gelip medyaya tıklayıp"
+ },
+ {
+  "start": 1187.52,
+  "end": 1191.4,
+  "text": "export ekranına gelebiliriz hemen"
+ },
+ {
+  "start": 1189.48,
+  "end": 1193.84,
+  "text": "Diğerlerini de hızlıca göstereyim geri"
+ },
+ {
+  "start": 1191.4,
+  "end": 1196.36,
+  "text": "geliyorum veya bakın burada edit export"
+ },
+ {
+  "start": 1193.84,
+  "end": 1198.84,
+  "text": "import kısmı bölgesi var Buradan direkt"
+ },
+ {
+  "start": 1196.36,
+  "end": 1201.72,
+  "text": "exporta tıklayabilir yine bu ekranı"
+ },
+ {
+  "start": 1198.84,
+  "end": 1204.679,
+  "text": "Gelebiliriz ya da kısa yol olarak comand"
+ },
+ {
+  "start": 1201.72,
+  "end": 1206.919,
+  "text": "M veya Ctrl m'yi tıklayarak export"
+ },
+ {
+  "start": 1204.679,
+  "end": 1209.2,
+  "text": "kısmına gelebiliriz burada dosyamızın"
+ },
+ {
+  "start": 1206.919,
+  "end": 1210.96,
+  "text": "adını girmemizi istiyor Buraya biz"
+ },
+ {
+  "start": 1209.2,
+  "end": 1212.919,
+  "text": "motivasyonla ilgili bir içerik"
+ },
+ {
+  "start": 1210.96,
+  "end": 1215.159,
+  "text": "ürettiğimizi düşünerek motivasyon"
+ },
+ {
+  "start": 1212.919,
+  "end": 1217.64,
+  "text": "videosu buna diyelim Daha sonrasında"
+ },
+ {
+  "start": 1215.159,
+  "end": 1220.12,
+  "text": "burada nereye kaydedeceğim seçebiliriz"
+ },
+ {
+  "start": 1217.64,
+  "end": 1222.159,
+  "text": "tıklayalım bize bir gözat penceresi"
+ },
+ {
+  "start": 1220.12,
+  "end": 1224.2,
+  "text": "açıldı buradan kaydetmek istediğimiz"
+ },
+ {
+  "start": 1222.159,
+  "end": 1226.76,
+  "text": "yere gelelim burada ben bu klasörün"
+ },
+ {
+  "start": 1224.2,
+  "end": 1229.48,
+  "text": "içine kaydedeceğim Onun dışında burada"
+ },
+ {
+  "start": 1226.76,
+  "end": 1232.28,
+  "text": "diğer ayarlar var ilerleyen videolarda"
+ },
+ {
+  "start": 1229.48,
+  "end": 1235.0,
+  "text": "detaylıca render ayarlarını inceleriz"
+ },
+ {
+  "start": 1232.28,
+  "end": 1237.6,
+  "text": "export dediğimizde artık videomuzu"
+ },
+ {
+  "start": 1235.0,
+  "end": 1240.32,
+  "text": "kaydedecek Kullanıma hazır"
+ },
+ {
+  "start": 1237.6,
+  "end": 1242.2,
+  "text": "olacak evet videomuz Başarılı bir"
+ },
+ {
+  "start": 1240.32,
+  "end": 1243.31,
+  "text": "şekilde kaydedildi kaydettiğimiz"
+ },
+ {
+  "start": 1242.2,
+  "end": 1250.14,
+  "text": "videomuzu"
+ },
+ {
+  "start": 1256.12,
+  "end": 1261.32,
+  "text": "izleyelim Evet istediğimiz gibi bir"
+ },
+ {
+  "start": 1258.72,
+  "end": 1263.84,
+  "text": "video oluşturduk Evet sevgili arkadaşlar"
+ },
+ {
+  "start": 1261.32,
+  "end": 1266.559,
+  "text": "bu videomuzda Premier pro'da basit bir"
+ },
+ {
+  "start": 1263.84,
+  "end": 1269.08,
+  "text": "şekilde nasıl proje açılır nasıl"
+ },
+ {
+  "start": 1266.559,
+  "end": 1272.039,
+  "text": "videoları oraya ekleriz nasıl keser"
+ },
+ {
+  "start": 1269.08,
+  "end": 1274.84,
+  "text": "Biçer yapıştırır müzik ekler en sona da"
+ },
+ {
+  "start": 1272.039,
+  "end": 1276.96,
+  "text": "export alır ve işimizi görürüz kabaca"
+ },
+ {
+  "start": 1274.84,
+  "end": 1279.44,
+  "text": "bunu bir görmüş olduk bu arada abone"
+ },
+ {
+  "start": 1276.96,
+  "end": 1281.919,
+  "text": "olmayı beğenmeyi unutmayın basit bir"
+ },
+ {
+  "start": 1279.44,
+  "end": 1284.4,
+  "text": "şekilde anlatmaya çalıştım anlamadığınız"
+ },
+ {
+  "start": 1281.919,
+  "end": 1286.44,
+  "text": "yerleri yorumlarda belirtirseniz üzerine"
+ },
+ {
+  "start": 1284.4,
+  "end": 1289.12,
+  "text": "tekrar bir video çekebilirim ilerleyen"
+ },
+ {
+  "start": 1286.44,
+  "end": 1292.64,
+  "text": "videolarda görüşmek üzere hoşça kalın"
+ },
+ {
+  "start": 1289.12,
+  "end": 1296.12,
+  "text": "deneme deneme Evet eğer 2025 yılında"
+ },
+ {
+  "start": 1292.64,
+  "end": 1297.32,
+  "text": "Eğer 2020 marker ekleyeceğim sonr Ah"
+ },
+ {
+  "start": 1296.12,
+  "end": 1300.98,
+  "text": "Işık"
+ },
+ {
+  "start": 1297.32,
+  "end": 1304.019,
+  "text": "git ık geri al geri al geri al geri al"
+ },
+ {
+  "start": 1304.159,
+  "end": 1310.679,
+  "text": "Merhaba ekran kaydı almamışım ya kaç"
+ },
+ {
+  "start": 1307.72,
+  "end": 1314.32,
+  "text": "dakikalık kayıt yaptım ekran kaydı"
+ },
+ {
+  "start": 1310.679,
+  "end": 1316.6,
+  "text": "almamışım sil o zaman sil Evet videonun"
+ },
+ {
+  "start": 1314.32,
+  "end": 1321.88,
+  "text": "bu kısmında bilgisayarın ekran kaydını"
+ },
+ {
+  "start": 1316.6,
+  "end": 1321.88,
+  "text": "açmayı unuttuğum için tekrar çekiyorum"
+ }
+]

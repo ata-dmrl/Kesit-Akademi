@@ -1,0 +1,532 @@
+00:00  Eğer 2025 yılında kurgu öğrenmek
+00:02  istiyorsan takip et Herkese merhabalar
+00:04  2025 yılı için yepyeni bir eğitim
+00:07  serisine başlıyoruz Premiere Pro After
+00:10  Effects gibi Adobe programları başta
+00:12  olmak üzere kurgu video çekim
+00:14  konularında eğitim ve bilgi videoları
+00:17  gelecek bugün Premier Pro ile ilgili
+00:19  giriş seviyesindeki dersimize geçelim
+00:22  Öncelikle Premiere Pro nedir bir kurgu
+00:24  programıdır niçin kullanılır profesyonel
+00:27  anlamda medyada en çok kullanılan
+00:30  yazılımlardan bir tanesidir videoları
+00:32  editlemek kurgulamak yayına hazırlamak
+00:34  için kullandığımız bir edit programıdır
+00:37  hızlıca uygulamaya geçelim uygulama
+00:39  esnasında bazı şeyleri öğrenelim Çünkü
+00:41  uygulama çok daha kalıcı oluyor Evet
+00:43  Premier imizi açalım Evet arkadaşlar ilk
+00:47  açılışta bizi böyle bir ekran karşılıyor
+00:49  bu ekranda daha önceki oluşturduğumuz
+00:52  projeler gözüküyor buradan yeni proje
+00:54  oluştur diyebiliyoruz veya daha önceki
+00:56  bir proje varsa buradan Open Project
+00:58  dediğimizde bize daha önceki projeleri
+01:01  açmamızı sağlıyor Öncelikle New Project
+01:04  diyelim ve yeni bir proje oluşturmasını
+01:06  söyleyelim bizi yeni bir proje açmak
+01:09  için böyle bir ekran karşıladı burada
+01:11  projemizin ismini
+01:13  girebiliriz buraya hemen Premier ders 1
+01:18  diyelim Ondan sonra burada lokasyon
+01:21  bölümü var burada projemizi nereye kayt
+01:24  edeceğimizi seçmemizi istiyor seçme
+01:26  edebilirsiniz Şimdi hızlı hızlı
+01:27  geçeceğim Çok fazla detaya girmeye
+01:29  diyeceğim amacımız burada ilk etapta bir
+01:32  arayüzü görmek kısa bir kat işlemi
+01:35  yapmak ve render almak işimizi görmek
+01:37  hızlı bir şekilde bir görmüş olalım
+01:39  burada projemizin adını girdik burada
+01:41  nereye kaydedeceğim seçebiliriz Burada
+01:43  da template denilen kısımda da hazır
+01:46  şablonlar seçebiliriz ama biz create
+01:49  diyelim seçmeyin bir template create
+01:52  diyelim ve projemizi oluşturalım şu an
+01:54  projemiz oluşuyor Burada da örnek
+01:57  videolar bizi karşıladı deneme yapmak
+01:59  istiyorsanız bu buradaki örnek videoları
+02:01  tıklayıp import dediğinizde projeniz bu
+02:03  videolarla beraber oluşacaktır buraya
+02:05  geldiğimizde import ayarlarını görüyoruz
+02:08  bunları Şimdilik geçelim ilerleyen
+02:10  videolarda daha detaylı olarak inceleriz
+02:13  Şimdi biz bu bölümü komple geç diyoruz
+02:16  ve bizi böyle bomboş bir sayfa karşıladı
+02:19  Şimdi biz burada bir sekans oluşturmamız
+02:21  gerekiyor Öncelikle file menüsüne
+02:23  geliyoruz New diyoruz ve sekans
+02:26  sekmesine tıklıyoruz gördüğünüz gibi
+02:27  burada kısa yolu da gözüküyor yanında
+02:29  bunu İsterseniz bu şekilde file'
+02:31  tıklayıp New deyip buradan sekansa
+02:33  tıklayabilirsiniz isterseniz kısa yolunu
+02:36  tıklayarak Ben şu an kısa yola
+02:38  tıklıyorum yeni bir sekans oluşturuyoruz
+02:40  evet bizi burada sekans özellikleri
+02:42  burada hazır şablonlar geldi hemen hazır
+02:45  presetler geldi Biz bu presetler dışında
+02:48  özel bir ayar oluşturmak istiyoruz o
+02:50  yüzden settings kısmına geliyorum
+02:52  buradan videomuzun frame size'
+02:54  ayarlayabiliriz mesela 1920'ye 1080
+02:57  seçili Ben de bu şekilde olsun istiyorum
+03:00  burada kare sayımız var Biz Time Base
+03:03  imizi 25 kare olarak ayarlayalım
+03:05  Sonrasında da burada sesle ilgili bir
+03:08  bölüm var bunu geçelim dokunmuyoruz
+03:11  dokunmuyoruz şuradan sekans mıza isim de
+03:13  verebiliriz Ben Premier ders 1 olarak
+03:17  sekans mıza bir isim vereyim ve Okey
+03:20  dediğimde bize istenilen özelliklerde
+03:22  sekans mızı oluşturdu Şimdi şöyle kısaca
+03:24  bir göz atarsak burada bizi bir timeline
+03:27  bölümü karşılıyor burada bir video
+03:29  kanalı video 1 video 2 video 3 kanalı
+03:32  burada audio ses kanalları audio 1 audio
+03:34  2 audio 3 gidiyor Burada bir Project
+03:37  kısmı var burada video editie
+03:39  kullanacağımız görselleri buraya
+03:41  aktaracağız hemen projemize biz
+03:43  videomuzu ekleyelim yani böyle tek tek
+03:46  size şurada şu var burada bu var işte
+03:48  buraya faya tıklayınca şuraya gelirsiniz
+03:50  edit şunu yapabilirsiniz sekansta şunu
+03:53  böyle tek tek anlatmam bir manası yok
+03:55  aklınızda da kalmaz en güzel yol
+03:58  uygulayarak deneyerek
+04:00  görmek en öğretici yol budur Biz direkt
+04:02  işimize geçelim yapmak istediğimiz şey
+04:04  şu elimizde videolar var biz bu
+04:06  videoları uygun yerlerinden kesip art
+04:09  arda koyup altına da bir tane müzik
+04:11  koyup renderleme istiyoruz yani export
+04:13  almak istiyoruz ve hemen işimize
+04:15  başlayalım ne yapmamız gerekiyor
+04:16  Öncelikle videoları Premiere aktarmamız
+04:19  gerekiyor nasıl yapabiliriz arkadaşlar
+04:21  şunu unutmayın her zaman Adobe Premier
+04:24  pro'da After effects'te ya adobe'nin
+04:26  bütün programlarında bir değil birden
+04:28  fazla yol vard yani aynı işi Birinci
+04:30  yöntemi tercih ederek de yapabilirsiniz
+04:32  ikinci yöntemi tercih ederek de
+04:34  yapabilirsiniz bir iş yapmanın tek bir
+04:36  yolu yoktur Her zaman birden fazla yolu
+04:38  vardır Siz hangisi işinize geliyorsa
+04:40  hangisi kolayınıza geliyorsa onu
+04:42  seçmelisiniz mesela videoları import
+04:45  ederken birinci yöntem sürükleyerek
+04:47  bırakmaktır Örnek vermek gerekirse bir
+04:49  tane videoyu aldım ve timeline
+04:52  sürükleyip bıraktım Tabii burada bir
+04:55  uyarı çıktı karşımıza diyor ki bu klip
+04:58  oluşturduğun sekansı ayarlarıyla
+05:00  eşleşmiyor sekans ayarlarınızı klibin
+05:03  ile değiştirmek ister misiniz diyor
+05:05  şimdi bakın Burası Önemli bir detay bunu
+05:08  öğrenmemiz lazım eğer biz change sekans
+05:11  settings dersek hatırlayın şimdi az önce
+05:14  sekans oluştururken ayarlarımızı nasıl
+05:16  yapmıştık 25 kare 1920 1080 full HD
+05:20  çözünürlükte olacak şekilde bir sekans
+05:22  oluşturmuştur biz Keep settings dersek
+05:24  ayarlarımızı Koru sekans ayarlarımızı
+05:27  Koru değiştirme demiş oluruz ama change
+05:30  sekans settings dersek sekans
+05:32  ayarlarımızı klibin özelliklerine göre
+05:34  değiştir demek olur yani Örnek vermek
+05:37  gerekirse hemen bilgi ver diyelim Bu Az
+05:39  önce attığım klibin bu klibin bakın
+05:42  nerede boyutlar Heh 3840 x 2160 Yani bu
+05:47  4K bir video arkadaşlar yani buna change
+05:50  seans settings dediğimizde videomuz 4K
+05:53  olduğu için otomatik olarak bizim
+05:54  sekansı da 4K ya çevirecek hemen
+05:58  uygulamalı olarak görelim dedik ve
+06:00  sekans Setting tıkladığımızda bakın
+06:03  frame size' mız 3840 2160 olarak
+06:07  değişmiş FPS değişmemiş Çünkü videomuzun
+06:09  fpsi de 25 kare ama diyelim ki 4K
+06:12  olmasını istemiyoruz 1920 1080 full HD
+06:15  çözünürlük bizim için yeterli şimdi
+06:17  videoyu tekrar atacağım videomuzu
+06:19  sürükledim tekrar bıraktım timeline ve
+06:22  aynı uyarı çıktı ve ben bu sefer
+06:24  ayarlarım değişmesini istemediğim için
+06:27  Keep extinct settings diyorum ve
+06:29  ayarlarım sabit kaldı Hemen kontrol
+06:31  edelim Evet bu arada değiştirmek
+06:33  isterseniz her zaman şuradan sekansa
+06:36  tıklayıp sekans ayarlarına gelip video
+06:38  frame size' istediğiniz ölçüye
+06:40  girebilirsiniz şimdilik bunu kapatalım
+06:42  fark ettiniz mi Şu an videoya biraz
+06:44  yakınlaşmış duruyor Normalde bu kadar
+06:46  yakın orijinal videoyu açalım mesela
+06:48  orijinal videomuz böyle şu an benim
+06:51  buraya bıraktığım video bu arada buradan
+06:53  E yakınlaşabilirim daha iyi görmek için
+06:57  daha yakın gözüküyor Niye Çünkü şöyle
+07:00  izah edeyim bizim projemiz 1920'ye 1080
+07:04  ama import ettiğimiz video 4K
+07:06  çözünürlükte Dolayısıyla bizim o 4K
+07:09  videoyu biraz böyle küçültüp ekranın
+07:11  içine sığdırmış gerekiyor hemen yeri
+07:14  gelmişken bunu da göstereyim burada e
+07:16  kontrol sekmesine gelip şu scale
+07:19  kısmından tutup videomuzu bakın şöyle
+07:22  tam çerçevenin içine oturacak şekilde
+07:25  küçültebiliriz şu an oturmuş oldu Az
+07:27  önce dediğim şeyi tekrar hatırlatmak is
+07:29  istiyorum Arkadaşlar her zaman bir değil
+07:31  birden fazla yol vardır bu yollardan bir
+07:34  tanesiydi veya hiç böyle uğraşmayı şöyle
+07:37  ctz ile yaptığım işi geri aldım klibimiz
+07:40  üzerine tıklayıp sağ tıklayıp şurada
+07:42  aşağıda fit the frame diye bir sekme var
+07:45  Ona tıkladığımızda da otomatik olarak
+07:47  bakın scale kısmı otomatik olarak en
+07:50  uygun pozisyona Döndü Bu da daha hızlı
+07:53  bir seçenek olarak aklınızda bulunsun
+07:54  şimdi videoyu import etme kısmına geri
+07:57  dönersek ilk başta sürükleyerek bırak
+07:59  ikinci seçeceğimiz klibi de farklı bir
+08:02  yöntemle import edelim burada Project
+08:04  kısmımız görüyoruz Project kısmımız da
+08:07  şu an oluşturduğumuz sekans Premier ders
+08:09  bir ve attığımız video Burada gözüküyor
+08:12  Project kısmının içerisine sağ tıklayıp
+08:14  import dediğimizde bize gözat penceresi
+08:18  açılacak ve biz buradan istediğimiz
+08:20  klasörü seçip istediğimiz görüntüyü
+08:22  buraya ekleyebileceğim E tabii bu buraya
+08:26  geldi bu arada timeline gelmedi biz bunu
+08:28  sonradan tekrar alıp timeline böyle
+08:31  atacağız E tabii Bakın bu da 4K olduğu
+08:34  için bunu da sağ tıklayıp hemen fit to
+08:37  frame yaparak ekrana sığdır tım bir
+08:40  başka video ekleme yöntemimiz de file
+08:43  buradan importa tıklamak ki bu da bize
+08:46  Yine aynı pencereyi açtı ya da en tercih
+08:49  edilen size önereceğim kısa yol
+08:50  kullanmak bu programda kısa yolları
+08:52  kullanmak size oldukça hızlandırır O
+08:54  yüzden kısa yolları öğrenmeye bakın
+08:56  derim Mesela biz burada da kısa yolumuzu
+08:59  hemen kullanalım neymiş kısa yolu bakın
+09:01  Şuraya tıkladığımızda da gözüküyordu
+09:03  importune burada comand ve i tuşu
+09:07  gözüküyor aynı şekilde bu windows'da da
+09:09  ctl ı biz Command ıya
+09:13  tıkladıkça Biz buradan bütün videoları
+09:16  seçip hepsini bir import edelim Evet bu
+09:19  videoların Hepsi buraya geldi çok uzun
+09:22  bir video da olsun istemiyorum ama
+09:23  uygulama esnasında bakın Ne kadar çok
+09:25  şey karşımıza çıktı Bunların hepsini
+09:27  öğrenmemiz bizim için Fayda çok fazla
+09:30  detaya boğmadan Ben hızlı hızlı
+09:32  videolarımızı kurgulamak istiyorum Evet
+09:34  niyetimiz neydi tekrar hatırlayalım
+09:36  elimizde videolar var biz bu videoları
+09:38  uygun şekilde kesip art arda koyup
+09:40  altına bir tane müzik koyup çıktı almak
+09:42  render almak Bu arada bu pencereler Eğer
+09:45  size küçük geliyorsa bunları böyle
+09:46  istediğiniz gibi büyütüp
+09:48  küçültebilirsiniz yer
+09:50  değiştirebilirsiniz buraları
+09:51  açabilirsiniz pencereleri
+09:52  düzenleyebilirsiniz veya atıyorum
+09:55  işinize yaramayacağını düşündüğünüz bir
+09:57  mesela medy data ben bunu burada
+09:59  kullanmıyorum sağ tıklayıp Close panel
+10:02  deyip bunu kapatabilirsiniz sonra açmak
+10:05  istediğinizde de Windows'a Gelip buradan
+10:08  açabilirsiniz nerede bakın Burada hemen
+10:10  geri geldi Şimdi arkadaşlar elimizde
+10:12  burada videolar var Ben şimdi buradaki
+10:14  videolardan bir seçim yapacağım Mesela
+10:17  şöyle güzel bir video var Bakın bu
+10:19  tıkladığımız videonun ön izlemesi buraya
+10:21  açıldı ama ben bunu sürükleyip buraya
+10:23  attığımda bakın Burası bizim artık
+10:25  timeline yani esas ana kısım Burası
+10:27  Şimdi biz birinci etapta da
+10:29  videolarımızı seçip arka arkaya
+10:31  koyacağız biz bu videoları seçme işini
+10:33  bu Project kısmından tek tek tıklayıp
+10:35  Hım bunu mu seçsem Hım bunu mu seçsem
+10:39  Yoksa bunu mu seçsem diyerek a bunu
+10:41  seçeyim bunu atayım Ondan sonra bakayım
+10:43  Başka ne varmış Hım Bu da güzel Bunu da
+10:45  alayım bunu da atayım diyerek de
+10:47  yapabiliriz veya ben bunların ctl ile
+10:50  hepsini seçtim sürükledim hepsini
+10:52  timeline bıraktım Şimdi ben bunları
+10:54  Buradan da tek tek izleyip Mesela bu
+10:57  görüntüyü sevmedim Bunu buradan sil
+10:59  Burada da bu ayıklama Hani kullanacağım
+11:01  ve kullanmayacağım görüntülerin
+11:02  ayıklamasını Burada da yapabilirim O
+11:04  artık size kalmış her yiğin yoğurt
+11:06  yiyişi farklı Şimdi biz hızlıca şuradan
+11:09  videolara bakalım bu video güzel bunu
+11:11  buradan videoyu sürükle bırak
+11:13  dediğimizde de bu şekilde de atabilirsin
+11:15  sıradaki videoya bakalım bu da güzel
+11:16  böyle koşan bir adam bunu da böyle
+11:18  sürükleyip atalım bakın buradan tutup
+11:20  sürükleyip atabiliyorum gördüğünüz gibi
+11:22  böyle de bir video var ve uzun bir video
+11:24  tamamını almak istemiyorum O yüzden bu
+11:27  aşamada şöyle bir şey yapabilirim bu
+11:29  buradan şuna tıklarım ve gözükmesini
+11:32  istediğim yer buna tıklarım ben sadece
+11:34  videonun bu kısmını almak istiyorum ve
+11:36  buradan videoyu
+11:40  sürüklediğini de isterseniz bunu
+11:43  kullanabilirsiniz veya alta basılıyken
+11:46  Mouse tekerleği ile ileri geri yaparak
+11:48  yakınlaşıp uzaklaşabilir bakın buraya
+11:51  geldi videom Evet bu bir seçenek
+11:53  videolarımıza hızlıca bir Bakalım burada
+11:55  da bir video var Bu da güzel Bunu da
+11:57  mesela alayım ondan sonra bu güzel bunu
+12:00  komple alayım bunu alayım mesela bunu
+12:03  alayım koş Bunu almayayım mesela bakın
+12:05  böyle böyle koyuyorum şu an alıyorum
+12:07  koyuyorum bunu
+12:09  alayım mesela böyle bir koşma videosu
+12:12  var Hadi bunu almayayım şu neymiş ha bir
+12:15  tane de bu Bunu da alayım e
+12:18  videolarımızı seçtik şimdi bunları
+12:20  bazıları 4K olduğu için bakın yakın
+12:23  oluyorlar e yakın olup olmadığını şöyle
+12:25  anlayabiliriz efekt kontrole Gelip
+12:27  buradan scale le oynadığımızda 4K olup
+12:30  olmadığını şimdi ben bu videonun
+12:32  orijinalini bildiğim için burada
+12:34  yakınlaştırılmış bir şekilde görüyorum
+12:35  videoyu Bu arada şu properties kısmını
+12:38  kapatmak istiyorum şu ekranı biraz daha
+12:40  geniş görmek istiyorum şöyle kendimce
+12:43  bir ayarlama
+12:46  gerçekleştireceğim Hatta aynı şekilde
+12:48  şimdi bu videonun orijinalini bildiğim
+12:50  için şu an daha da yakın gözüküyor çünkü
+12:52  bu video 4K Bu arada emin değilseniz ve
+12:55  videonun özelliklerini ya dönüp de
+12:57  şuradan bakmak istemiyorsanız direkt
+12:59  Premier içerisinden de şurada info diye
+13:02  bir kısım var tıkladığınızda klibin
+13:03  özellikleri burada gözüküyor Bakın bu 4K
+13:06  bir video 25 kare 4K başka bir klibe
+13:09  tıklayalım Evet o da 4K bu videoların
+13:11  hepsi 4K ymış Arkadaşlar bu bu mesela bu
+13:14  klip 1920e 1080p full HD çözünürlükte
+13:17  gözüküyor şimdi bu 4K videoları karışık
+13:19  gördüğünüz gibi 1080 de var 4K da var
+13:22  mesela Toplamda 10 tane videomuz var
+13:25  burada ama Ben bunların hepsini 1080
+13:27  projemin içerisine Entegre olmasını
+13:30  istiyorum ekranı tam bir şekilde
+13:32  doldurmasını istiyorum Bunun için yapmam
+13:34  gereken hepsi seçilirken sağ tıklayıp Az
+13:37  önce gösterdiğim gibi fit to frame demek
+13:39  Böylece bütün 4K videolarım ekranı
+13:42  dolduracak şekilde kendi kendine
+13:44  otomatik olarak küçüldü mesela 1080p
+13:46  olan % 10000 kaldı boyutu ama 4K olan
+13:49  videomuz 50'ye düştü otomatik olarak
+13:51  bunu bizim için ayarladı Evet şimdi
+13:54  biraz video uzadı git gide Bunun
+13:56  farkındayım ama bir video içerisinde
+13:58  temel ol olarak çoğu şeyi görmüş
+14:00  oluyoruz eğer anlamadığınız takıldığınız
+14:03  yer varsa videoyu geri sarıp baştan
+14:05  baştan izleyip pekiştirebilirsiniz aynı
+14:08  şekilde siz de kendi çektiğiniz
+14:10  videoları Bu şekilde editleyerek bir
+14:11  pratik kazanabilirsiniz şimdi aynı
+14:14  şekilde bir müzik ekleyelim müziğimizi
+14:17  de yine kısa yol kullanıyorum artık
+14:19  import ekranını açtık buradan müziğimizi
+14:21  seçtik importa
+14:29  bakıyoruz şimdi burayı biraz ben artık
+14:31  yakın görmek istiyorum şöyle
+14:33  yakınlaşıyor Buradan da şu şekilde
+14:35  büyütüp küçültebilirsiniz aynı şekilde
+14:37  Buradan da bunun boyutunu büyütüp
+14:39  küçültebilirsiniz şimdi ilk etapta bir
+14:41  müziğimizi bir dinleyelim biz bu ritmin
+14:44  vurduğu yerlerde görüntülerimiz
+14:45  değiştireceğiz o şekilde yapacağız yani
+14:48  evet şimdi öncelikle başında bir
+14:50  sessizlik var Onu bir keselim müziği
+14:52  şöyle bir koyalım şöyle de bir
+14:54  müziğimizin başına bir Fate verelim
+14:56  biraz yumuşak girsin Evet dinleye
+14:58  dinleye bak kabaka yerleştirerek gidelim
+15:00  Şimdi yerleştirirken neye göre
+15:02  yerleştirdiğim bakın altta Ses
+15:04  dalgalarını görüyorsunuz burada bu
+15:06  ritmin değiştiği her yerde görüntümü
+15:08  değiştiriyorum kısaca Evet ben mesela
+15:11  görüntünün buradan sonrasını
+15:12  kullanmayacağım Dolayısıyla buradan
+15:14  sonrasını silmek için şöyle Gelip
+15:16  buradan tutup videoyu buraya kadar
+15:18  kapatabilirim şuraya kadar kapatabilirim
+15:21  veya böyle yapmak yerine gelip buradan e
+15:24  razer toolu alıp eşlere benziyor Zaten
+15:27  tip olarak buradan iste değim bölgeden
+15:29  gelip kesebilirim videoyu bölebilirim ve
+15:32  son böldüğüm ve kullanmayacağım diğer
+15:34  parçayı da silip Yoluma devam edebilirim
+15:37  veya hiç bunlarla uğraşmayı bundan sonra
+15:40  razer tool un şurada görmüş olduğunuz
+15:42  gibi kısa yolu var c harfi c harfini
+15:44  kullanarak Yani daha seri bir şekilde de
+15:47  işlerimi görebilirim Bu arada burada
+15:49  böyle bir yakın ayak görüntüsü var zaten
+15:51  ben tekrar yakın bir görüntüden ziyade
+15:53  bir genel görüntü görmek istiyorum o
+15:55  yüzden şunu böyle çektim hemen seçmiş
+15:57  olduğum görüntülerde daha genel ne var
+15:59  vardı bir bakıyorum Hah şu vardı mesela
+16:00  bunu alalım buraya yerleştirelim Burada
+16:03  mesela sadece şu koşma sahnesini
+16:05  alacağım bunu buradan kapattım şöyle bu
+16:07  kadar koşması yeter şimdi buraya attım
+16:10  burada Mesela şuraya kadar koyalım ritim
+16:12  burada değişiyor Şuradaki Ya bunu tabii
+16:14  Zamanla daha iyi okur hale geleceksiniz
+16:17  takıldığınız bir yer olursa tekrar
+16:19  tekrar videoyu başa sararak sonrasında
+16:22  aynı adımları uygulayarak
+16:23  deneyebilirsiniz Burada yine razer tool
+16:26  un kısa yolunu kullandım Ve bir sonraki
+16:28  klibi de kullanmayacağım kısmı kestim
+16:30  Mesela şunu kullanmayacağım sildim
+16:32  direkt şöyle bir izleyelim ne yaptık ya
+16:34  Nasıl bir şey oldu Bir bakalım bir
+16:36  mesela burada da şu görüntüyü kullanalım
+16:38  bakın burada müzik değişecekti otomatik
+16:40  olarak ben hemen orayı sildim Şimdi
+16:42  burada da hemen bu görüntümüzü alalım
+16:45  Hatta size şunu da göstereyim Bakın
+16:47  şimdi burada bu videonun Ben bir sonraki
+16:49  videonun Hemen peşine gelmesini
+16:51  istiyorum bunu böyle sürükleyip tam
+16:53  buraya bırakmak yerine şöyle bir kısa
+16:55  da tercih edebilirim buradaki
+16:56  boşluğu tıklarım Sağ tıklarım ripple
+16:59  Delete dediğimde otomatik olarak bu
+17:01  buraya yapışır Mesela bu çok uzadı Ben
+17:04  aslında bunun şurası tam şuradan
+17:07  itibaren olsun istiyorum o yüzden hemen
+17:09  geldim şöyle bu şekilde bıraktım Buradan
+17:12  itibaren de silelim Ve artık şu son
+17:15  görüntümüz Şuradaki bunu da böyle gelsin
+17:18  ve burada da müziğimizi de keselim
+17:21  Burada da bitirelim şimdi bir bakalım
+17:23  genel olarak ne yaptık
+17:38  Evet videomuz bu kadar şimdi videomuzu
+17:40  bitirirken istiyorum ki son görüntü
+17:43  siyahlaşır kapansın Bunun için de burada
+17:45  bizim E şu sekmelerin arasında efekt
+17:49  efektler kısmı var Hemen onu bulalım Bu
+17:52  arada böyle çok karışık yeri
+17:53  bulamıyorsanız bakın şurada ok var Oka
+17:55  geldiğinizde Burada da gözüküyor Eğer
+17:57  mesela burada açık değilse ve kapalıysa
+17:59  burada Windows'a Gelip buradan ilgili
+18:02  Yeri bulup açabilirsiniz
+18:03  kapatabilirsiniz buradan efekt kısmına
+18:06  geldiğimizde şuradan hemen video
+18:08  transition geliyorum dissolve kısmına
+18:10  geliyorum ve dissolve sekmesinin altında
+18:12  Deep To Black kısmını alıp videonun
+18:16  bakın sonuna doğru bırakıyorum Burada
+18:18  hemen geldi izleyelim Nasıl oldu bu
+18:21  arada Burada bir sürü video geçiş efekti
+18:24  var Farklı farklı bunları deneyip
+18:26  deneyip bulabilirsiniz mesela
+18:29  çok hızlı kapandı ben bunu Biraz daha
+18:31  yavaş yavaş siyahlaşması istiyorum tutup
+18:34  çektiğimde artık Biraz daha yavaş bir
+18:36  şekilde kararacak
+18:39  ekran
+18:41  güzel fakat şu an görüntü yavaş yavaş
+18:44  kararıyor ama müzik birden kesiliyor Ben
+18:47  müziğin de yavaş yavaş azalmasını
+18:49  istiyorum bunu da aynı şekilde buradan
+18:51  gelip efektler kısmından bu sefer audio
+18:54  transition gelip bir Fate ile videomuzu
+18:57  bitirebiliriz
+18:59  ama hemen hızlıca şunu da göstereyim
+19:01  geri aldım klimi gelip şu sonuna
+19:04  dikkatlice baktığınızda bir kare
+19:06  göreceksiniz bu kare az önce de
+19:08  göstermiştim sol tıkla tutup Mouse'un
+19:11  çektiğinizde bakın bize böyle bir Fate
+19:14  imkanı veriyor böyle uygun bir Fade out
+19:18  yapabilirsiniz ben hemen Deep to blin
+19:21  aynı hizasına
+19:24  çekeyim ve senkronize bir şekilde ekran
+19:27  karken müziğimiz de azalarak bitsin
+19:30  hemen
+19:33  bakalım Evet şimdi videomuz genel
+19:36  hatlarıyla bitmiş oldu ve biz export
+19:39  alacağız render aşamasına geldik
+19:41  yapmamız gereken basitçe şu file kısmına
+19:44  gelip exporta gelip medyaya tıklayıp
+19:47  export ekranına gelebiliriz hemen
+19:49  Diğerlerini de hızlıca göstereyim geri
+19:51  geliyorum veya bakın burada edit export
+19:53  import kısmı bölgesi var Buradan direkt
+19:56  exporta tıklayabilir yine bu ekranı
+19:58  Gelebiliriz ya da kısa yol olarak comand
+20:01  M veya Ctrl m'yi tıklayarak export
+20:04  kısmına gelebiliriz burada dosyamızın
+20:06  adını girmemizi istiyor Buraya biz
+20:09  motivasyonla ilgili bir içerik
+20:10  ürettiğimizi düşünerek motivasyon
+20:12  videosu buna diyelim Daha sonrasında
+20:15  burada nereye kaydedeceğim seçebiliriz
+20:17  tıklayalım bize bir gözat penceresi
+20:20  açıldı buradan kaydetmek istediğimiz
+20:22  yere gelelim burada ben bu klasörün
+20:24  içine kaydedeceğim Onun dışında burada
+20:26  diğer ayarlar var ilerleyen videolarda
+20:29  detaylıca render ayarlarını inceleriz
+20:32  export dediğimizde artık videomuzu
+20:35  kaydedecek Kullanıma hazır
+20:37  olacak evet videomuz Başarılı bir
+20:40  şekilde kaydedildi kaydettiğimiz
+20:42  videomuzu
+20:56  izleyelim Evet istediğimiz gibi bir
+20:58  video oluşturduk Evet sevgili arkadaşlar
+21:01  bu videomuzda Premier pro'da basit bir
+21:03  şekilde nasıl proje açılır nasıl
+21:06  videoları oraya ekleriz nasıl keser
+21:09  Biçer yapıştırır müzik ekler en sona da
+21:12  export alır ve işimizi görürüz kabaca
+21:14  bunu bir görmüş olduk bu arada abone
+21:16  olmayı beğenmeyi unutmayın basit bir
+21:19  şekilde anlatmaya çalıştım anlamadığınız
+21:21  yerleri yorumlarda belirtirseniz üzerine
+21:24  tekrar bir video çekebilirim ilerleyen
+21:26  videolarda görüşmek üzere hoşça kalın
+21:29  deneme deneme Evet eğer 2025 yılında
+21:32  Eğer 2020 marker ekleyeceğim sonr Ah
+21:36  Işık
+21:37  git ık geri al geri al geri al geri al
+21:44  Merhaba ekran kaydı almamışım ya kaç
+21:47  dakikalık kayıt yaptım ekran kaydı
+21:50  almamışım sil o zaman sil Evet videonun
+21:54  bu kısmında bilgisayarın ekran kaydını
+21:56  açmayı unuttuğum için tekrar çekiyorum

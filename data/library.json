@@ -1,0 +1,1108 @@
+{
+  "project": {
+    "name": "Kesit Akademi",
+    "kind": "youtube_clip_excerpts",
+    "generated_at": "2026-12-04T16:20:57+00:00",
+    "notice": "Kesitler YouTube'daki Premiere Pro eğitim videolarından kısa alıntılardır; kaynaklar bağlantılıdır."
+  },
+  "topics": [
+    {
+      "id": "temel",
+      "label": "Temel"
+    },
+    {
+      "id": "arayuz",
+      "label": "Arayüz"
+    },
+    {
+      "id": "kesme",
+      "label": "Kesme"
+    },
+    {
+      "id": "ses",
+      "label": "Ses"
+    },
+    {
+      "id": "renk",
+      "label": "Renk"
+    },
+    {
+      "id": "kurgu",
+      "label": "Kurgu"
+    },
+    {
+      "id": "ihraç",
+      "label": "İhraç"
+    }
+  ],
+  "sources": [
+    {
+      "id": "yy00Xfpozpc",
+      "video_id": "yy00Xfpozpc",
+      "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+      "channel": "Onur Naci Ozturkler",
+      "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+      "uploaded": "2024-01-19",
+      "duration": 1055,
+      "clip_count": 5,
+      "clip_ids": [
+        "yy00-01",
+        "yy00-02",
+        "yy00-03",
+        "yy00-04",
+        "yy00-05"
+      ],
+      "first_clip_id": "yy00-01"
+    },
+    {
+      "id": "NP6yCxfEICk",
+      "video_id": "NP6yCxfEICk",
+      "title": "Sıfırdan Premier Pro Öğren | Video Montaj–Edit Nasıl Yapılır?",
+      "channel": "Muhlis Akkoca",
+      "url": "https://www.youtube.com/watch?v=NP6yCxfEICk",
+      "uploaded": "2023-08-16",
+      "duration": 2238,
+      "clip_count": 4,
+      "clip_ids": [
+        "np6-01",
+        "np6-02",
+        "np6-03",
+        "np6-04"
+      ],
+      "first_clip_id": "np6-01"
+    },
+    {
+      "id": "sXnl3P0mNwU",
+      "video_id": "sXnl3P0mNwU",
+      "title": "30 DAKİKADA SIFIRDAN PREMİERE PRO 2025 ÖĞREN! | TEMEL PREMİERE PRO EĞİTİMİ",
+      "channel": "Halit Can Göçer",
+      "url": "https://www.youtube.com/watch?v=sXnl3P0mNwU",
+      "uploaded": "2024-10-25",
+      "duration": 1680,
+      "clip_count": 4,
+      "clip_ids": [
+        "sxn-01",
+        "sxn-02",
+        "sxn-03",
+        "sxn-04"
+      ],
+      "first_clip_id": "sxn-01"
+    },
+    {
+      "id": "bHYPeZNiTAs",
+      "video_id": "bHYPeZNiTAs",
+      "title": "Sıfırdan Video Düzenlemeyi Öğrenin ( Adobe Premiere Pro 2023 Dersleri )",
+      "channel": "Mehmet Üzüm",
+      "url": "https://www.youtube.com/watch?v=bHYPeZNiTAs",
+      "uploaded": "2023-02-25",
+      "duration": 3630,
+      "clip_count": 4,
+      "clip_ids": [
+        "bh-01",
+        "bh-02",
+        "bh-03",
+        "bh-04"
+      ],
+      "first_clip_id": "bh-01"
+    },
+    {
+      "id": "BSrMu1WhWu0",
+      "video_id": "BSrMu1WhWu0",
+      "title": "Sıfırdan Premiere Pro Öğrenin | Arayüz, Basit Kurgu, Render Alma",
+      "channel": "Ferdi Şen",
+      "url": "https://www.youtube.com/watch?v=BSrMu1WhWu0",
+      "uploaded": "2025-01-08",
+      "duration": 1324,
+      "clip_count": 4,
+      "clip_ids": [
+        "bsr-01",
+        "bsr-02",
+        "bsr-03",
+        "bsr-04"
+      ],
+      "first_clip_id": "bsr-01"
+    },
+    {
+      "id": "xxgp8PPknS4",
+      "video_id": "xxgp8PPknS4",
+      "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+      "channel": "Onur Naci Ozturkler",
+      "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+      "uploaded": "2026-04-09",
+      "duration": 4494,
+      "clip_count": 5,
+      "clip_ids": [
+        "xx-01",
+        "xx-02",
+        "xx-03",
+        "xx-04",
+        "xx-05"
+      ],
+      "first_clip_id": "xx-01"
+    }
+  ],
+  "clips": [
+    {
+      "id": "yy00-01",
+      "topic": "arayuz",
+      "topic_label": "Arayüz",
+      "title": "Arayüzü tanıma: hangi panel ne için?",
+      "caption": "Premiere Pro açıldığında hangi alanın hangi işi yaptığını, proje ve timeline mantığını hızlıca gösterir.",
+      "takeaway": "Proje panelinde medyayı topla, timeline'da düzenle; arayüzü kendine göre değiştirebilirsin.",
+      "terms": [
+        "Arayüz",
+        "Proje paneli",
+        "Kontrol paneli",
+        "Zaman çizgisi",
+        "Lumetri Color"
+      ],
+      "questions": [
+        "Premiere Pro açıldığında hangi panelde videoları aktarırım?",
+        "Proje, kontrol ve zaman çizgisi hangi alanlardır?",
+        "Arayüzü kendime göre değiştirebilir miyim?",
+        "Lumetri Color panelini neden tek başına bıraktım?",
+        "Proje paneline yeni bir dosya aktarmak için hangi menüyü kullanırsınız?",
+        "Timeline'da bir kliğin konumunu değiştirmek için ne yapabilirsiniz?"
+      ],
+      "quote": "arayüzü buradan değiştirebilirsiniz farklı farklı arayüz şekilleri var Ben kendime özel bir çalışma ekranı yapmışım siz isterseniz düzenleyebilirsiniz isterseniz normal kendi haliyle kullanabilirsiniz Peki Ekranımda neler olması gerekiyor ilk önce program dediği yer videoyu izlediğimiz yer videoyu attığımızda burada izleyeceğiz sol tarafta eek kontrolü görmemiz gerekiyor e Kont controls videol düzenlediğimiz ayarlarını yaptığımız bir yer Sol altta proje dediği bölüm videoları aktardığımız yani çalışacağımız görselleri videoları müzikleri toparladığımız yer proje projenin içerisinde toparlayıp sonra çalışıyoruz efektler bölümünde de yapabileceğimiz videolarımızı atabileceğimiz efektler",
+      "duration": 33.03,
+      "start": 132.0,
+      "end": 165.0,
+      "file": "clips/yy00-01.mp4",
+      "thumb": "thumbs/yy00-01.jpg",
+      "source": {
+        "video_id": "yy00Xfpozpc",
+        "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+        "uploaded": "2024-01-19",
+        "duration": 1055
+      }
+    },
+    {
+      "id": "yy00-02",
+      "topic": "renk",
+      "topic_label": "Renk",
+      "title": "Lumetri Color ile renkleri değiştirme",
+      "caption": "Lumetri Color ile videonun renklerini canlandırmasını ya da siyah beyaz hale getirmesini nasıl yaptığını gösterir.",
+      "takeaway": "Lumetri Color, videonun renklerini ve tonlarını düzenlemek için kullanılan bir renk düzeltme panelidir.",
+      "terms": [
+        "Lumetri Color",
+        "Renk düzeltme",
+        "Canlı görünüm",
+        "Siyah beyaz",
+        "Renk"
+      ],
+      "questions": [
+        "Lumetri Color ne işe yarar?",
+        "Bir videoyu daha canlı göstermek için ne kullanabilirim?",
+        "Videoyu siyah beyaz yapmak için nereye bakmam gerekiyor?",
+        "Renkleri değiştirmek için hangi paneli kullanmalıyım?",
+        "Lumetri Color panelini ekranın hangi alanında açabilirsiniz?",
+        "Renkleri değiştirmek videonun atmosferini nasıl etkiler?"
+      ],
+      "quote": "değil sadece Sağ üstte bir tane lumetri Color bıraktım lumetri Color ne lumetri Color videomuzun renkleriyle oynadığımız yer Renk yapmak nedir kardeşim bir film var mesela o soluk bir şekilde çekildi onu daha mavi göstermek daha yeşil göster videonuzu daha canlı göstermek için lumetri colan yararlanıyorsunuz Mesela benim bu videomu bu halden Şu hale getirebilirim veya renkleriyle oynayıp siyah beyaz yapabilirdim ama ben ne yaptım şu hale getirdim yani renkleriyle oynamak için de lumetri Color bölümünü kullanıyoruz lumetri Bu kelimeyi aklınıza yazın kardeşim videolarımızı çekip proje bölümünü atmamız gerekiyor ne yapacağız 3 tane videomu çekip attım bir tane müzik attım şimdi benim içeri aktardığım burada",
+      "duration": 35.0,
+      "start": 200.0,
+      "end": 235.0,
+      "file": "clips/yy00-02.mp4",
+      "thumb": "thumbs/yy00-02.jpg",
+      "source": {
+        "video_id": "yy00Xfpozpc",
+        "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+        "uploaded": "2024-01-19",
+        "duration": 1055
+      }
+    },
+    {
+      "id": "yy00-03",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "V ve A kanalları: video ve ses katmanları",
+      "caption": "Timeline'da V1, V2, A1, A2 gibi kanalların video ve sesleri nasıl temsil ettiğini ve üstteki görüntünün ön planda çıkmasını açıklar.",
+      "takeaway": "V kanalları görüntüyü, A kanalları sesi taşır; üstteki video katmanı altındakine karşı ön planda görünür.",
+      "terms": [
+        "V1",
+        "A1",
+        "Katman",
+        "Video kanalı",
+        "Ses kanalı"
+      ],
+      "questions": [
+        "V1, V2 ve A1, A2 ne anlatıyor?",
+        "Üstteki videonun ön planda görünmesinin sebebi nedir?",
+        "Video ve ses kanallarını nasıl ayırt ederim?",
+        "V3 neden V1'den önce görünür?",
+        "Katman sırasını değiştirdiğinizde üstteki klip ne olur?",
+        "A1 kanalına hangi dosyaları aktarabilirsiniz?"
+      ],
+      "quote": "istersem Buradan workspace vertical da getirebilirim bak çalışma şeklimizi biraz değiştirmiş olduk açıkçası videomuzu daha böyle büyük büyük görelim şimdi projemize bir video daha atacağım ekran görüntüsü şimdi İkisinde de ses var şimdi bak bu katman mantığında üsttekiler videodur alttakiler sestir A1 L A2 A3 sesler V1 V2 V3 de videolar Kanka katman mantığı şöyle işler V3 her zaman V1 den daha önce görünür bu katman mantığında en üstte olan kazanır kardeşim Altta kalanın canı çıksın üstte olan görünür kanka bunu kitaplık örneğiyle veriyorum her zaman bir tane ansiklopedinin önüne küçük bir kitap",
+      "duration": 32.03,
+      "start": 268.0,
+      "end": 300.0,
+      "file": "clips/yy00-03.mp4",
+      "thumb": "thumbs/yy00-03.jpg",
+      "source": {
+        "video_id": "yy00Xfpozpc",
+        "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+        "uploaded": "2024-01-19",
+        "duration": 1055
+      }
+    },
+    {
+      "id": "yy00-04",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "V ve C tuşlarıyla kesme ve kırpma",
+      "caption": "Seçim aracının V tuşuyla nasıl açıldığını, C ile razer tool'un videoyu bölmesini ve parçaları silmeyi gösterir.",
+      "takeaway": "V ile seç, kırp ve taşı; C ile bir yere çentik atıp videoyu böl, istenmeyen kısmı sil.",
+      "terms": [
+        "Seçim aracı",
+        "V tuşu",
+        "C tuşu",
+        "Razer tool",
+        "Kesme"
+      ],
+      "questions": [
+        "V tuşu hangi aracı açar?",
+        "C tuşuyla videoyu nasıl keserim?",
+        "Seçim aracıyla kırpma ve taşıma yapabilir miyim?",
+        "Kesmeden sonra parçayı nasıl silebilirim?",
+        "Bir klibin başlangıç ve bitiş noktalarını nasıl belirlersiniz?",
+        "Seçim aracıyla kliğin boyutunu değiştirebilir misiniz?"
+      ],
+      "quote": "izlerken kasıyorsa bu ayarı yapıyorsun şimdi premier'de video ve ses düzenlemek için temel araçlarımız var en çok kullandığımız selection tool v v tuşu bak V tuşu her işe yarar seçmeye sağdan kırpmaya soldan açmaya sağdan solda her şeyi seçip hareket etmemize yarar bak V tuşuna basılı tutarken her işlemimizi yapabiliyoruz sonrasında C tuşu var razer tool razer tool da videoları kesmeye yarar Aslında videoları bölmeye yarar kesmek dediğimiz o yani Gelip videonun burasına Çentik attığımda artık Gördüğün gibi seçip orayı silebilirim yani videoları oradan bölmem ie yarar bu",
+      "duration": 33.03,
+      "start": 392.0,
+      "end": 425.0,
+      "file": "clips/yy00-04.mp4",
+      "thumb": "thumbs/yy00-04.jpg",
+      "source": {
+        "video_id": "yy00Xfpozpc",
+        "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+        "uploaded": "2024-01-19",
+        "duration": 1055
+      }
+    },
+    {
+      "id": "yy00-05",
+      "topic": "kurgu",
+      "topic_label": "Kurgu",
+      "title": "Maskeleme, crop ve müzik katmanı",
+      "caption": "Opaklık altında maske, crop etkisi ve A2'de müzik katmanı ile ses dengesinin nasıl kurulduğunu gösterir.",
+      "takeaway": "Videonun sadece bir bölümünü göstermek için maske/crop kullanabilirsin; müziği ayrı bir ses kanalına koyup ses seviyelerini ayarlayabilirsin.",
+      "terms": [
+        "Maskeleme",
+        "Crop",
+        "Opaklık",
+        "A2",
+        "Ses ayarları"
+      ],
+      "questions": [
+        "Bir videonun sadece bir bölümünü nasıl gösterebilirim?",
+        "Crop etkisi ile videoyu nasıl kırpabilirim?",
+        "Müziği A2'ye koyduğumda sesler nasıl çalışır?",
+        "Audio Track Mixer'ı ne için kullanılır?",
+        "Opaklık ile maske arasındaki fark nedir?",
+        "Müzik kanalındaki ses seviyesini nasıl ayarlıyorsunuz?"
+      ],
+      "quote": "videomuzu kırpabilirim bu kırpma ve maskeleme işlemleri de videomuzun belli bölümlerini kullanıp bu şekilde büyütüp orayı görmemize yarar kardeşim Gördüğün gibi sadece artık videonun orasını görüyorum Şimdi sonunda zaten edit yapacağız alta da bir tane müziği çekip atmak için A2 atıyoruz bak Sesimin üzerine atarsam sesimi yok eder Sesimin altına başka bir katmana bir müzik attım şimdi başlattığımda müzik çok yüksek duyulacak Benim sesim duyulmuyor bile bu ses işlemleri içinde Windows bölümünden audio Track mixeri açabilirsin Çünkü bu windows'da bütün her şeyi kapatıp",
+      "duration": 35.0,
+      "start": 590.0,
+      "end": 625.0,
+      "file": "clips/yy00-05.mp4",
+      "thumb": "thumbs/yy00-05.jpg",
+      "source": {
+        "video_id": "yy00Xfpozpc",
+        "title": "15 dk'da SIFIRDAN Premiere Pro 2024 Öğren! 🔥 (Video Edit Dersleri)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=yy00Xfpozpc",
+        "uploaded": "2024-01-19",
+        "duration": 1055
+      }
+    },
+    {
+      "id": "np6-01",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Yeni proje oluşturma: isim, konum ve create",
+      "caption": "New Project ekranında proje adını, kayıt konumunu ve create ile başlatmayı adım adım gösterir.",
+      "takeaway": "Proje adını ve kayıt konumunu belirleyip create'a basmak, çalışmaya başlamak için yeterlidir; projeyi kolay bulabileceğin bir klasör seç.",
+      "terms": [
+        "New Project",
+        "Proje adı",
+        "Konum",
+        "Create",
+        "Proje dosyası"
+      ],
+      "questions": [
+        "Yeni proje oluştururken neye dikkat etmeliyim?",
+        "Proje dosyasını nereye kaydetmeliyim?",
+        "Open Project ile mevcut projeyi nasıl açarım?",
+        "Create tuşu ne yaptır?",
+        "Yeni proje ekranında hangi alanları dolduruyorsunuz?",
+        "Proje oluşturmadan önce neyi düşünmelisiniz?"
+      ],
+      "quote": "karşıma çıkıyor Ben şimdi yeni bir proje yapmak istiyorum Yeni bir video montajına başlamak istiyorum buradan New Project ve Open Project var open'dan mevcut bir projeyi açabilirim veya New Project kısmından da yeni bir proje oluşturabilirim Şimdi ben New Project diyeceğim tabii ki yeni proje kısmına geldiğimde burada bir İsim vermem gerekiyor burada proje ismini video montaj eğitimi dedim proj İstediğiniz yere bu projeyi kaydedebiliyorsunuz Premier Pro dosyasını kaydedebiliyorsunuz Ben masaüstünde proje dosyaları isminde bir klasör açtım bütün yaptığım video montajlarını o klasörün içerisine yedekliyorum Buradan lokasyonumuzu seçtikten sonra arkadaşlar başka burada yapmanız gereken hiçbir şey yok Proje ismimiz…",
+      "duration": 40.0,
+      "start": 120.0,
+      "end": 160.0,
+      "file": "clips/np6-01.mp4",
+      "thumb": "thumbs/np6-01.jpg",
+      "source": {
+        "video_id": "NP6yCxfEICk",
+        "title": "Sıfırdan Premier Pro Öğren | Video Montaj–Edit Nasıl Yapılır?",
+        "channel": "Muhlis Akkoca",
+        "url": "https://www.youtube.com/watch?v=NP6yCxfEICk",
+        "uploaded": "2023-08-16",
+        "duration": 2238
+      }
+    },
+    {
+      "id": "np6-02",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "C tuşuyla kesme, Z ile geri alma",
+      "caption": "C ile kesme aracını açıp videoya çentik atar, parçayı seçip siler; Z ile son işlemi geri alır ve timeline zoomunu ayarlar.",
+      "takeaway": "C ile kes, V ile seç ve sil; Z ile hatayı geri alabilir, timeline'ı büyütüp küçültüp ince çalışabilirsin.",
+      "terms": [
+        "C tuşu",
+        "Kesme aracı",
+        "Z tuşu",
+        "Geri alma",
+        "Timeline zoom"
+      ],
+      "questions": [
+        "C tuşu hangi aracı açar?",
+        "Kesmeden sonra Z tuşu ne yapar?",
+        "Timeline'ı nasıl büyütüp küçültürüm?",
+        "Kesilmiş parçayı nasıl silerim?",
+        "Kesme aracıyla videoyu bölmeden önce neye bakmalısınız?",
+        "Kesme işleminin ardından parçaları nasıl birbirinden ayırıyorsunuz?"
+      ],
+      "quote": "şuradan kesme aracı arkadaşlar kısa yolda C bakın C'ye bastım direkt seçti A'ya bastım mesela burayı seçti C'ye bastım kesmeyi seçti ben buraya gelip videomun istediğim yerini bu şekilde kesip aralarda bu şekilde işlemler yapabiliyorum kontrol Z'ye bastım geri aldım Bu arada Şuradaki Time like kısmından istediğim gibi Time Line'ı büyütüp küçülte biliyorum arkadaşlar Hatta şunu biraz daha şöyle sola alayım daha rahat gözükmesi için 14 inç MacBook Pro kullanıyorum o yüzden ekran biraz küçük geliyor olabilir Siz bu videoyu telefondan izlemeyin arkadaşlar Mümkün Mertebe büyük ekranlardan izlemeye çalışın bilgisayardan izlemeye çalışın detayları çok daha iyi görme şansınız olacaktır daha iyi öğrenme şansınız olacakt…",
+      "duration": 50.0,
+      "start": 580.0,
+      "end": 630.0,
+      "file": "clips/np6-02.mp4",
+      "thumb": "thumbs/np6-02.jpg",
+      "source": {
+        "video_id": "NP6yCxfEICk",
+        "title": "Sıfırdan Premier Pro Öğren | Video Montaj–Edit Nasıl Yapılır?",
+        "channel": "Muhlis Akkoca",
+        "url": "https://www.youtube.com/watch?v=NP6yCxfEICk",
+        "uploaded": "2023-08-16",
+        "duration": 2238
+      }
+    },
+    {
+      "id": "np6-03",
+      "topic": "ses",
+      "topic_label": "Ses",
+      "title": "Ses seviyesi kırmızıya çıktı: sesi düşürme",
+      "caption": "Ses seviyesi kırmızıya çıktığında sesin patlayabildiğini, ses dosyasını seçip ses seviyesini düşürmenin nasıl olduğunu gösterir.",
+      "takeaway": "Ses seviyesi kırmızıya çıkıyorsa ses patlar; dosyayı seçip ses seviyesini (gain) düşürerek güvenli bir seviyeye getir.",
+      "terms": [
+        "Ses seviyesi",
+        "Gain",
+        "Desibel",
+        "Kırmızı uyarı",
+        "Ses dosyası"
+      ],
+      "questions": [
+        "Ses seviyesi neden kırmızıya dönüyor?",
+        "Ses dosyasını nasıl kısaltırım?",
+        "Gain ile ses seviyesini nasıl değiştiririm?",
+        "Kırmızı ses seviyesi ne demek?",
+        "Ses seviyesini düşürdükten sonra nasıl kontrol edersiniz?",
+        "Desibel ses seviyesiyle nasıl ilişkilidir?"
+      ],
+      "quote": "yapabiliyoruz onu da hemen şöyle göstereyim bir ses dosyası atmıştık O Ses dosyasına tıkladım hemen aldım buraya doğru sürükledim yine Time bıraktım ses dosyama geldiğimde şöyle Hatta sesini kısalım bakın Şurada da ses seviyelerini görebiliyorsunuz Eğer arkadaşlar ses seviyesi kırmızıdaysa sesler patlıyor demek oluyor ve bu sesi biraz kısmamız gerekiyor demek oluyor şimdi ben bu sesi kısaca ama nasıl kısacağım yine buradaki ses dosyama tıkladım Giresun'un g'sine bastım ve Audi Game kısmı çıktı beyinden aklınızda bulunsun veyahut şöyle de yapabilirsiniz Sağ tuş yaparsınız aşağıya doğru gelirsiniz buradan Audi Game kısmından da burayı açabiliyorsunuz Şimdi şöyle bir detay var burada buradaki desibel ayarı 0 yazıy…",
+      "duration": 40.0,
+      "start": 840.0,
+      "end": 880.0,
+      "file": "clips/np6-03.mp4",
+      "thumb": "thumbs/np6-03.jpg",
+      "source": {
+        "video_id": "NP6yCxfEICk",
+        "title": "Sıfırdan Premier Pro Öğren | Video Montaj–Edit Nasıl Yapılır?",
+        "channel": "Muhlis Akkoca",
+        "url": "https://www.youtube.com/watch?v=NP6yCxfEICk",
+        "uploaded": "2023-08-16",
+        "duration": 2238
+      }
+    },
+    {
+      "id": "np6-04",
+      "topic": "kurgu",
+      "topic_label": "Kurgu",
+      "title": "Geçiş efekti ve video önizleme",
+      "caption": "İki video arasına geçiş efekti ekler, yerleştirir ve Space ile önizlemede nasıl göründüğünü gösterir.",
+      "takeaway": "İki klip arasına geçiş efekti yerleştirip Space ile başlatabilirsin; efekt hem görüntü hem ses için çalışabilir.",
+      "terms": [
+        "Geçiş efekti",
+        "Video klip",
+        "Ses efekti",
+        "Önizleme",
+        "Space"
+      ],
+      "questions": [
+        "İki video arasında nasıl geçiş efekti eklerim?",
+        "Geçiş efektini nasıl yerleştiririm?",
+        "Space tuşu ne yapar?",
+        "Geçiş efektinde ses de değişir mi?",
+        "Geçiş efektini ekledikten sonra süresini değiştirebilir misiniz?",
+        "Geçiş efektinin ses tarafını nasıl kontrol edersiniz?"
+      ],
+      "quote": "Şimdi bakın nasıl bir efekt geçiş olmuş hemen bakalım gördüğünüz gibi sesli bir şekilde geçiş efektimi burada tamamladım Bu arada şunu da söyleyeyim Buraya geldiğinizde proje kısmınızda şuraya çift tıkladığınızda tam ekran olarak yaptığınız son video düzenlemesini görebiliyorsunuz tekrardan çift tıkladığınızda da eski haline geliyor peki başka neler var Mesela ben bunu sildim veya silmeyi kalsın şuraya geleyim başka bir iki video arasına geleyim şurası güzel tekrardan yaklaştım burada puan geçiş efekti var buraya tıkladım aldım bunu buraya yerleştirdim şöyle yaklaştım tam yerleştirebilmişim mi diye bakın tam yerleştirebilmiş hem geçiş efekti mi veriyor hem de ses efekti veriyor otomatik olarak şöyle bir bakalım…",
+      "duration": 45.0,
+      "start": 1245.0,
+      "end": 1290.0,
+      "file": "clips/np6-04.mp4",
+      "thumb": "thumbs/np6-04.jpg",
+      "source": {
+        "video_id": "NP6yCxfEICk",
+        "title": "Sıfırdan Premier Pro Öğren | Video Montaj–Edit Nasıl Yapılır?",
+        "channel": "Muhlis Akkoca",
+        "url": "https://www.youtube.com/watch?v=NP6yCxfEICk",
+        "uploaded": "2023-08-16",
+        "duration": 2238
+      }
+    },
+    {
+      "id": "sxn-01",
+      "topic": "arayuz",
+      "topic_label": "Arayüz",
+      "title": "Medya aktarma ve proje paneli",
+      "caption": "Görüntü ve videoları proje paneline aktarır, proje ile timeline arasındaki farkı ve timeline'da gezinmeyi gösterir.",
+      "takeaway": "Medyayı proje paneline aktar, timeline'a al; proje panelinde ham görüntüler, timeline'da düzenleme yapılır.",
+      "terms": [
+        "İçe aktar",
+        "Proje paneli",
+        "Timeline",
+        "Medya",
+        "Arayüz"
+      ],
+      "questions": [
+        "Videoları nasıl projeye aktarırım?",
+        "Proje paneli ile timeline arasındaki fark nedir?",
+        "Timeline'da videoların üzerinde nasıl gezinirim?",
+        "Aktardığım dosyaları nerede bulurum?",
+        "Proje paneline medya aktarmak için hangi yöntemleri kullanırsınız?",
+        "Timeline'da bir kliğin üzerine tıklamak ne gösterir?"
+      ],
+      "quote": "indirilenler dosyasından aktarabilirim ya da Pictures kısmından alabilirim Ben seçtiğim görüntülerle beraber import diyorum ve Direkt benim timeline bu Videolar geldi önceki sürümlere göre daha farklı bir arayüz var daha farklı kastım daha mekanik daha modern duran bir arayüz var Bakın ben buradaki mavi çubuğu tutarak timeline üzerinde videolarımın üzerinde gezebiliyorum Şimdi arkadaşlar ilk defa premieri öğrenecek olan arkadaşlara söylüyorum soldaki kısım bu kısım benim ham görüntülerim yani işlenmemiş görüntülerim bulunduğu bir kütüphane ben buraya çift tıklayarak Bilgisayarımdan görüntü aktarabiliyor atıyorum bunu seçtim Aça bastım ve o",
+      "duration": 40.01,
+      "start": 130.0,
+      "end": 170.0,
+      "file": "clips/sxn-01.mp4",
+      "thumb": "thumbs/sxn-01.jpg",
+      "source": {
+        "video_id": "sXnl3P0mNwU",
+        "title": "30 DAKİKADA SIFIRDAN PREMİERE PRO 2025 ÖĞREN! | TEMEL PREMİERE PRO EĞİTİMİ",
+        "channel": "Halit Can Göçer",
+        "url": "https://www.youtube.com/watch?v=sXnl3P0mNwU",
+        "uploaded": "2024-10-25",
+        "duration": 1680
+      }
+    },
+    {
+      "id": "sxn-02",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "C ve V tuşlarıyla kesme ve parçalara bölme",
+      "caption": "C ile kesme aracını açıp videoya kesik atar, V ile seçim aracına dönüp parçaları taşır veya siler.",
+      "takeaway": "C ile videoyu böl, V ile seç; parçayı taşıyabilir, istenmeyen kısmı silebilirsin.",
+      "terms": [
+        "C tuşu",
+        "V tuşu",
+        "Kesme aracı",
+        "Seçim aracı",
+        "Parçalara bölme"
+      ],
+      "questions": [
+        "C tuşuyla kesme aracını nasıl açarım?",
+        "Kesmeden sonra V tuşuna geri basmak ne yapar?",
+        "Kesilmiş parçayı nasıl taşıyabilirim?",
+        "Kesilen parçayı nasıl silerim?",
+        "Kesmeden sonra parçaların sırasını değiştirebilir misiniz?",
+        "Bir parçayı başka bir zamanlamaya taşımak ne yapar?"
+      ],
+      "quote": "selection tool kısa yolu ve yani bakın burada razer tool var ya kısa yolu C şimdi c ile V tuşları arasında bir hayle gip geleceğiz şu yüzden C bizim kesme aracımız B'ye bastım C'ye bastım bakın kendisi burada zaten geçiyor Bunu görebiliyoruz C'ye geldim ve buraya bir kesik attım Sonra V tuşuna geri bastım gördüğünüz gibi bu kesik sayesinde videom bölündü Ve ben bunu buraya taşıdım ya da gelip buraya bir kesik atıp bu kısmı silebilirim geri alıyorum tekrar söylüyorum Arkadaşlar bu videoda aşırı detaya değinmiyorum bu video Premier benim işimi görsün premieri kullan aı öğreneyim diyen kişiler içindir daha detaylı bir eğitim Serim eski videolarımda mevcut oraya bir göz atabilirsiniz O yüzden gerekli görmediğim ara…",
+      "duration": 50.02,
+      "start": 535.0,
+      "end": 585.0,
+      "file": "clips/sxn-02.mp4",
+      "thumb": "thumbs/sxn-02.jpg",
+      "source": {
+        "video_id": "sXnl3P0mNwU",
+        "title": "30 DAKİKADA SIFIRDAN PREMİERE PRO 2025 ÖĞREN! | TEMEL PREMİERE PRO EĞİTİMİ",
+        "channel": "Halit Can Göçer",
+        "url": "https://www.youtube.com/watch?v=sXnl3P0mNwU",
+        "uploaded": "2024-10-25",
+        "duration": 1680
+      }
+    },
+    {
+      "id": "sxn-03",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Timeline'da marka (marker) bırakma",
+      "caption": "Timeline'a marka bırakır, videoyu seçtiğinde veya seçmedikten farklı şekilde nasıl işaretlediğini ve markaya açıklama yazmayı gösterir.",
+      "takeaway": "M ile timeline'a marka bırakabilir, markaya çift tıklayarak açıklama ekleyebilirsin.",
+      "terms": [
+        "Marka",
+        "Marker",
+        "Timeline",
+        "Açıklama",
+        "Kısayol"
+      ],
+      "questions": [
+        "Timeline'a nasıl marka bırakırım?",
+        "Markaya tıklayıp açıklama nasıl yazılır?",
+        "Markayı çift tıklayınca ne olur?",
+        "M tuşu ne için kullanılır?",
+        "Markayı kullanmak videoyu düzenlerken ne avantaj sağlar?",
+        "Markaya yazdığınız açıklamayı nasıl görürsünüz?"
+      ],
+      "quote": "artırabiliyor tekrar söylüyorum c ile V tuşları arasında çokça gidip geleceğinizi tahmin ediyorum başlayaca kullanacağımız araçlar Bunlar Bakın ben buraya da mark bırakabiliyor timeline bir Mark bıraktım buraya tıklayarak Ben geldim hiçbir videomu seçili değil Buraya bastım ya da geldim m'ye bastım bakın timeline Mark bıraktı ya da videom seçiliyken gelip m'ye basarsam videomun üzerine bir işaret bırakıyor Misal veriyorum ben işaretleri buraya bıraktım ve gelip bu işaretim üzerine çift tıkladım Burası değişecek buraya da açıklama yazıyorum Burası değişecek ve yerine şu gelecek deyip bunu turuncu yapıyorum mesela tamamen keyfime kalmış ve buradan ok'a basıyorum Şu anda benim markı değişti ve üzerine geldiğimde B…",
+      "duration": 53.02,
+      "start": 702.0,
+      "end": 755.0,
+      "file": "clips/sxn-03.mp4",
+      "thumb": "thumbs/sxn-03.jpg",
+      "source": {
+        "video_id": "sXnl3P0mNwU",
+        "title": "30 DAKİKADA SIFIRDAN PREMİERE PRO 2025 ÖĞREN! | TEMEL PREMİERE PRO EĞİTİMİ",
+        "channel": "Halit Can Göçer",
+        "url": "https://www.youtube.com/watch?v=sXnl3P0mNwU",
+        "uploaded": "2024-10-25",
+        "duration": 1680
+      }
+    },
+    {
+      "id": "sxn-04",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Kanalları kilitleyerek yanlış düzenlemeyi engelleme",
+      "caption": "Timeline'da bir kanalı kilitleyip görüntü ve ses düzenlemelerini engeller, yanlışlıkla değiştirmeyi önler.",
+      "takeaway": "Kilit işaretiyle kanalı kilitleyebilirsin; çalışırken düzenlenmesini istemediğin video ve ses kanallarını korursun.",
+      "terms": [
+        "Kilit",
+        "Kanallar",
+        "Video kanalı",
+        "Ses kanalı",
+        "Düzenleme"
+      ],
+      "questions": [
+        "Bir kanalı nasıl kilitlerim?",
+        "Kanalları kilitlemek neyi engeller?",
+        "Sesi ve görüntüyü ayrı ayrı kilitleyebilir miyim?",
+        "Kilit açmak için ne yapılır?",
+        "Kanalları kilitlemeden önce neyi kontrol etmelisiniz?",
+        "Kilitli bir kanala düzenleme yapmaya çalışırsanız ne olur?"
+      ],
+      "quote": "timeline yanında burada bir kilit işareti var buraya bastığınızda şu kısım bu sütun komple kilitlenecek bunları Mesela ben yukarıya alabilirim Hani çalışmam devam ediyorsa gelip sonra burayı kilitleyebilirim şu an Bakın ben buraya tıklayamıyorum aynı şekilde ses bölümünün de timeline kitliyorum ve bakın buraya dokunamıyorum Bu şekilde müdahale etmek istemediğiniz videolarınızı kilitleyebilir arkadaşlar bakın burada Mute seçeneğim var benim şöyle düşünelim Bunlar benim ses Dosyalarım Ya ben şunu şöyle ayarlayacağım bu iki sütunun sesini kapattım ve sadece buradaki sesi duyacağım Şu an ben gelip bunların alt alta olduğunu varsayarsak da şu an sadece en alttakinin sesini duyacağım Çünkü diğerlerinin sesini kapalı…",
+      "duration": 45.01,
+      "start": 800.0,
+      "end": 845.0,
+      "file": "clips/sxn-04.mp4",
+      "thumb": "thumbs/sxn-04.jpg",
+      "source": {
+        "video_id": "sXnl3P0mNwU",
+        "title": "30 DAKİKADA SIFIRDAN PREMİERE PRO 2025 ÖĞREN! | TEMEL PREMİERE PRO EĞİTİMİ",
+        "channel": "Halit Can Göçer",
+        "url": "https://www.youtube.com/watch?v=sXnl3P0mNwU",
+        "uploaded": "2024-10-25",
+        "duration": 1680
+      }
+    },
+    {
+      "id": "bh-01",
+      "topic": "arayuz",
+      "topic_label": "Arayüz",
+      "title": "Arayüz, yeni proje ve proje konumu",
+      "caption": "Premiere Pro açılış ekranında önceki projeler, Open Project ve New Project; proje adını ve kayıt konumunu seçmeyi gösterir.",
+      "takeaway": "Projeyi kolay bulabileceğin bir konuma kaydet ve ismini net ver; Open Project ile önceki çalışmana dönebilirsin.",
+      "terms": [
+        "Open Project",
+        "New Project",
+        "Proje adı",
+        "Lokasyon",
+        "Arayüz"
+      ],
+      "questions": [
+        "Yeni proje oluştururken isim ve konum neden önemli?",
+        "Open Project ile mevcut projeyi nasıl açarım?",
+        "Proje dosyasını hangi klasöre saklamalıyım?",
+        "Arayüzde önceki projeleri nerede görürsün?",
+        "Projeyi hangi klasöre kaydetmek sonradan bulmayı kolaylaştırır?",
+        "Açılış ekranında önceki projelere nasıl erişirsiniz?"
+      ],
+      "quote": "şöyle bir arayüz gelecek bu bölümde Biraz hızlı geçeceğim Ama bilmeniz gereken noktalarda değineceğim Burada hemen alt tarafta daha önceden açmış olduğunuz projeleri göreceksiniz Mesela ben reals üzerine bir proje hazırlamıştım onu iki saat önce üzerine çalışmışım onu burada görüyoruz Buna ek olarak ise mesela hard diskinizde bir proje var sol tarafta Open Project diyerek buradan o farklı projelerinizi de açabilirsiniz ama biz sıfırdan başlayacağız burada New project'e tıkladığımız zaman görmüş olduğunuz gibi bir arayüz karşımıza çıkacak burada ilk olarak bizim projemize bir isim vermemiz gerekiyor Mesela ben bu videoya şöyle yapalım 0'dan Premier Pro diye yazdım ardından biz bu projeyi Premier Projesi nereye",
+      "duration": 40.01,
+      "start": 205.0,
+      "end": 245.0,
+      "file": "clips/bh-01.mp4",
+      "thumb": "thumbs/bh-01.jpg",
+      "source": {
+        "video_id": "bHYPeZNiTAs",
+        "title": "Sıfırdan Video Düzenlemeyi Öğrenin ( Adobe Premiere Pro 2023 Dersleri )",
+        "channel": "Mehmet Üzüm",
+        "url": "https://www.youtube.com/watch?v=bHYPeZNiTAs",
+        "uploaded": "2023-02-25",
+        "duration": 3630
+      }
+    },
+    {
+      "id": "bh-02",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "V/A kanalları ve sadece ses ya da sadece video aktarma",
+      "caption": "V ve A kanallarını açıklar; bir dosyanın sadece sesini veya sadece görüntüsünü aktarma yöntemlerini gösterir.",
+      "takeaway": "Bir dosyanın hem sesi hem görüntüsü olabilir; V1'i kapatıp yalnızca sesi ya da A1'i kapatıp yalnızca görüntüyü aktarabilirsin.",
+      "terms": [
+        "V1",
+        "A1",
+        "Kanallar",
+        "Sadece ses",
+        "Sadece görüntü"
+      ],
+      "questions": [
+        "V1 ve A1 kanalları ne anlatıyor?",
+        "Bir dosyanın sadece sesini nasıl aktarırım?",
+        "Sadece görüntüsünü nasıl aktarırım?",
+        "Bir videoda hem ses hem video olmayabilir mi?",
+        "Sadece sesi aktarmak için hangi kanalı kapatırsınız?",
+        "Bir dosyanın hem sesi hem görüntüsü olmayabilir mi?"
+      ],
+      "quote": "siliyorum dikkat edin gördüğünüz gibi dosyanın Sadece sesini aktarıyor video gelmiyor Eğer ki ben sadece videoyu aktifleştirirsem bu sefer sadece video aktifleştirecektir şimdi bu da aklınızda bulunsun işinize yarayabilir Çünkü bazen şöyle problem olabiliyor ya videomda ses var Ses gelmiyor işte bunun nedeni buradaki a1'in kapalı olması hatta son ipucu daha vereyim Mesela ben bu videoyu içeriye aktardım onayladım Bu arada bunu ben sürekli Onaylıyorum Ama zaten bir videoya bu tarz projeleri bir kere aktardığınız zaman daha sonra tekrar bu onayı istemeyecektir Ben gösterdiğim için veriyorum Bu yüzden şimdi burada dikkat edin sesimizi ya da videomuzu basılı tutarak farklı kanallara alabiliyoruz Bu kanalları da şur…",
+      "duration": 75.01,
+      "start": 1265.0,
+      "end": 1340.0,
+      "file": "clips/bh-02.mp4",
+      "thumb": "thumbs/bh-02.jpg",
+      "source": {
+        "video_id": "bHYPeZNiTAs",
+        "title": "Sıfırdan Video Düzenlemeyi Öğrenin ( Adobe Premiere Pro 2023 Dersleri )",
+        "channel": "Mehmet Üzüm",
+        "url": "https://www.youtube.com/watch?v=bHYPeZNiTAs",
+        "uploaded": "2023-02-25",
+        "duration": 3630
+      }
+    },
+    {
+      "id": "bh-03",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "C tuşuyla kırpma, silme ve ripple",
+      "caption": "C ile videoyu kırpar, Backspace ile parçaları siler; ripple ile boşluğu kapatıp kurguyu sürdürmeyi gösterir.",
+      "takeaway": "C ile böl, istenmeyen kısmı sil; ripple kullanırsan boşluk otomatik kapanır ve klip sürer.",
+      "terms": [
+        "C tuşu",
+        "Kırpma",
+        "Backspace",
+        "Ripple",
+        "Silme"
+      ],
+      "questions": [
+        "C tuşuyla videoyu nasıl kırpırsınız?",
+        "Kesilen parçayı nasıl silerim?",
+        "Ripple edit ne yapar?",
+        "Kırpma ile silme arasındaki fark nedir?",
+        "Ripple kullanmak için hangi düğmeyi seçersiniz?",
+        "Silinen kliğin bıraktığı boşlukta ne olur?"
+      ],
+      "quote": "işlemine yarıyor bakın istediğim kadar kırpıyorum sonra üzerine seçip backspace'e basıp gördüğünüz gibi istediğimiz sahneleri şu an bakın sildim çok basit Ama oldukça etkili Peki bunu nerede kullanacağız Mesela ben bunları siliyorum şimdi şu videoyu içeriye aktaralım Şimdi şöyle bir YouTube videosu var gördüğünüz gibi başlangıçta hata var Mesela ben bu hatayı silmem lazım bunu yapmanın yöntemin razer tool'a gelip şu baştangıcı siliyorum Daha doğrusu razer ayırıyorum siliyorum ve şu boşluğa tıklayıp Express yaptığımda artık videomu başlangıcı gördüğünüz gibi burası oldu buradan başlıyor Bu birinci yöntem şimdi bir diğer yöntem ise bunu buraya alalım şimdi dikkat edin ben burada ripple geldiğim zaman şuradan şöyl…",
+      "duration": 60.03,
+      "start": 1480.0,
+      "end": 1540.0,
+      "file": "clips/bh-03.mp4",
+      "thumb": "thumbs/bh-03.jpg",
+      "source": {
+        "video_id": "bHYPeZNiTAs",
+        "title": "Sıfırdan Video Düzenlemeyi Öğrenin ( Adobe Premiere Pro 2023 Dersleri )",
+        "channel": "Mehmet Üzüm",
+        "url": "https://www.youtube.com/watch?v=bHYPeZNiTAs",
+        "uploaded": "2023-02-25",
+        "duration": 3630
+      }
+    },
+    {
+      "id": "bh-04",
+      "topic": "ihraç",
+      "topic_label": "İhraç",
+      "title": "Export: çalışma aralığı ve 1080p/4K ayarları",
+      "caption": "Export'a geçer, istediği kısım için çalışma aralığını seçer, 1080p ve 4K için hazır ayarlara bakar.",
+      "takeaway": "Export'a girip istediğin aralığı seç, hazır kalite ayarından 1080p/4K'yı seç; dosya adını ve konumunu belirle.",
+      "terms": [
+        "Export",
+        "Çalışma aralığı",
+        "1080p",
+        "4K",
+        "Hazır ayar"
+      ],
+      "questions": [
+        "Export'a nasıl ulaşırsınız?",
+        "İstediğimiz kısımı nasıl seçeriz?",
+        "1080p için hangi hazır ayarı kullanmalıyız?",
+        "4K için hangi seçeneği seçebiliriz?",
+        "Export ayarlarında kaliteyi nasıl seçersiniz?",
+        "Çalışma aralığını belirlemek ne için kullanılır?"
+      ],
+      "quote": "uzundu son olarak export aşamasına geçiş yapalım videomuzun başlangıcını ve sonunu seçerek dışarıya aktaracağımız bölüm bunu seçmek için Mesela ben bu videomu böyle tamamladım Tamam şimdi hile aralığı o ile bittiği noktayı seçiyoruz ben tamamen şu an örnek bir sahne seçtim ardından bunun kısa yolu kontrol m'dir bastığımız zaman açılacak dikkat edin import edit editi yaptık export'a geçtik istersek burada sol üst taraftan tıklayarak da editte isek şu an mesela bunu kapattım buradan export'a basarak da da geçebilirsiniz aklınızda bulunsun ve açtığımız zaman burada dışarıya aktaracağımız proje bir isim vermemiz lazım buraya örnek proje diyorum konumunu seçmeliyiz masaüstü şu anda Tabii ki Tabii siz farklı bir yere…",
+      "duration": 60.03,
+      "start": 3300.0,
+      "end": 3360.0,
+      "file": "clips/bh-04.mp4",
+      "thumb": "thumbs/bh-04.jpg",
+      "source": {
+        "video_id": "bHYPeZNiTAs",
+        "title": "Sıfırdan Video Düzenlemeyi Öğrenin ( Adobe Premiere Pro 2023 Dersleri )",
+        "channel": "Mehmet Üzüm",
+        "url": "https://www.youtube.com/watch?v=bHYPeZNiTAs",
+        "uploaded": "2023-02-25",
+        "duration": 3630
+      }
+    },
+    {
+      "id": "bsr-01",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Yeni proje: isim, konum, şablon ve create",
+      "caption": "Yeni proje ekranında ad, konum, şablon seçimi ve create ile projeyi oluşturmayı gösterir.",
+      "takeaway": "Proje adını ve kayıt konumunu belirle, şablon gerekmiyorsa create'a bas; projeyi örnek videolarla test edebilirsin.",
+      "terms": [
+        "New Project",
+        "Şablon",
+        "Konum",
+        "Create",
+        "Örnek video"
+      ],
+      "questions": [
+        "Yeni proje oluştururken ne yapıyorsunuz?",
+        "Şablon (template) nedir?",
+        "Proje dosyasını nereye kaydederiz?",
+        "Create'a bastıktan sonra ne olur?",
+        "Proje oluştururken şablon seçmek ne işe yarar?",
+        "Create'a bastıktan sonra projeyi nereye kaydedersiniz?"
+      ],
+      "quote": "bir proje varsa buradan Open Project dediğimizde bize daha önceki projeleri açmamızı sağlıyor Öncelikle New Project diyelim ve yeni bir proje oluşturmasını söyleyelim bizi yeni bir proje açmak için böyle bir ekran karşıladı burada projemizin ismini girebiliriz buraya hemen Premier ders 1 diyelim Ondan sonra burada lokasyon bölümü var burada projemizi nereye kayt edeceğimizi seçmemizi istiyor seçme edebilirsiniz Şimdi hızlı hızlı geçeceğim Çok fazla detaya girmeye diyeceğim amacımız burada ilk etapta bir arayüzü görmek kısa bir kat işlemi yapmak ve render almak işimizi görmek hızlı bir şekilde bir görmüş olalım burada projemizin adını girdik burada nereye kaydedeceğim seçebiliriz Burada da template denilen kısım…",
+      "duration": 60.03,
+      "start": 60.0,
+      "end": 120.0,
+      "file": "clips/bsr-01.mp4",
+      "thumb": "thumbs/bsr-01.jpg",
+      "source": {
+        "video_id": "BSrMu1WhWu0",
+        "title": "Sıfırdan Premiere Pro Öğrenin | Arayüz, Basit Kurgu, Render Alma",
+        "channel": "Ferdi Şen",
+        "url": "https://www.youtube.com/watch?v=BSrMu1WhWu0",
+        "uploaded": "2025-01-08",
+        "duration": 1324
+      }
+    },
+    {
+      "id": "bsr-02",
+      "topic": "arayuz",
+      "topic_label": "Arayüz",
+      "title": "Sıra ayarları, timeline ve projeye medya ekleme",
+      "caption": "Sıranın 1920x1080 ve 25 fps olduğunu gösterir, timeline'daki video ve ses kanallarını, projeye medya eklemeyi anlatır.",
+      "takeaway": "Sıra ayarlarını hedef çıktıya göre belirle; timeline'da video ve ses kanallarını kullanıp medyayı projeye ekle.",
+      "terms": [
+        "Sıra",
+        "1920x1080",
+        "25 fps",
+        "Timeline",
+        "Proje paneli"
+      ],
+      "questions": [
+        "Sıra boyutunu ve kare hızını nasıl ayarlarım?",
+        "Timeline'da video ve ses kanalları nasıl görünür?",
+        "Projeye videoyu nasıl eklerim?",
+        "Proje paneli ne için kullanılır?",
+        "Sıra ayarını belirlerken neye bakmalısınız?",
+        "Timeline'da ses kanallarını nasıl ayırıyorsunuz?"
+      ],
+      "quote": "Sonrasında da burada sesle ilgili bir bölüm var bunu geçelim dokunmuyoruz dokunmuyoruz şuradan sekans mıza isim de verebiliriz Ben Premier ders 1 olarak sekans mıza bir isim vereyim ve Okey dediğimde bize istenilen özelliklerde sekans mızı oluşturdu Şimdi şöyle kısaca bir göz atarsak burada bizi bir timeline bölümü karşılıyor burada bir video kanalı video 1 video 2 video 3 kanalı burada audio ses kanalları audio 1 audio 2 audio 3 gidiyor Burada bir Project kısmı var burada video editie kullanacağımız görselleri buraya aktaracağız hemen projemize biz videomuzu ekleyelim yani böyle tek tek size şurada şu var burada bu var işte buraya faya tıklayınca şuraya gelirsiniz edit şunu yapabilirsiniz sekansta şunu böyle t…",
+      "duration": 60.03,
+      "start": 190.0,
+      "end": 250.0,
+      "file": "clips/bsr-02.mp4",
+      "thumb": "thumbs/bsr-02.jpg",
+      "source": {
+        "video_id": "BSrMu1WhWu0",
+        "title": "Sıfırdan Premiere Pro Öğrenin | Arayüz, Basit Kurgu, Render Alma",
+        "channel": "Ferdi Şen",
+        "url": "https://www.youtube.com/watch?v=BSrMu1WhWu0",
+        "uploaded": "2025-01-08",
+        "duration": 1324
+      }
+    },
+    {
+      "id": "bsr-03",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "Müzik fade-in, ses dalgası ve C ile kesme",
+      "caption": "Müziğin başındaki sessizliği keser, fade-in uygular, ses dalgasını gösterir; C ile videoyu kesip kullanılmayacak kısmı siler.",
+      "takeaway": "Müziği ses dalgasına göre yerleştir, başlangıç sessizliğini kes, fade-in ekle; C ile görüntüyü kesip kullanmayacağın kısmı sil.",
+      "terms": [
+        "Ses dalgası",
+        "Fade-in",
+        "C tuşu",
+        "Kesme",
+        "Müzik"
+      ],
+      "questions": [
+        "Müziğin başındaki sessizliği nasıl keseriz?",
+        "Fade-in nasıl uygulanır?",
+        "C tuşuyla videoyu kesip parçayı nasıl sileriz?",
+        "Ses dalgası neden önemli?",
+        "Fade-in'in işlevi nedir?",
+        "Müziği ses dalgasına göre yerleştirmek neden önemli?"
+      ],
+      "quote": "parçayı da silip Yoluma devam edebilirim veya hiç bunlarla uğraşmayı bundan sonra razer tool un şurada görmüş olduğunuz gibi kısa yolu var c harfi c harfini kullanarak Yani daha seri bir şekilde de işlerimi görebilirim Bu arada burada böyle bir yakın ayak görüntüsü var zaten ben tekrar yakın bir görüntüden ziyade bir genel görüntü görmek istiyorum o yüzden şunu böyle çektim hemen seçmiş olduğum görüntülerde daha genel ne var vardı bir bakıyorum Hah şu vardı mesela bunu alalım buraya yerleştirelim Burada mesela sadece şu koşma sahnesini alacağım bunu buradan kapattım şöyle bu kadar koşması yeter şimdi buraya attım burada Mesela şuraya kadar koyalım ritim burada değişiyor Şuradaki Ya bunu tabii Zamanla daha iyi o…",
+      "duration": 60.03,
+      "start": 940.0,
+      "end": 1000.0,
+      "file": "clips/bsr-03.mp4",
+      "thumb": "thumbs/bsr-03.jpg",
+      "source": {
+        "video_id": "BSrMu1WhWu0",
+        "title": "Sıfırdan Premiere Pro Öğrenin | Arayüz, Basit Kurgu, Render Alma",
+        "channel": "Ferdi Şen",
+        "url": "https://www.youtube.com/watch?v=BSrMu1WhWu0",
+        "uploaded": "2025-01-08",
+        "duration": 1324
+      }
+    },
+    {
+      "id": "bsr-04",
+      "topic": "ihraç",
+      "topic_label": "İhraç",
+      "title": "Export'a gitme: menü, Ctrl+M ve kayıt konumu",
+      "caption": "File > Export, Edit > Export ve Ctrl+M yollarıyla export ekranına geçer; dosya adı ve kayıt konumunu seçer.",
+      "takeaway": "Export'a menüden veya Ctrl+M ile ulaşabilirsin; dosya adı ve kayıt konumunu seçmeden önizlemeyi gözden geçir.",
+      "terms": [
+        "Export",
+        "Ctrl+M",
+        "Dosya adı",
+        "Konum",
+        "Render"
+      ],
+      "questions": [
+        "Export'a hangi yollardan ulaşabiliriz?",
+        "Ctrl+M ne yapar?",
+        "Export ekranında dosya adı ve konumu nasıl seçilir?",
+        "Export almadan önce neye bakmalıyız?",
+        "Export yapmadan önce neleri gözden geçirmelisiniz?",
+        "Export ekranındaki konumu değiştirmek neye yarar?"
+      ],
+      "quote": "çekeyim ve senkronize bir şekilde ekran karken müziğimiz de azalarak bitsin hemen bakalım Evet şimdi videomuz genel hatlarıyla bitmiş oldu ve biz export alacağız render aşamasına geldik yapmamız gereken basitçe şu file kısmına gelip exporta gelip medyaya tıklayıp export ekranına gelebiliriz hemen Diğerlerini de hızlıca göstereyim geri geliyorum veya bakın burada edit export import kısmı bölgesi var Buradan direkt exporta tıklayabilir yine bu ekranı Gelebiliriz ya da kısa yol olarak comand M veya Ctrl m'yi tıklayarak export kısmına gelebiliriz burada dosyamızın adını girmemizi istiyor Buraya biz motivasyonla ilgili bir içerik ürettiğimizi düşünerek motivasyon videosu buna diyelim Daha sonrasında burada nereye ka…",
+      "duration": 60.03,
+      "start": 1170.0,
+      "end": 1230.0,
+      "file": "clips/bsr-04.mp4",
+      "thumb": "thumbs/bsr-04.jpg",
+      "source": {
+        "video_id": "BSrMu1WhWu0",
+        "title": "Sıfırdan Premiere Pro Öğrenin | Arayüz, Basit Kurgu, Render Alma",
+        "channel": "Ferdi Şen",
+        "url": "https://www.youtube.com/watch?v=BSrMu1WhWu0",
+        "uploaded": "2025-01-08",
+        "duration": 1324
+      }
+    },
+    {
+      "id": "xx-01",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "New Project ve Open Project: İngilizce bilmemek sorun değil",
+      "caption": "New Project ve Open Project'in ne yaptığını, program için İngilizce bilmemenin bir sorun olmadığını ve proje kavramını basitçe açıklar.",
+      "takeaway": "New Project yeni bir proje oluşturur, Open Project mevcut bir projeyi açar; programdaki temel tuşları kullanman için İngilizce gerekmez.",
+      "terms": [
+        "New Project",
+        "Open Project",
+        "Proje",
+        "İngilizce",
+        "Arayüz"
+      ],
+      "questions": [
+        "New Project ve Open Project ne yapar?",
+        "Bu program için İngilizce bilmemek bir sorun mu?",
+        "Proje nedir?",
+        "Open Project ile neredeyiz?",
+        "Programı açtığınızda proje seçimi neden önemlidir?",
+        "Yeni bir proje oluşturmak için hangi adımları izlersiniz?"
+      ],
+      "quote": "çalışıyor. Yani İngilizce bilmene gerek yok bu program için. Özellikle amcalar, teyzeler, halalar, ablalar diyor ki ya bu programda İngilizce ben Capcut kullanayım. Benim İngilizcem yok diyor ya. İngilizce olmasına gerek yok. Çok basit. New project, open project. Yani new'ile open'ı bilecek kadar İngilizcen varsa bu programda geri kalan bir şey ya. Mesela bir tane tuş var. Consolidate double kids. Biz bu tuşu sürekli kullanıyoruz programda. Sor bir. Yani konsolate dup kitsin türkçesini bildiğin için mi kullanıyorsun? Hayır. O tuş bir işe yarıyor ve ben sana diyorum ki kol edit doublit şu işe yarar. Sen sonra onu öğrenmiyorsun. O kelimenin ne olduğunu bilmene de gerek yok. Gidiyorsun kullanıyorsun.…",
+      "duration": 40.0,
+      "start": 260.0,
+      "end": 300.0,
+      "file": "clips/xx-01.mp4",
+      "thumb": "thumbs/xx-01.jpg",
+      "source": {
+        "video_id": "xxgp8PPknS4",
+        "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+        "uploaded": "2026-04-09",
+        "duration": 4494
+      }
+    },
+    {
+      "id": "xx-02",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Proje ayarları: 1080, 4K, FPS ve dikey",
+      "caption": "Hazır şablonlardan custom ayarlara geçer; 1080x1920 30 FPS, 4K 3840x2160, 1080p 1920x1080 ve dikey oranları açıklar.",
+      "takeaway": "Proje ayarlarını hedef çıktıya göre belirle: yatay 1920x1080, dikey 1080x1920, 4K 3840x2160; kare hızını kaynağa ve yayına göre seç.",
+      "terms": [
+        "1080p",
+        "4K",
+        "FPS",
+        "Dikey",
+        "Proje ayarları"
+      ],
+      "questions": [
+        "Proje ayarlarında çözünürlük neden önemli?",
+        "1080p ve 4K arasındaki fark nedir?",
+        "Dikey reels için hangi oranı seçeriz?",
+        "FPS'i nasıl seçerim?",
+        "Proje ayarlarını kaynak video ile eşleştirmek neden önemlidir?",
+        "1080p ve 4K projeleri arasında hangi farkı duymak istersiniz?"
+      ],
+      "quote": "veya işte bir video indirdin. Videoyu indirdikten sonra sağ tıkladın. Özellikler dedin. Ne diyor bu videoya? Ayrıntılarda 2160'a 4096 çözünürlüğü var. 25 kare video diyor. O zaman geliyorsun buraya 2160'a 4096 yazdığında ve 25 kareyi seçtiğinde tam o videoya uygun bir proje açmış oluyorsun. Veya biz dedik ki abi ben mesela Reals üretiyorum Instagram'da. Onları nasıl yapıyorum? 50 FPS çekiyorum videolarımı kameramdan 4K çekim yapıyorum. Ama yayınlarken ben bunu 1080 yayınlayacağım ya. O yüzden projemi 1080 açabilirim. 1920 1080. Bu benim yayın render aldığımda göreceğim görüntü. 1080'e 1920 50 FPS proje açıyorum. Bunun için de editimi yapıyorum. Çıktı aldığımda 1081 dikey videom oluyor.…",
+      "duration": 80.0,
+      "start": 990.0,
+      "end": 1070.0,
+      "file": "clips/xx-02.mp4",
+      "thumb": "thumbs/xx-02.jpg",
+      "source": {
+        "video_id": "xxgp8PPknS4",
+        "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+        "uploaded": "2026-04-09",
+        "duration": 4494
+      }
+    },
+    {
+      "id": "xx-03",
+      "topic": "temel",
+      "topic_label": "Temel",
+      "title": "Kaynak (Source) panelinden projeye video alma",
+      "caption": "Source panelinde videoyu izler, IO tuşlarıyla bir bölümü keser, kaynağı projeye çeker ve katmanların nasıl göründüğünü gösterir.",
+      "takeaway": "Source panelinde bölümü kes (IO), projeye aktar; kaynağı televizyon rejisi gibi düşünüp sadece istediğin kısımları projeye al.",
+      "terms": [
+        "Source",
+        "IO tuşları",
+        "Kesme",
+        "Projeye aktar",
+        "Katman"
+      ],
+      "questions": [
+        "Source panelinin işlevi nedir?",
+        "IO tuşlarıyla videonun bir bölümünü nasıl keseriz?",
+        "Kaynağı projeye nasıl aktarırız?",
+        "Source ve projenin farkı nedir?",
+        "Kaynak panelindeki videoyu projeye aktarmanın avantajı nedir?",
+        "IO tuşlarıyla bölümü kesmek neden pratik bir yöntemdir?"
+      ],
+      "quote": "IO tuşlarıyla videonun bir bölümünü kestim. Bak bu kaynak. Bu da halihazırda gördüğüm projenin sonucu. Ben kaynakta videolarımı izlerim. Bunu çeker buraya bırakırım. Bak artık bu da projeme geldi. Gördün mü? Bu şekil projemi aldım. Yani sol tarafta projenin içine çekmek istediğin görüntüleri görüyorsun. Yani televizyon rejisi gibi düşün. Öncesinde bir bakıyorsun Arda Güler'i çeken kameraya. Arda Güler'i çeken kamera nasıl? Ha iyi. Tamam ona geçebiliriz diyorsun. geçtikten sonra artık herkes görüyor. Bunun gibi aslında reji gibi. Sol tarafta görüyorsun. Ha bu video nasıl güzel ha çek o zaman artık projede. Artık herkes görüyor. Sadece sen görmüyorsun. Mantık o şekil işliyor.…",
+      "duration": 50.0,
+      "start": 1245.0,
+      "end": 1295.0,
+      "file": "clips/xx-03.mp4",
+      "thumb": "thumbs/xx-03.jpg",
+      "source": {
+        "video_id": "xxgp8PPknS4",
+        "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+        "uploaded": "2026-04-09",
+        "duration": 4494
+      }
+    },
+    {
+      "id": "xx-04",
+      "topic": "kesme",
+      "topic_label": "Kesme",
+      "title": "Seçim aracı, V/A tuşları ve track select",
+      "caption": "Seçim aracını, V ve A tuşlarını, Shift ile toplu seçimi ve Track Select Forward'ı açıklar.",
+      "takeaway": "V ile seç, A ile ses katmanını düzenle; Shift ile çoklu seçim, Track Select Forward ile sonraki öğeleri tek seferde seç.",
+      "terms": [
+        "Seçim aracı",
+        "V tuşu",
+        "A tuşu",
+        "Shift",
+        "Track Select"
+      ],
+      "questions": [
+        "Seçim aracı ne işe yarar?",
+        "Shift tuşuyla birden fazla öğeyi nasıl seçeriz?",
+        "Track Select Forward ne yapar?",
+        "A tuşu hangi işi yapar?",
+        "Seçim aracıyla birden fazla kliğin sırasını değiştirebilir misiniz?",
+        "A tuşuyla hangi katmanları düzenleyebilirsiniz?"
+      ],
+      "quote": "resimlerde arka planı transparan. Bu da MOV. Aynı arka planı transparan video >> bunlar. Arka planı transparan videolar. Geliyorsun bunu mesela artık seçim aracı ya bak seçim aracında bu işe yarıyor her şeyi seçmeye. Sonra altta başka şeyler var. Bak track select forward tool var. Bu ne işe yarar? Der ki mesela bu bir video. Bu da başka video olsun. Bak bir video bu. Kestik. Oradan başka bir video. Eğer bir tane videoyu mesela bunları tek tek seçmek yerine topluca seçmek için ne yapabiliriz? İşte bunları böyle seçebiliriz. Shift'e basılı tutarak bunları böyle seçebiliriz. Bak shift'te tek tek basılı tutarak böyle seçebiliriz.…",
+      "duration": 64.0,
+      "start": 1520.0,
+      "end": 1584.0,
+      "file": "clips/xx-04.mp4",
+      "thumb": "thumbs/xx-04.jpg",
+      "source": {
+        "video_id": "xxgp8PPknS4",
+        "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+        "uploaded": "2026-04-09",
+        "duration": 4494
+      }
+    },
+    {
+      "id": "xx-05",
+      "topic": "kurgu",
+      "topic_label": "Kurgu",
+      "title": "Rate Stretch ile hızlandırma/yavaşlatma",
+      "caption": "Rate Stretch ile videoyu %44 yavaşlattığını, hızlandırma ve Razor Tool ile kesip silmeyi gösterir.",
+      "takeaway": "R ile Rate Stretch'i açıp videoyu yavaşlatabilir veya hızlandırabilirsin; Razor Tool ile kesip delete ile silersin.",
+      "terms": [
+        "Rate Stretch",
+        "Yavaşlatma",
+        "Hızlandırma",
+        "Razor Tool",
+        "Değişken hız"
+      ],
+      "questions": [
+        "Rate Stretch tool ne yapar?",
+        "Videoyu %44 yavaşlatmak için ne yaparız?",
+        "Razor Tool ile kesip silmek nasıl çalışır?",
+        "Hızlandırmak için ne yaparım?",
+        "Rate Stretch ile videoyu hızlandırmak nasıl çalışır?",
+        "Yavaşlatılan klibin sesi nasıl değişir?"
+      ],
+      "quote": "elinin hızlanacağı noktalarda bu çok faydalı olmuyor. Biz daha tuşlarla yapmaya çalışıyoruz. Böyle yarar. Ama bu rate stretch tool herkesin işine yarayacak bir şey. Nedir abi? Rate stretch böyle bir videom var. R'ye bastım. Rate stretch tool. Bak böyle çektiğimde videomu %44 oranında yavaşlattım. >> Videoları yavaşlatmaya veya tam tersi böyle çekersen hızlandırmaya konuş. >> Gördün mü? Hızlandırmaya yarayan tuş rid stretcher. Remix toolda şarkıları temposunu bozmadan yavaşlatmaya. Mesela 3 dakikalık bir şarkı 20 dakika, 20 dakikalık bir şarkıyı 2 dakikaya düşürmek için özel bir ayardır. Yani temposunu falan ayarlar şarkıları bozmadan yapar bu işlemi. Yoksa sadece kesmez yani.…",
+      "duration": 80.0,
+      "start": 1610.0,
+      "end": 1690.0,
+      "file": "clips/xx-05.mp4",
+      "thumb": "thumbs/xx-05.jpg",
+      "source": {
+        "video_id": "xxgp8PPknS4",
+        "title": "SIFIRDAN Adobe Premiere ÖĞREN! ✅ (Premiere Pro Dersleri 2026)",
+        "channel": "Onur Naci Ozturkler",
+        "url": "https://www.youtube.com/watch?v=xxgp8PPknS4",
+        "uploaded": "2026-04-09",
+        "duration": 4494
+      }
+    }
+  ]
+}

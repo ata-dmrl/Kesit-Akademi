@@ -1,0 +1,691 @@
+00:00  Uzun bir aradan sonra hepinize tekrardan
+00:02  Merhaba arkadaşlar bugün Premier pro'nun
+00:05  2025 versiyonunu tek videoda beraber
+00:08  inceleyip öğreneceğiz biliyorsunuz ki
+00:11  geçen hafta ya da ondan önceki hafta
+00:13  olması lazım Premier pro'nun 2025
+00:15  versiyonu Nihayet çıktı artık bu
+00:18  versiyona erişebiliyor Bununla beraber
+00:20  Ben de artık söz verdiğim gibi tek
+00:22  videoda Premier Pro 2025 eğitimini
+00:25  yayınlıyor olacağım DT parça halinde bir
+00:27  Premier Pro eğitimim vardı bunları
+00:29  izleyenler tekrar niteliğinde
+00:37  2025'te hızlıca sizlere Anlatmaya
+00:40  çalışacağım o zaman artık başlayalım
+00:42  diyorum ve Premier ana ekranına geçiş
+00:44  yapıyoruz preme
+00:48  tıkladıktan önceki sürümlere göre daha
+00:51  farklı bir ekran burada direkt Ben proje
+00:54  ismimi belirliyorum projemin nereye
+00:56  kaydedileceğini belirliyorum ve burada
+00:58  template belirleyebiliyor hazır
+00:59  templateler sunuyor Premier bana ve bu
+01:01  templateler arasından Ben seçim
+01:04  yapabiliyorum sosyal medya template
+01:06  örnek olarak yani sosyal medyaya bir
+01:07  içerik üretiyorsun Eğer bunu seçerek
+01:09  hazır bir şablona erişebiliyorsunuz ben
+01:12  hiçbir şey seçili değilken devam
+01:13  edeceğim ve bakın burada skip import mod
+01:16  seçeneğimiz var Buna tıklamıyor ne
+01:18  olduğunu göstereceğim bu arada Burada
+01:20  yine bizim bir ayar sekmem var Ben
+01:23  buradan önemli ayarlarımı yapabiliyorum
+01:27  buraya tıklamıyor import modunu açmak
+01:30  istiyorum geçmek istemiyorum create
+01:31  diyorum ve Bakın arkadaşlar import modu
+01:34  Burası ben o tiki seçseydim bu ekran
+01:36  benim karşıma gelmeyecekti burada
+01:38  Premier benim için hazır birkaç tane tam
+01:40  görüntü sunuyor Mesela ben buna tıklayıp
+01:44  şunları tek tek seçerek
+01:47  sekansa da bir isim
+01:52  veriyorum ardından gelip buraya importa
+01:56  basarsam seçmiş olduğum görüntüler
+02:00  Linea gelecek Bakın ben görüntülerin
+02:02  içeriğini de bu şekilde görebiliyorum Ya
+02:04  da buradaki klasörlerden videomu
+02:06  indirilenler dosyasından aktarabilirim
+02:08  ya da Pictures kısmından alabilirim Ben
+02:11  seçtiğim görüntülerle beraber import
+02:13  diyorum ve Direkt benim timeline bu
+02:16  Videolar geldi önceki sürümlere göre
+02:18  daha farklı bir arayüz var daha farklı
+02:21  kastım daha mekanik daha modern duran
+02:24  bir arayüz var Bakın ben buradaki mavi
+02:27  çubuğu tutarak timeline üzerinde
+02:29  videolarımın üzerinde gezebiliyorum
+02:32  Şimdi arkadaşlar ilk defa premieri
+02:34  öğrenecek olan arkadaşlara söylüyorum
+02:36  soldaki kısım bu kısım benim ham
+02:38  görüntülerim yani işlenmemiş
+02:41  görüntülerim bulunduğu bir kütüphane ben
+02:43  buraya çift tıklayarak
+02:45  Bilgisayarımdan görüntü aktarabiliyor
+02:47  atıyorum bunu seçtim Aça bastım ve o
+02:51  görüntü buraya geliyor çift tıklayarak
+02:53  bunu yapabiliyorum Ya da buraya gelip
+02:55  Ben sağ tıklayıp importa basarsam aynı
+02:58  ekran tekrardan açılacak videoları
+03:00  dışarıdan içeriye bu şekilde
+03:02  yükleyebiliyor bunun bir alternatifi
+03:04  daha var o da videonuzu tutup masa
+03:07  üstünden ya da herhangi bir klasörden
+03:09  buraya sürüklemek olacaktır bu şekilde
+03:11  ben Bilgisayarımdaki ya da herhangi bir
+03:13  yerdeki görüntüleri projemin içine
+03:15  atabiliyorum bakın Burası proje paneli
+03:18  şöyle göstereyim size ben bu videoya
+03:19  tıkladım ben buna sağ tıkladığımda bakın
+03:21  burada rename var Ben bu videoya bir
+03:23  isim
+03:25  verebiliyorum A1 diye bir isim verdim
+03:28  Buna da geliyorum sağ tıklayıp
+03:30  tıklayarak B1 diyorum neyi gördüm ben
+03:32  videoma tıklayıp sağ tıkladığımda
+03:33  videoma alakalı bazı şeyleri
+03:35  değiştirebiliyorum mesela reveal in
+03:38  Explorer diye bir seçenek var Ben geldim
+03:40  buraya sağ tıkladım reveal in Explorer
+03:42  tıkladığımda bu videonun
+03:44  Bilgisayarımdaki ana kaynağı neresi bana
+03:47  onu gösteriyor videom burada ama ben bu
+03:49  videoyu bilgisayarda bulamıyorum Çok
+03:51  kalabalık bir dosya çok kalabalık bir
+03:53  projem var Bilgisayarımın içinde bu
+03:55  video neredeyse onu bana gösteriyor sağ
+03:58  tıklıyorum Laa geliyorum ve bunu Green
+04:01  yapıyorum bunu burada çok anlamayız
+04:02  şöyle göstereceğim Bakın bu alt kısımda
+04:04  liste görünümü diye bir yer var buraya
+04:06  tıklıyorum ve benim görüntülerim liste
+04:08  halinde buraya gelmiş oldu ben a1'e
+04:10  tıklayıp sağ tıklayıp labela geldiğimde
+04:12  bunu Mango yaptığımda bakın videomun
+04:15  rengi değişmiş oluyor gelip buna
+04:17  tıklayıp labela bastığımda bunu da
+04:19  magenta yaparsam Ben bunun rengini
+04:22  değiştirmiş oluyorum aynı şekilde bunu
+04:24  timeline üzerinde de yapabilirim bakın
+04:25  benim burada bir videom var ve bütün
+04:27  videolarım benim timeline da mavi renkte
+04:29  görünü bu videoya sağ tıkladım Label
+04:31  yazan yere geliyorum ve bunu magenta
+04:33  yapıyorum gördüğünüz gibi ben artık
+04:36  uzaktan baktığımda Bu videomun hangi
+04:37  video olduğunu anlayabiliyorum bu
+04:39  şekilde Biz düzeni sağlayabiliyoruz daha
+04:41  düzenli çalışıyoruz misal bakın ne
+04:43  demiştik buraya tıkladığımda Ben video
+04:45  görünümünü alıyorum Burası benim liste
+04:47  görünümü ama ben gelip buraya sağ
+04:48  tıklayıp ni bin seçeneğine basarsam
+04:51  buraya bir klasör oluşturuyor klasör
+04:53  adını vereceğim buraya ve şu anda benim
+04:55  klasörüm oluştu Ama içinde hiçbir şey
+04:57  yok A1 videomu tutup klasöre
+04:59  sürüklüyorum Diğerini de sürüklüyorum B1
+05:02  de sürüklüyorum bakın benim klasörüm
+05:04  burada içinde kaç tane video var burada
+05:06  görebiliyorum şimdi bu klasöre
+05:08  tıkladığımda klasörün içine attığım
+05:10  videolar karşıma gelmiş oluyor bakın
+05:13  burada klasör diye bir panel açıldı ben
+05:16  burada farklı yerlere gidebiliyorum
+05:19  burada
+05:25  gezinebilir ya da bu
+05:27  şekilde bakabilirim ne dedik bu düzenler
+05:30  önemli dedik ve neyi öğrendik
+05:32  klasörlerim ie nasıl bakacağımı klasörün
+05:34  adını videonun adını nasıl
+05:35  değiştireceğimize bu şekilde öğrendik
+05:38  şimdi bu videolar timeline otomatik
+05:40  olarak geldi Ama ben istiyorum ki böyle
+05:42  bir videom var Ben bu videoya tıkladım
+05:44  bakın ve burada bakın bir panel daha
+05:46  açıldı şu Sağdaki panel benim izleme
+05:49  panelim Ben burada Play butonuna
+05:50  bastığımda gördüğünüz gibi hem alttaki
+05:53  mavi timeline da ilerleme sağlıyorum hem
+05:55  buradaki ilerlememi görüyorum yani eş
+05:57  zamanlı olarak timeline daki videomun
+05:59  çıktısını Ben burada görebiliyorum
+06:00  soldaki kısımda kütüphanedeki videomu
+06:03  görebiliyorum Bakın şimdi hemen buradaki
+06:04  butonları tanıyacağız bakın burada ADD
+06:08  marker adında bir butonum var kısa yolu
+06:10  M tuşu Ben geldim diyorum ki Şurada
+06:12  girelim biraz ilerletiyor Şurada da
+06:15  çıkalım Bakın ben M tuşuna bastım gelip
+06:17  buraya da basabilirim Ctrl Z ile geri
+06:19  alıyorum Sonra diyorum ki aklımda tutmak
+06:21  için ben markı bıraktım geliyorum bakın
+06:24  buradaki butonu Mark in butonu tıkladım
+06:27  geldim yanındaki Mark Outa basıyorum
+06:30  kısa yolları ı ve o tuşları Buraya ıya
+06:34  bastım buraya gelip Oya bastım Bakın bu
+06:36  seçili alan ne demek Benim videom böyle
+06:39  ama ben videomun sadece bu kısımlarını
+06:42  kullanacağım burayı seçtim sonra
+06:44  klavyede virgül tuşuna basıyorum bakın
+06:46  bunu buraya getirdim virgüle bastım ve
+06:48  benim seçtiğim alanı timeline atmış
+06:51  oldum virgül kısa yoluyla Ya da ben
+06:54  gelip bakın burada bir film işareti var
+06:56  drag video only isminde bir seçenek var
+07:00  Ben Buna basılı tutup bunu sürüklerse ne
+07:03  olur Bakın benim ses dosyam alttaki bana
+07:05  bu sefer ses dosyası olmadan verdi Niye
+07:07  Çünkü ben burada sadece videoyu
+07:09  istediğimi söyledim buraya gelip bakın
+07:10  burada ses dalgası ikonu var bunu tutup
+07:13  sürüklediği varsa videonun Sadece sesini
+07:15  alacak Ve bunları ben alt alta
+07:17  koyabilirim şimdilik bunu siliyorum Eğer
+07:20  çok kaliteli bir sisteme sahip
+07:22  değilseniz buradaki full yazılı yere
+07:24  tıklayıp bunu 1E 2 ya da 1E 4 Hatta 1E 8
+07:28  yapabilirsiniz bu bu videonuzu oynatma
+07:30  kalitesini düşürecek Bakın Gördünüz mü
+07:33  Kalite düştü ama sadece bu düşüklüğü ben
+07:36  görebiliyorum render aldığımda düşük
+07:38  kalite almıyor bunu karıştırmayalım bir
+07:41  diğer seçeneğimiz ben yine bunu f'
+07:42  getirdim şurada durdum bakın burada bir
+07:45  kamera simgem var benim şu an size
+07:47  sadece işinize yarayabilecek önemli
+07:49  şeyleri gösteriyorum buna tıklıyorum ve
+07:52  buradan ben nereye kaydedeceğim
+07:54  seçiyorum ve ne formatta kaydetmek
+07:56  istediğimi seçip adını
+07:57  değiştirebiliyorum bu sadece bu ekranın
+07:59  şu an gördüğümüz ekranın fotoğrafını
+08:01  almaya yarayan bir buton Ben Buna basıp
+08:02  ok dersem Bakın bu fotoğraf Aynı zamanda
+08:05  benim timeline geldi şu an ben bunu
+08:08  sadece ok karesini fotoğraf olarak elde
+08:11  etmiş oluyorum yine buradaki araçların
+08:14  aynısını Burada da görüyorum bakın
+08:16  burada benim başlatıp durduracağım kısa
+08:18  yolu Space olan bir butonum var yanında
+08:20  da kare kare ilerlememi sağlayan bir
+08:23  ilerleme butonu var 1 kare 1 kare Yanlış
+08:28  olmasın saniye değil 1 kare 1 kare sağa
+08:31  ya da sola ilerleyebiliyor Ben timeline
+08:33  mın genişliğini de ayarlayabilirim bakın
+08:35  buradan tutup
+08:37  bunları sürükleyebilir yerini
+08:39  değiştirebilirim ya da şu şekilde izleme
+08:42  ekranımı büyütebilirim Şimdilik şu
+08:45  şekilde bırakacağım buradaki
+08:46  araçlarımıza doğru geçiyoruz Şimdi
+08:49  burada seçili bir aracım var benim
+08:50  selection tool kısa yolu ve yani bakın
+08:53  burada razer tool var ya kısa yolu C
+08:55  şimdi c ile V tuşları arasında bir hayle
+08:59  gip geleceğiz şu yüzden C bizim kesme
+09:01  aracımız B'ye bastım C'ye bastım bakın
+09:04  kendisi burada zaten geçiyor Bunu
+09:06  görebiliyoruz C'ye geldim ve buraya bir
+09:09  kesik attım Sonra V tuşuna geri bastım
+09:12  gördüğünüz gibi bu kesik sayesinde
+09:14  videom bölündü Ve ben bunu buraya
+09:16  taşıdım ya da gelip buraya bir kesik
+09:18  atıp bu kısmı silebilirim geri alıyorum
+09:22  tekrar söylüyorum Arkadaşlar bu videoda
+09:24  aşırı detaya değinmiyorum bu video
+09:26  Premier benim işimi görsün premieri
+09:28  kullan aı öğreneyim diyen kişiler
+09:31  içindir daha detaylı bir eğitim Serim
+09:33  eski videolarımda mevcut oraya bir göz
+09:36  atabilirsiniz O yüzden gerekli
+09:38  görmediğim araçları şu anda bu videoda
+09:40  anlatmayacağım devam ediyorum en hızlı
+09:42  şekilde öğrenmek isteyenler için Alt
+09:44  tuşu klavyeden alt tuşuna bastım ve
+09:46  faremin tekerleğini oynatarak
+09:49  timeline yaklaşıp
+09:57  uzaklaşabilir Ben alt tuş basmayı
+10:00  tekerleği hareket ettirirsem timeline da
+10:02  böyle gezebiliyorum Şimdi devam ediyorum
+10:04  ben bunu tutup sürükleyip buraya
+10:07  bırakmak istediğimde bakın direkt bir
+10:10  mıknatıs varmış gibi buraya yapışıyor
+10:13  Bunun da sebebi buradaki işaretim açık
+10:16  olması butonum açık olması buraya
+10:18  tıklıyorum ve bakın artık mıknatıs gibi
+10:22  buraya yapışan bir görüntüm yok bunun
+10:24  açık olmasını daha faydalı buluyorum bu
+10:26  şekilde araya boşluk bırakmadan ara
+10:29  kısımları kapatabiliyor musunuz sol
+10:31  shiftte basılı tutup timeline da bu
+10:33  şekilde gezinirken bakın videonuzun başı
+10:35  Ve sonuna ya da işaretlediğiniz yere
+10:37  gelince direkt Bu sefer o bölgelere
+10:39  yapışıyor shiftte basılı tutmanız
+10:41  gerekiyor Bunun için Tabii ki de Diğer
+10:43  bir seçenek Linked selection bu kapalı
+10:45  olursa eğer Bakın ben bunu kapattım
+10:47  gelip ses dosyama ve video dosyama ayrı
+10:50  ayrı
+10:59  bunları buraya tıklamadan ayırmanın bir
+11:01  yolu daha var sol alt tuşuna basılı
+11:03  tutup görüntüye tıkladı sesi almadı Ben
+11:07  bunu alıp başka yere götürebilirim Ama
+11:09  bu Bunun sesi olduğu için burada Hemen
+11:12  kendini belli etti arkadaşlar buradan
+11:15  devam ediyorum bakın burada bizim text
+11:18  aracımız var Ben type tool aracına
+11:20  tıklayıp görüntüm de Şuraya bir yazı
+11:21  yazmak istiyorum yazımı yazdım ve
+11:24  timeline da bakın benim text aracım için
+11:27  tektim için bir yazı ol oluşturuldu Ben
+11:30  bu yazıyı İstediğim yere götürebiliyor
+11:31  Ya da buraya tıklayıp buradan bunu
+11:34  uzatarak yazımın uzunluğunu
+11:36  artırabiliyor tekrar söylüyorum c ile V
+11:41  tuşları arasında çokça gidip
+11:43  geleceğinizi tahmin ediyorum başlayaca
+11:45  kullanacağımız araçlar Bunlar Bakın ben
+11:48  buraya da mark bırakabiliyor timeline
+11:50  bir Mark bıraktım buraya tıklayarak Ben
+11:52  geldim hiçbir videomu seçili değil
+11:53  Buraya bastım ya da geldim m'ye bastım
+11:56  bakın timeline Mark bıraktı ya da videom
+11:58  seçiliyken gelip m'ye basarsam videomun
+12:00  üzerine bir işaret bırakıyor Misal
+12:02  veriyorum ben işaretleri buraya bıraktım
+12:05  ve gelip bu işaretim üzerine çift
+12:06  tıkladım Burası değişecek buraya da
+12:09  açıklama yazıyorum Burası değişecek ve
+12:12  yerine şu
+12:14  gelecek deyip bunu turuncu yapıyorum
+12:16  mesela tamamen keyfime kalmış ve buradan
+12:19  ok'a basıyorum Şu anda benim markı
+12:22  değişti ve üzerine geldiğimde Burası
+12:24  değişecek diye bir uyarı alıyorum
+12:25  altında da açıklaması var tıklayıp
+12:27  markamı düzeltebilirim bu düzenli
+12:29  çalışmak için ve bir şeyleri unutmamanız
+12:31  için önemli Bir diğer konu timeline da
+12:33  şu anda şu D video parçasını düzenledim
+12:36  bakın uyumlu bir şekilde düzenledim ve
+12:39  bir daha bunların ayrılmasını
+12:41  istemiyorsunuz geldiniz mouse'a basılı
+12:43  tuttunuz ve dördünü de seçiyorsunuz
+12:46  dördü Seçil hale geldikten sonra sağ
+12:48  tıklıyorsunuz ve bakın burada nest diye
+12:51  bir seçenek var neste tıklıyorsunuz
+12:53  nesiniz bir isim veriyorsunuz ve Oka
+12:56  bastığınızda ayrı bir sekans halinde
+12:59  timeline inı za videoyu getirmiş
+13:01  oluyorsunuz artık D video parçası değil
+13:03  tek bir video parçanız olacak şimdi siz
+13:06  bu kısmı bitirdiniz ya buraya bir daha
+13:08  dokunmak istemiyorsunuz ama yanlışlıkla
+13:10  bir şeyler olabilir bir efekt
+13:11  atabilirsiniz kesebilirsiniz Biçe bilil
+13:14  dokunmak istemiyorsunuz bakın hemen
+13:16  timeline yanında burada bir kilit
+13:19  işareti var buraya bastığınızda şu kısım
+13:22  bu sütun komple kilitlenecek bunları
+13:26  Mesela ben yukarıya alabilirim Hani
+13:27  çalışmam devam ediyorsa gelip sonra
+13:30  burayı kilitleyebilirim şu an Bakın ben
+13:32  buraya tıklayamıyorum aynı şekilde ses
+13:34  bölümünün de timeline kitliyorum ve
+13:37  bakın buraya dokunamıyorum Bu şekilde
+13:39  müdahale etmek
+13:41  istemediğiniz videolarınızı
+13:43  kilitleyebilir arkadaşlar bakın burada
+13:45  Mute seçeneğim var benim şöyle düşünelim
+13:47  Bunlar benim ses Dosyalarım Ya
+13:50  ben şunu şöyle
+13:52  ayarlayacağım bu iki sütunun sesini
+13:55  kapattım ve sadece buradaki sesi
+13:57  duyacağım Şu an ben gelip bunların alt
+14:00  alta olduğunu varsayarsak da şu an
+14:03  sadece en alttakinin sesini duyacağım
+14:04  Çünkü diğerlerinin sesini kapalı hale
+14:06  getirdim ya da gelip ben bunu yapmak
+14:08  yerine bakın burada solo Track seçeneğim
+14:11  var solo Track seçeneğini aktif hale
+14:12  getiririm bakın Bunlar kendiliğinden
+14:14  zaten kapanmış oldu artık sadece solo
+14:17  Track Yani yine bu kısmı duyuyorum ya da
+14:19  buraya
+14:20  tıklarsam bu kısmı duyuyorum Onun yan
+14:23  kısmında da bakın bir mikrofon işaretim
+14:25  var bu mikrofon işaretine tıklayarak
+14:27  Direkt timeline ses bölümüne
+14:29  mikrofonunuz danan ses kaydı
+14:31  yapabiliyorsunuz diyorum ve şunları
+14:33  yeniden düzenliyorum komple geri
+14:35  alacağım Bu arada klasör oluştururken
+14:37  bakın burada bir kısa yol daha var New
+14:39  bin klasörünü sağ tıklayıp New bin demek
+14:41  yerine buradaki kutucuğa basarak klasör
+14:44  oluşturabiliyorsunuz bunları da
+14:45  atlamadan söyleyeyim Evet şimdi şu kısma
+14:48  tekrardan geleceğim ve bakıyorum videoma
+14:51  ağır çekin bir video var ağır çekim
+14:54  videoma gelip sağ tıklayıp Speed
+14:56  duration dersem videomun hızını
+14:59  değiştirebilirim Ben bunu gelip 300
+15:01  yapacağım bakın videom kısaldı niye
+15:04  kısaldı Çünkü artık videom daha hızlı
+15:06  bitecek gördüğünüz gibi videoyu
+15:08  hızlandırmış oldum bunun kısa yolu Ctrl
+15:10  R Rizenin r'si Ctrl r'ye basıp bunu
+15:13  50'ye
+15:16  Getirirsem uzaması için birazcık pay
+15:22  bırakacağım videom artık daha yavaş
+15:25  olacak hızlandırma ve yavaşlatma
+15:27  işlemlerini Speed duration bölümünden
+15:30  yapacağız ses ve dosyayı ayırmanın iki
+15:32  yönteminden bahsettim ses ve video
+15:35  dosyası için buraya tıklayıp sağ
+15:37  tıklayıp unlink dediğinizde ses ve
+15:40  görüntü birbirinden ayrılmış oluyor geri
+15:43  alıyorum şöyle arayüzü ve bazı önemli
+15:45  kısımları kabaca inceledik şimdi
+15:47  değineceğim nokta FX paneli olacak bakın
+15:51  burada FX diye bir bölüm var Ben buradan
+15:54  videolarıma Premier içinde bulunan
+15:56  efektleri uygulayabiliyor mesela video
+15:59  trans diye bir seçeneğimiz var bu
+16:01  seçeneği tıkladım ve buradan geçişlerimi
+16:04  görebiliyorum Örneğin Cross dissolve ben
+16:06  bu Cross dissolve tutup şu iki videomun
+16:10  bakın ii videomun arasına geldiğimde
+16:12  burada zaten benim için bir ön izleme
+16:14  sunuyor program ve ben bu efekti basılı
+16:17  tutarak buraya bıraktığımda şu şekilde
+16:19  bir geçiş sağlamış oluyorum ya da gelip
+16:23  Deep to White efektini alıp buraya
+16:27  bırakabilirim
+16:29  burada farklı video efektleri var
+16:31  Örneğin video translations geçiş
+16:33  efektleri ve geçiş efektleri için video
+16:36  translations bölümünden efektleri
+16:38  deneyebilirsiniz video effects'e geldim
+16:40  buradan blura geldim bu kamera bluru
+16:43  buraya atarsam gördüğünüz gibi Benim
+16:46  videom artık Blur landı Bulanık bir hale
+16:49  geldi Buradan bu efekti koymuş oldum ya
+16:53  da daha keskin bir hale getirebilirim
+16:56  buradaki efektleri detaylı bir şekilde
+16:59  bir önceki videomda anlattım fakat orada
+17:01  verdiğim tavsiyeyi Burada da size
+17:03  vereceğim hepsini tek tek deneyin ki
+17:05  hangi efekt ne işe yarıyor görün Çünkü
+17:08  ihtiyacınız olduğunda Benim anlattığım
+17:09  şey sizin aklınızda kalmaz Ama
+17:11  uyguladığınız şeyi mutlaka bir şekilde
+17:13  hatırlarsınız diyorum ve FX panelinden
+17:16  bir Blur alacağım ardından sizi FX
+17:20  kontrol paneline götüreceğim bakın
+17:22  burada Bu arada ben bu FX kontrol
+17:25  panelini Basılı
+17:26  tutup buraya taşıyabilirim ya da fxi
+17:29  tutup buraya götürebilirim bunların
+17:32  yerlerini de değiştirebiliyorum yani
+17:34  aklınızda bulunsun FX kontrol panelinden
+17:37  Ben videom üzerine uyguladığım efektlere
+17:39  müdahale edebiliyorum ya da videomu
+17:41  düzenleyebiliyor şöyle şimdi FX kontrol
+17:44  paneline geldim ben az önce buraya
+17:47  kamera Blur efekti attım ve o efekt
+17:49  burada Bakın ben kamera Blur kısmının
+17:52  altındaki çentiğe bastığımda bunu 2
+17:55  yapabilirim burası 25'i bu kısım ve ben
+17:58  bunu 2 yaptım ne yaptım 25'lik olan
+18:01  bulanıklık seviyesini 2'ye düşürdüm ya
+18:03  da gelip 100 yapabilirim hiçbir şey
+18:07  görünmüyor ya da arkadaşlar Buradan
+18:09  şuraya
+18:10  değineceğim bizim keyframe mantığı
+18:13  dediğimiz bir şey var shiftte Basılı
+18:15  tuttum videomun başına geldim Burada
+18:17  kamera blun altında percent Blur yazan
+18:20  yerin yanında ki Sadece burada değil
+18:22  Hepsinin yanında bir saat simgesi var
+18:25  Ben bu saat simgesine tıklayıp
+18:29  burayı 20 yaptığımı düşünerek hareket
+18:32  ediyorum Burası 20 Ben saat simgesine
+18:35  tıkladım ve dedim ki buraya geldiğimizde
+18:37  bulanıklık tamamen gitsin ne yaptım
+18:42  20'yi az önce buraya getirdim ve 0
+18:44  yazdım oraya Ne oldu bakın buraya bir
+18:46  keyframe koymuş oldu şöyle daha rahat
+18:48  görürsünüz Bakın bu benim başlangıç
+18:49  kefim Burası 25 Bakın ben ilerledikçe şu
+18:53  alana Bakın bu düşüyor videoyu izleyin
+18:57  şimdi bakın bulanıklık yavaş yavaş
+19:00  açıldı bir mozaik etkisi yapmış olduk
+19:02  keyframe mantığını anlamanız açısından
+19:05  şöyle göstereceğim tekrar Bakın
+19:07  arkadaşlar efek kontrol panelinde yim
+19:09  videomun her şeyini ben Buradan
+19:10  düzenleyebilirim opacity opaklık Bakın
+19:13  ben bu
+19:14  opaklığı şöyle basıp buraya basıp basılı
+19:17  tutup daha doğrusu sağa çekersem artar
+19:20  sola çekersem azalır ya da tıklayıp elle
+19:22  bir değer girebilirim opaklık budur bak
+19:25  sıfıra geldiğimde ben videomu artık
+19:27  Göremiyorum geri alacağım bunu 100'e
+19:29  getireceğim yine videomun başına geldim
+19:32  Hatta bunu şu videoda göstereceğim ilk
+19:34  videomuzda geldim ve Opin başındaki
+19:38  saate tıkladım kamei açtım Burası 100 Ya
+19:42  ben bunu s0 yaptım ve diyorum ki buraya
+19:45  geldiğimizde Bak bunu
+19:47  ilerlettim opacity 100
+19:50  olacak
+19:53  izliyoruz videom yavaş yavaş açıldı
+19:57  bizim kame olay budur bakın Burada da
+20:00  görüyorum ben yavaş yavaş opaklığı
+20:03  yükseldi Premier Pro 2025 ile gelen yeni
+20:05  bir özellik efek kontrol panelinde crop
+20:08  özelliği bakın crop batıma
+20:11  Geldim 20 yazdım çok oldu 10 yazalım ve
+20:17  buraya bir siyah perde ekledi buraya Ben
+20:19  bir crop atmış oldum daha sinematik
+20:21  görüntü elde etmek için bunu
+20:23  kullanabiliriz filmler genelde zaten bu
+20:25  şekilde oluyor birçoğunuz
+20:26  biliyorsunuzdur crop buta geldim 10
+20:28  dedim crop tab'a geliyorum buraya da 10
+20:32  diyorum
+20:35  ve Bakın videomun altını ve
+20:38  üstünü siyah bantla kapatmış olduk
+20:42  gördüğünüz gibi daha sinematik bir hale
+20:44  geldi bu önceden FX kısmından
+20:47  yapılıyordu şimdi FX kontrol paneline
+20:50  gelmiş herhangi bir efekt atmamıza gerek
+20:52  kalmadan buradan yapabiliyoruz
+20:54  arkadaşlar rotation dediğimiz yerde
+20:56  bizim videomuzun rotasyonunu
+20:57  ayarladığımız yerdir Bakın ben bunu
+20:59  döndürdükçe ilerletti çe Daha doğrusu
+21:02  videom dönüyor bunu gelip sıfırda
+21:04  bırakıyorum scale dediğimiz şeyde ben
+21:06  buraya 150 yapıyorum bakın videoma
+21:09  yaklaştı ya da bunu geri çekiyorum bu
+21:12  benim videomu yakınlaştırıp uzaklaştırır
+21:15  videoma yaklaşır ya da uzaklaşır
+21:17  standartı 100'dür yaklaşmaları buradan
+21:19  yapıyoruz yine bunu da aynı şekilde ben
+21:21  scalea gelip bir keyframe atıyorum
+21:23  videomu biraz ilerletiyor ve 100'ü 150
+21:26  yapıyorum ne olacak
+21:29  diyelim Bakın şimdi yavaş yavaş
+21:31  yaklaşıyor videoma bir Zoom efekti
+21:34  yapmış oldum bu şekilde ffx kontrol
+21:36  panelinden bunları yapabiliyorum Ayrıca
+21:38  attığım efekleri düzenleyebiliyor
+21:41  efektleri düzenleyebiliyor bu panelde bu
+21:44  işimize yarıyor arkadaşlar inanılmaz
+21:46  hızlı anlattım Umarım anlıyorsunuz durur
+21:49  Çünkü artık hızla tüketmeyi seven
+21:51  insanlarız bu yüzden bir şeyleri hemen
+21:53  öğrenmek istiyoruz tekrar üstüne basa
+21:55  basa hatırlatıyorum daha detaylı sı
+21:57  kanalımda mevcut devam ediyoruz ki bu da
+21:59  Bence gayet anlaşılır Tabii yorumlarda
+22:01  belirtmenizi istiyorum şimdi şöyle bir
+22:03  sorunumuz var Bundan bahsedeceğim bu FX
+22:05  kontrol Mesela buraya geldi işte FX
+22:09  buraya geldi bunların yerleri karıştı
+22:11  Hani her şey birbirine girdi Windows'a
+22:13  geliyorsunuz
+22:14  workspace geliyorsunuz buradan ve reset
+22:17  to sav layout diyorsunuz buraya
+22:19  bastığımda
+22:20  bekliyorum şu anda her şey ilk haline
+22:23  geldi Arkadaşlar bakın Hatta benim de
+22:26  ayarladığım öncesine gitti ilk hali bu
+22:28  yani siz bunu buraya aldığınızda ya da
+22:31  bir yerlere gittiğinde ortalık
+22:33  karıştığında düzeltemeyeceği
+22:39  ve Premier ilk haline gelmiş olacak Bu
+22:42  arada hazır ben bu kısmı düzeltirken
+22:43  karşıma geldi 2025 ile beraber
+22:46  properties ekranı geldi Şuradaki ekran
+22:48  ve yine ben bu ekranla e kontrol
+22:51  panelinde yapabildiğim bazı ayarları
+22:53  yapabiliyorum Hatta neredeyse hepsini
+22:55  yapabiliyorum bakın yine kopu buradan
+22:57  düzenleyebiliyor ya da skill buradan
+22:59  arttırıp azaltabiliyor bu properties
+23:01  ekranı da 2025 ile beraber geldi ve bunu
+23:04  da kullanabiliyoruz arkadaşlar buradaki
+23:07  zaten audio kısmında Eğer müziğiniz ya
+23:09  da sesiniz varsa ses desibelin ii
+23:11  arttırıp azaltabilirsiniz yani sesi
+23:13  azaltıp arttırmanız yarayan kısım Burası
+23:17  Arkadaşlar şimdi Yukarıdaki alana Geldik
+23:19  Biz şu anda editing bölümündeyim editing
+23:21  bölümü nedir arayüzü Zaten size tanıttım
+23:23  bizim Edi imizi yaptığımız Burası
+23:25  timeline timeline Edi imizi yaptığımız
+23:27  ve bu edii izlediğimiz alan vertical
+23:30  diye bir alan var dikey videoyu
+23:31  yapıyorsanız vertical alanını
+23:33  kullanmanız gerekiyor yalnız şuna dikkat
+23:35  edin vertical geçmeden şurada New item
+23:37  diye bir bölüm var bakın sol kısımda
+23:39  buraya tıklayıp sekans dersem Ben
+23:41  settings bölümüne gelerek yeni bir
+23:43  sekans oluşturabilirim bu ne oluyor Biz
+23:45  şimdi 1920 1080 olarak düzenleme
+23:48  yapıyoruz değil mi yatay içerik şu an
+23:50  düzenlediğimiz videoda yatay Ama ben
+23:52  bunu gelip 1080 1920 yaparsam ve bunu ok
+23:58  dersem vertical kısmına
+24:02  geldiğimde dikey olarak editim mi
+24:05  yapabiliyorum editing geri geliyorum
+24:08  yani burada da yapabilirsiniz Ama bakın
+24:10  tasarım buna uygun değil Premier bizim
+24:12  için dikey videoları editlem için ayrı
+24:15  bir arayüz oluşturmuş bu arayüzü
+24:17  kullanabiliriz Bakın ben Premier 2025
+24:19  diye bir sekans oluşturmuşum o sekans
+24:21  hala proje panelinde görünüyor buraya
+24:23  tıklayıp tekrardan editing gelip bu
+24:25  sekansa geçebilirim ya da yeniden sekans
+24:27  1'e gip dikey sekansa geçebilirim bakın
+24:30  timeline boş ama az önce düzenlediğim
+24:32  yere
+24:33  tıklıyorum geliyor Bu da çoklu
+24:36  projelerde çoklu sekanslarda çalışmanıza
+24:38  olanak sağlayan bir sistem devam
+24:40  ediyorum bakın FX diye bir panel var
+24:42  yine burada bu Az önceki panelle aynı
+24:45  diyebilirim Graphics template kısmı var
+24:47  burada template Ellerime erişebiliyorum
+24:49  bu templateleri tutup sürüklüyorum
+24:52  timeline ve ardından bunların üzerinde
+24:55  oynamalar yapabiliyorum hazır template
+24:58  lerle çalışmak istiyorsanız buraya
+25:00  template indirebiliyorsunuz ya da hazır
+25:02  templateleri kullanabiliyorsunuz lumetri
+25:04  Color şimdi buna Color sekmesine
+25:06  tıklayarak gideceğim yukarıda Color
+25:07  sekmesine
+25:10  tıkladıktan geldi şu videom üzerinden
+25:12  göstereceğim Benim videom şu anda bu
+25:14  şekilde ben Color sekmesine geldim şöyle
+25:17  bir ekran geldi Buradan Ben rengimle
+25:19  ilgili ayarlamalar yapabiliyorum en
+25:21  basitinden bakın temperature sıcaklığını
+25:28  elde ederken turuncuya doğru çektiğimde
+25:30  daha sıcak renkler elde ediyorum
+25:32  satürasyon an renklerin canlılığını
+25:34  artırıp azaltabiliyor Bakın Şu an siyah
+25:37  beyaz oldu Benim videom hep tavsiye
+25:39  ettiğim gibi tekrar tavsiye edeceğim
+25:41  bunları deneme yanılma yoluyla
+25:42  öğrenmeniz lazım arkadaşlar ben ne kadar
+25:43  göstersem boş ben size Şu an sadece bir
+25:45  yol gösteriyorum girip deneyin renk
+25:47  yapmayı deneyin ne ne işe yarıyormuş
+25:48  bunlara bir bakın Burası bizim Basic
+25:50  correction bölümümüz Creative bölümüne
+25:52  geliyorum yine renk kısmında look yazan
+25:54  bölüme Ben hazır renk paketi
+25:56  yükleyebiliyor Premier kendi renkleri
+25:57  var kendi hazır lootları var Şuna
+25:59  tıkladım mesela Biraz daha fark
+26:01  anlayabileceğimiz bir şey olsun buraya
+26:04  tıkladım ve Premier hazır rengi benim
+26:07  projeme uygulanmış oldu ıntensity
+26:09  kısmından Ben bunun ne kadar etki
+26:11  edebileceğini ayarlayabiliyor Hani %
+26:12  10000 değil de % 2020 kullanalım biz bu
+26:15  rengi bu efekti yine söyleyeceğim
+26:18  maalesef ama renklerle alakalı detaylı
+26:20  bir eğitim videom var Tekrar ona
+26:22  bakabilirsiniz videoyu çok uzun tutmak
+26:24  istemiyorum dediğim gibi ayarlamalar
+26:25  mızı buradan yapıyoruz editing geri
+26:27  dönüyorum şöle öyle bir şey yapacağız
+26:29  timeline geldim Buraya ıya basarak bir
+26:32  in verdim ve şuraya gelip o tuşuna
+26:34  basarak out verdim bakın benim alanım
+26:37  Artık burası Ben file export medyaya
+26:41  basarsam render alabilirim ya da Ctrl M
+26:44  Ctrl M tuşlarına basıp export ekranına
+26:48  gidebilirim bakın gördüğünüz gibi benim
+26:51  seçtiğim alanlar burada ve diyorum ki
+26:53  bak Range kısmında in out verdiğim
+26:55  kısımları render al ya da work area di
+26:58  diyebilirdim Hani tüm çalışma alanını
+27:00  render aldım Ben inout verdiğim kısmı
+27:02  render alacağım buradan videonuzun çıktı
+27:05  kalitesini belirleyebiliyorsunuz ismini
+27:07  değiştiriyorum ve buraya gelip exporta
+27:11  basıyorum basmadan önce location
+27:13  kısmından videoyu nereye render alacağım
+27:15  bunu buraya tıklayıp belirlemem
+27:17  gerekiyor geldim ve export tuşuna
+27:19  basıyorum ve şu anda renderı bitti
+27:22  videomu render almış oldum Evet
+27:24  arkadaşlar Premier Pro 2025 yeni gelen
+27:27  iki Özelli değindik sanırım iki
+27:29  özelliğine değindik daha fazlasını
+27:31  hatırlamıyorum daha fazla özellik Tabii
+27:32  ki de geldi yenilikler var bu
+27:34  yenilikleri de paylaştığım bir video
+27:36  mevcut ona da bakabilirsiniz baştan sona
+27:38  kısaca en basit özetiyle Premier pro'yu
+27:42  bu şekilde anlatabildim bu şekilde
+27:44  kullanabilirsiniz daha da detayına inmek
+27:46  istiyorsanız aşırı detaylı anlatımlar
+27:48  mevcut Dediğim gibi benim kanalımda da
+27:50  var Bunları inceleyebilirsiniz
+27:52  arkadaşlar Umarım yararı olmuştur Umarım
+27:55  katkı sağlamış mdır Kendinize iyi bakın
+27:57  hoş kalın diyorum görüşmek üzere
