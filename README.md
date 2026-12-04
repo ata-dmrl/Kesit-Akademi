@@ -33,7 +33,7 @@ Tarayıcıda <http://127.0.0.1:8000> adresini aç.
 Elle çalıştırma:
 
 ```bat
-.venv\Scripts\python.exe -m uvicorn app:app --host 0.0.0.0 --port 8000
+.venv\Scripts\python.exe -m uvicorn local_app:app --host 0.0.0.0 --port 8000
 ```
 
 `run.bat` `data\library.json` yoksa hata verir; önce `build.bat` ile kurulumu çalıştırın. Port 8000 başka bir iş kullanıyorsa `--port 8001` gibi değiştir.
@@ -74,7 +74,7 @@ yt-dlp --skip-download --write-auto-subs --sub-langs tr --sub-format srt -o "wor
 
 ```
 edit/
-  app.py                 FastAPI: library, search, compose API (yerel)
+  local_app.py            FastAPI: library, search, compose API (yerel)
   core.py                veri, arama ve lean katmani
   api/index.py           Vercel serverless API (api/*)
   search.py              BM25 + Türkçe normalize + fuzzy arama
@@ -113,7 +113,7 @@ edit/
 - `POST /api/compose` — `{"ids": ["yy00-01","np6-02"], "transition": "cut" | "fade"}`
   - En fazla 12 kesit ve 10 dakika.
   - Çıktı: `/output/kesit-<uuid>.mp4`
-  - Yerel `app.py` çalışırken kullanılabilir. Vercel'de `/api/compose` 501 döner (ffmpeg/sürekli depolama yok); Kurgu Salonu yerelde `run.bat` ile çalıştırılır.
+  - Yerel `local_app.py` çalışırken kullanılabilir. Vercel'de `/api/compose` 501 döner (ffmpeg/sürekli depolama yok); Kurgu Salonu yerelde `run.bat` ile çalıştırılır.
 - `GET /api/library` üzerindeki her kesitin `source` alanında video ID, başlık, kanal, URL ve yükleme tarihi bulunur.
 
 ## Vercel'de yayına alma
