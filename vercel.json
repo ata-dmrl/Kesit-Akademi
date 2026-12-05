@@ -8,5 +8,9 @@
       "maxDuration": 30,
       "includeFiles": "api/**"
     }
-  }
+  },
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/" }
+  ]
 }
