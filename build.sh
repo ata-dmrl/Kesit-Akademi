@@ -16,3 +16,4 @@ rm -rf api/_runtime
 mkdir -p api/_runtime/data
 cp core.py search.py api/_runtime/
 cp data/library.json api/_runtime/data/
+cp static/index.html api/_runtime/index.html

@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 
 ROOT = Path(__file__).resolve().parent.parent
 RUNTIME = Path(__file__).resolve().parent / "_runtime"
@@ -22,6 +23,11 @@ elif str(ROOT) not in sys.path:
 from core import CLIPS, DATA, INDEX, lean  # noqa: E402
 
 app = FastAPI(title="Kesit Akademi API", version="1.0")
+
+
+@app.get("/")
+def index() -> FileResponse:
+    return FileResponse(RUNTIME / "index.html")
 
 
 @app.get("/api/health")
