@@ -1,8 +1,4 @@
-"""Vercel (serverless) seste API giris noktasi.
-
-Statik medya (static/, clips/, thumbs/) Vercel'in statik katmanina
-copy edilir; bu fonksiyon yalnizca /api/* yollarini birler.
-"""
+"""Vercel giris noktasi: arayuz, medya ve /api/* yollari."""
 
 from __future__ import annotations
 
@@ -12,6 +8,7 @@ from typing import Any
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
@@ -20,6 +17,10 @@ if str(ROOT) not in sys.path:
 from core import CLIPS, DATA, INDEX, lean  # noqa: E402
 
 app = FastAPI(title="Kesit Akademi API", version="1.0")
+
+# Vercel tum istekleri bu uygulamaya yollar; medya buradan baglanir.
+for _name in ("static", "clips", "thumbs"):
+    app.mount(f"/{_name}", StaticFiles(directory=ROOT / _name), name=_name)
 
 
 @app.get("/")

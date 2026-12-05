@@ -3,11 +3,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 30,
-      "includeFiles": "{core.py,search.py,data/library.json,static/index.html}"
+      "includeFiles": "{core.py,search.py,data/**,static/**,clips/**,thumbs/**}"
     }
-  },
-  "rewrites": [
-    { "source": "/", "destination": "/static/index.html" },
-    { "source": "/api/(.*)", "destination": "/api/index" }
-  ]
+  }
 }

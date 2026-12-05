@@ -120,10 +120,9 @@ edit/
 `vercel.json` kurulumu hazır:
 
 - Build adımı yok; Vercel repo kökünü olduğu gibi servis eder (`static/`, `clips/`, `thumbs/` doğrudan git'ten gelir).
-- `/` → `static/index.html` rewrite'ı; `/api/*` → `api/index.py` (FastAPI).
-- `vercel.json` `includeFiles` ile `core.py`, `search.py`, `data/library.json` ve `static/index.html` fonksiyona dahil edilir.
+- Rewrite yok: tüm istekler `api/index.py` (FastAPI) uygulamasına gelir; `static/`, `clips/`, `thumbs/` `app.mount` ile bağlanır.
+- `vercel.json` `includeFiles` ile modüller, veri ve medya fonksiyona dahil edilir.
 - `.vercelignore` `work/`, `tools/`, `*.bat`, `*.sh` ve `local_app.py` dosyalarını yayından çıkarır.
-- Neden build yok: önceki kurulum `public/` ve `api/_runtime/` klasörlerini git dışı üretiyordu; Vercel bu çıktıları statik olarak sunmadığı için CSS/JS/video/thumb dosyaları ana sayfa HTML'i olarak dönüyordu.
 
 CLI ile:
 
