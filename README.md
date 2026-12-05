@@ -86,7 +86,6 @@ edit/
     styles.css
     app.js
     favicon.svg
-  build.sh               Vercel build: static/ + clips/ + thumbs/ -> public/
   vercel.json            Vercel build/output/api ayarlari
   tools/
     build_source.py      kesit kesme + kare + library üretimi
@@ -120,11 +119,11 @@ edit/
 
 `vercel.json` kurulumu hazır:
 
-- Build: `bash build.sh`
-- Output: `public`
-- API fonksiyonu: `api/index.py` (FastAPI, `/api/*`)
-- `build.sh` `static/`, `clips/`, `thumbs/` klasörlerini `public/`'e kopyalar; Vercel bunları CDN'den servis eder.
-- `api/index.py` yalnızca `health`, `library`, `search` ve `clips` yollarını servis eder. `build.sh` ayrıca `core.py`, `search.py` ve `data/library.json` dosyalarını `api/_runtime/`'a kopyalar; `api/index.py` bu self-contained paketi kullanır, `vercel.json` `includeFiles: api/**` ile fonksiyona dahil eder. Böylece modül/veri eksikliğinden kaynaklanan 500'ler önlenir.
+- Build adımı yok; Vercel repo kökünü olduğu gibi servis eder (`static/`, `clips/`, `thumbs/` doğrudan git'ten gelir).
+- `/` → `static/index.html` rewrite'ı; `/api/*` → `api/index.py` (FastAPI).
+- `vercel.json` `includeFiles` ile `core.py`, `search.py`, `data/library.json` ve `static/index.html` fonksiyona dahil edilir.
+- `.vercelignore` `work/`, `tools/`, `*.bat`, `*.sh` ve `local_app.py` dosyalarını yayından çıkarır.
+- Neden build yok: önceki kurulum `public/` ve `api/_runtime/` klasörlerini git dışı üretiyordu; Vercel bu çıktıları statik olarak sunmadığı için CSS/JS/video/thumb dosyaları ana sayfa HTML'i olarak dönüyordu.
 
 CLI ile:
 

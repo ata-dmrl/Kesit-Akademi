@@ -14,10 +14,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 
 ROOT = Path(__file__).resolve().parent.parent
-RUNTIME = Path(__file__).resolve().parent / "_runtime"
-if (RUNTIME / "core.py").exists():
-    sys.path.insert(0, str(RUNTIME))
-elif str(ROOT) not in sys.path:
+if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from core import CLIPS, DATA, INDEX, lean  # noqa: E402
@@ -27,7 +24,7 @@ app = FastAPI(title="Kesit Akademi API", version="1.0")
 
 @app.get("/")
 def index() -> FileResponse:
-    return FileResponse(RUNTIME / "index.html")
+    return FileResponse(ROOT / "static" / "index.html")
 
 
 @app.get("/api/health")

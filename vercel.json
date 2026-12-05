@@ -1,17 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "bash build.sh",
-  "outputDirectory": "public",
   "functions": {
     "api/index.py": {
-      "memory": 512,
       "maxDuration": 30,
-      "includeFiles": "api/**"
+      "includeFiles": "{core.py,search.py,data/library.json,static/index.html}"
     }
   },
-  "routes": [
-    { "handle": "filesystem" },
-    { "src": "/api/(.*)", "dest": "/api/index.py" },
-    { "src": "/(.*)", "dest": "/" }
+  "rewrites": [
+    { "source": "/", "destination": "/static/index.html" },
+    { "source": "/api/(.*)", "destination": "/api/index" }
   ]
 }

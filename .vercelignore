@@ -1,0 +1,7 @@
+.git
+.venv
+work/
+tools/
+*.bat
+*.sh
+local_app.py
